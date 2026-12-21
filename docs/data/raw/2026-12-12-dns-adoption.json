@@ -1,0 +1,3885 @@
+{
+ "measured_at": "2026-12-12T17:07:43Z",
+ "resolver": "https://dns.google/resolve",
+ "results": [
+  {
+   "domain": "402found.dev",
+   "hosts": {
+    "402found.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "4jawaly.com",
+   "hosts": {
+    "4jawaly.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "api-sms.4jawaly.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.4jawaly.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "4jawaly.net",
+   "hosts": {
+    "4jawaly.net": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "api-sms.4jawaly.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.4jawaly.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "a2abench-api.web.app",
+   "hosts": {
+    "a2abench-api.web.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "aesthetic.energy",
+   "hosts": {
+    "aesthetic.energy": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": false
+    },
+    "www.aesthetic.energy": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "aesthetic.equipment",
+   "hosts": {
+    "aesthetic.equipment": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": false
+    },
+    "www.aesthetic.equipment": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "aesthetic.exchange",
+   "hosts": {
+    "aesthetic.exchange": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": false
+    },
+    "www.aesthetic.exchange": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "affonso.io",
+   "hosts": {
+    "affonso.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "api.affonso.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "agentcard.sh",
+   "hosts": {
+    "agentcard.sh": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "api.agentcard.sh": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.agentcard.sh": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.agentcard.sh": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "agenthustle.ai",
+   "hosts": {
+    "agenthustle.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "agenticeye.co",
+   "hosts": {
+    "agenticeye.co": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "agentizzy.com",
+   "hosts": {
+    "agentizzy.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "agents.ml",
+   "hosts": {
+    "agents.ml": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "aibizneslab.pl",
+   "hosts": {
+    "aibizneslab.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.aibizneslab.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "aicoevolution.com",
+   "hosts": {
+    "aicoevolution.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.aicoevolution.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "ailkemy.com",
+   "hosts": {
+    "ailkemy.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "api.chilledsites.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "aisa.one",
+   "hosts": {
+    "aisa.one": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "api.aisa.one": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "aisecurityguard.io",
+   "hosts": {
+    "aisecurityguard.io": {
+     "a_error": null,
+     "aid": [
+      "v=aid1;u=https://aisecurityguard.io/v1/skill.md;p=openapi;s=Skill.md for AI Security Guard, a firewall for AI agents. ;d=https://aisecurityguard.io/v1/skill.md"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "altusstudios.com",
+   "hosts": {
+    "altusstudios.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "ananda-cacao.com",
+   "hosts": {
+    "ananda-cacao.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "anvevoice.app",
+   "hosts": {
+    "anvevoice.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "any.do",
+   "hosts": {
+    "any.do": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.any.do": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "anybrowse.dev",
+   "hosts": {
+    "anybrowse.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "api.cerebruspulse.xyz",
+   "hosts": {
+    "api.cerebruspulse.xyz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "apideck.com",
+   "hosts": {
+    "apideck.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.apideck.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "apideck.dev",
+   "hosts": {
+    "apideck.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.apideck.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "app.pendo.io",
+   "hosts": {
+    "app.pendo.io": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "arcadia.finance",
+   "hosts": {
+    "arcadia.finance": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "mcp.arcadia.finance": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "arret-sur-image.fr",
+   "hosts": {
+    "arret-sur-image.fr": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "asapliving.de",
+   "hosts": {
+    "asapliving.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.asapliving.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "asterpay.io",
+   "hosts": {
+    "asterpay.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "x402.asterpay.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "attrove.com",
+   "hosts": {
+    "api.attrove.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "attrove.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "audiencestrategies.com",
+   "hosts": {
+    "audiencestrategies.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "google.github.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "australianweddingcelebrants.com.au",
+   "hosts": {
+    "api.australianweddingcelebrants.com.au": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "australianweddingcelebrants.com.au": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "babyandmom.ma",
+   "hosts": {
+    "babyandmom.ma": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 babyandmom.ma. alpn=h2,h3 port=443"
+     ],
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "babylon.market",
+   "hosts": {
+    "babylon.market": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "bardavidlaw.com",
+   "hosts": {
+    "bardavidlaw.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "barrierefrei-navigieren.de",
+   "hosts": {
+    "barrierefrei-navigieren.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "behavehealth.com",
+   "hosts": {
+    "behavehealth.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "bergholt.net",
+   "hosts": {
+    "bergholt.net": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "beste.co",
+   "hosts": {
+    "beste.co": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "blackgate.com.au",
+   "hosts": {
+    "blackgate.com.au": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "breakbread.xyz",
+   "hosts": {
+    "breakbread.xyz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "brewhubphl.com",
+   "hosts": {
+    "brewhubphl.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "budgetfitter.uk",
+   "hosts": {
+    "budgetfitter.uk": {
+     "a_error": null,
+     "dnsaid_old_a2a": [
+      "1 budgetfitter.uk. mandatory=alpn,port alpn=a2a port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "businessstrategyai.com",
+   "hosts": {
+    "businessstrategyai.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "californiasolarpumps.com",
+   "hosts": {
+    "californiasolarpumps.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "cameronrohn.com",
+   "hosts": {
+    "cameronrohn.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "capminal.ai",
+   "hosts": {
+    "capminal.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.capminal.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "cedarops.com",
+   "hosts": {
+    "cedarops.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "celebrant.directory",
+   "hosts": {
+    "api.australianweddingcelebrants.com.au": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "celebrant.directory": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "celimmo.com",
+   "hosts": {
+    "celimmo.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "chainhost.online",
+   "hosts": {
+    "chainhost.online": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "chatfin.ai",
+   "hosts": {
+    "chatfin.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "chilledsites.com",
+   "hosts": {
+    "api.chilledsites.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "chilledsites.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "chiropracticresults.com",
+   "hosts": {
+    "chiropracticresults.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "cindrtoken.com",
+   "hosts": {
+    "cindrtoken.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "claridec.com",
+   "hosts": {
+    "claridec.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "clarvia.dev",
+   "hosts": {
+    "clarvia.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "clashofcoins.com",
+   "hosts": {
+    "clashofcoins.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "clawn.ch",
+   "hosts": {
+    "clawn.ch": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "clipx.app",
+   "hosts": {
+    "clipx.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "clone.fyi",
+   "hosts": {
+    "clone.fyi": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "closient.com",
+   "hosts": {
+    "closient.com": {
+     "a_error": null,
+     "dnsaid_old_a2a": [
+      "1 www.closient.com. alpn=a2a port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.closient.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "cmdrvl.com",
+   "hosts": {
+    "cmdrvl.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "coinrailz.com",
+   "hosts": {
+    "coinrailz.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "completeaquaticsolutions.com",
+   "hosts": {
+    "completeaquaticsolutions.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "conveniencepro.cc",
+   "hosts": {
+    "conveniencepro.cc": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "copybee.ai",
+   "hosts": {
+    "copybee.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "roystools.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "copypro.lt",
+   "hosts": {
+    "copypro.lt": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "cosmiccodex.app",
+   "hosts": {
+    "cosmiccodex.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "crowcrowcrow.com",
+   "hosts": {
+    "crowcrowcrow.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "curationsla.com",
+   "hosts": {
+    "curationsla.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 www.curationsla.com. alpn=h2 port=443"
+     ],
+     "dnsaid_old_a2a": [
+      "1 www.curationsla.com. alpn=h2 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 www.curationsla.com. alpn=h2 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.curationsla.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 www.curationsla.com. alpn=h2 port=443"
+     ],
+     "dnsaid_old_a2a": [
+      "1 www.curationsla.com. alpn=h2 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 www.curationsla.com. alpn=h2 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "curlec.com",
+   "hosts": {
+    "curlec.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.razorpay.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "razorpay.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "cyber-solutions.at",
+   "hosts": {
+    "cyber-solutions.at": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.cyber-solutions.at": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "czm.ai",
+   "hosts": {
+    "czm.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "ui.czm.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "dagenaftellen.nl",
+   "hosts": {
+    "dagenaftellen.nl": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "dailychronicle.xyz",
+   "hosts": {
+    "dailychronicle.xyz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "dash0.com",
+   "hosts": {
+    "dash0.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "decide.fyi",
+   "hosts": {
+    "decide.fyi": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "dexpaprika.com",
+   "hosts": {
+    "dexpaprika.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.dexpaprika.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "dhimanseal.com",
+   "hosts": {
+    "dhimanseal.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "digitalenergy.kz",
+   "hosts": {
+    "digitalenergy.kz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "discoveratlanta.com",
+   "hosts": {
+    "discoveratlanta.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "distributedcreatives.org",
+   "hosts": {
+    "distributedcreatives.org": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "domotique-store.fr",
+   "hosts": {
+    "domotique-store.fr": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.domotique-store.fr": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "druryplazahotelorlando.com",
+   "hosts": {
+    "2df935bd-8ceb-4960-b869-c792688f9215.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "druryplazahotelorlando.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "duruideja.lt",
+   "hosts": {
+    "duruideja.lt": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.duruideja.lt": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "e-invoice.be",
+   "hosts": {
+    "api.e-invoice.be": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "e-invoice.be": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "github.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "earthalliance.news",
+   "hosts": {
+    "earthalliance.news": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "edgevana.com",
+   "hosts": {
+    "edgevana.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.edgevana.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "eduardocruz.com",
+   "hosts": {
+    "eduardocruz.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "emblemvault.ai",
+   "hosts": {
+    "emblemvault.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "emc2ai.io",
+   "hosts": {
+    "emc2ai.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "erikbethke.com",
+   "hosts": {
+    "erikbethke.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "everydev.ai",
+   "hosts": {
+    "everydev.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.everydev.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "ewchain.io",
+   "hosts": {
+    "ewchain.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "execassistantai.com",
+   "hosts": {
+    "execassistantai.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.execassistantai.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "extrahasznaltruha.hu",
+   "hosts": {
+    "extrahasznaltruha.hu": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "facereader-online.com",
+   "hosts": {
+    "facereader-online.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "fro-agents-dedme5h4ecg5d4a9.westeurope-01.azurewebsites.net": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "feemail.co.jp",
+   "hosts": {
+    "feemail.co.jp": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "finemanget.se",
+   "hosts": {
+    "finemanget.se": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "finitestate.io",
+   "hosts": {
+    "finitestate.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "firenum.com",
+   "hosts": {
+    "firenum.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "freetoolsfr.com",
+   "hosts": {
+    "freetoolsfr.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "funviral-a2a-sin-instagram.hf.space",
+   "hosts": {
+    "funviral-a2a-sin-instagram.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "funviral-a2a-sin-medium.hf.space",
+   "hosts": {
+    "funviral-a2a-sin-medium.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "funviral-a2a-sin-mindrift.hf.space",
+   "hosts": {
+    "funviral-a2a-sin-mindrift.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "funviral-a2a-sin-n8n.hf.space",
+   "hosts": {
+    "funviral-a2a-sin-n8n.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "funviral-a2a-sin-patents.hf.space",
+   "hosts": {
+    "funviral-a2a-sin-patents.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "funviral-a2a-sin-quora.hf.space",
+   "hosts": {
+    "funviral-a2a-sin-quora.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "gabrimatic.info",
+   "hosts": {
+    "gabrimatic.info": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.gabrimatic.info": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 www.gabrimatic.info. alpn=h2 port=443"
+     ],
+     "dnsaid_old_a2a": [
+      "1 www.gabrimatic.info. alpn=h2 port=443"
+     ],
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "geometra.lt",
+   "hosts": {
+    "geometra.lt": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "getcitable.com",
+   "hosts": {
+    "getcitable.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "getdex.com",
+   "hosts": {
+    "getdex.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.getdex.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "getname.pl",
+   "hosts": {
+    "agents.getname.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "api.getname.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "getname.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.getname.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "getvia.xyz",
+   "hosts": {
+    "getvia.xyz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "ginsengswap.org",
+   "hosts": {
+    "ginsengswap.org": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "global-chat.io",
+   "hosts": {
+    "global-chat.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "grafpunkt.pl",
+   "hosts": {
+    "grafpunkt.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "grandhotelbridgeport.com",
+   "hosts": {
+    "b2908b55-e837-4b9b-940c-e53818830f89.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "grandhotelbridgeport.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "grandhotelsalem.com",
+   "hosts": {
+    "5d629123-fd38-46cd-8db6-59b4d3ba02b9.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "grandhotelsalem.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "halykfund.com",
+   "hosts": {
+    "halykfund.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "handler-group.com",
+   "hosts": {
+    "handler-group.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hashgraphonline.com",
+   "hosts": {
+    "hashgraphonline.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "hol.org": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "healthcalcpro.com",
+   "hosts": {
+    "healthcalcpro.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.healthcalcpro.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "helius.dev",
+   "hosts": {
+    "helius.dev": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.helius.dev": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hireex.ai",
+   "hosts": {
+    "hireex.ai": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hiro.is",
+   "hosts": {
+    "api.hiro.is": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "hiro.is": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hknkr.com",
+   "hosts": {
+    "hknkr.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.hknkr.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hol.org",
+   "hosts": {
+    "hol.org": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "houstonian.com",
+   "hosts": {
+    "d65d5b82-da29-4f57-811e-03840e03b91f.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "houstonian.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "houstoniantribute.com",
+   "hosts": {
+    "d65d5b82-da29-4f57-811e-03840e03b91f.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "houstoniantribute.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hsworking.com",
+   "hosts": {
+    "hsworking.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.hsworking.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hubeiqiao.com",
+   "hosts": {
+    "hubeiqiao.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "hwzn.sa",
+   "hosts": {
+    "hwzn.sa": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "i-totem.com.tw",
+   "hosts": {
+    "i-totem.com.tw": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.i-totem.com.tw": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "inekle.com",
+   "hosts": {
+    "inekle.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "inferencedomains.com",
+   "hosts": {
+    "inferencedomains.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "infoageconsulting.com",
+   "hosts": {
+    "infoageconsulting.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.infoageconsulting.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "inliebeverbundensein.de",
+   "hosts": {
+    "inliebeverbundensein.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "insightfulpipe.com",
+   "hosts": {
+    "insightfulpipe.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "jacobmei.com",
+   "hosts": {
+    "jacobmei.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "jamsql.com",
+   "hosts": {
+    "jamsql.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "janisheck.com",
+   "hosts": {
+    "janisheck.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.janisheck.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "japanlive.info",
+   "hosts": {
+    "japanlive.info": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.japanlive.info": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "jsonify.com",
+   "hosts": {
+    "jsonify.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "junglerent.it",
+   "hosts": {
+    "junglerent.it": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "kevincurran.org",
+   "hosts": {
+    "kevincurran.org": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "koopman.me",
+   "hosts": {
+    "concise.koopman.me": {
+     "a_error": null,
+     "ans_txt": [
+      "v=ans1; version=1.0.1; url=https://concise.koopman.me/agent-card.json"
+     ],
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "koopman.me": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "largitdata.com",
+   "hosts": {
+    "largitdata.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.largitdata.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lawware.co.uk",
+   "hosts": {
+    "lawware.co.uk": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.lawware.co.uk": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lawzava.com",
+   "hosts": {
+    "lawzava.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "leahylandscaping.com",
+   "hosts": {
+    "leahylandscaping.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lilo.property",
+   "hosts": {
+    "lilo.property": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "loi.com.uy",
+   "hosts": {
+    "loi.com.uy": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "loichile.cl",
+   "hosts": {
+    "loichile.cl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lolitaexibabe-a2a-sin-team-creator.hf.space",
+   "hosts": {
+    "lolitaexibabe-a2a-sin-team-creator.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lolitaexibabe-a2a-sin-team-lawyer.hf.space",
+   "hosts": {
+    "lolitaexibabe-a2a-sin-team-lawyer.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lolitaexibabe-a2a-sin-team-social.hf.space",
+   "hosts": {
+    "lolitaexibabe-a2a-sin-team-social.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lolitaexibabe-a2a-sin-telegram.hf.space",
+   "hosts": {
+    "lolitaexibabe-a2a-sin-telegram.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lolitaexibabe-a2a-sin-tiktok-shop.hf.space",
+   "hosts": {
+    "lolitaexibabe-a2a-sin-tiktok-shop.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lolitaexibabe-a2a-sin-tiktok.hf.space",
+   "hosts": {
+    "lolitaexibabe-a2a-sin-tiktok.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lovedby.ai",
+   "hosts": {
+    "lovedby.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.lovedby.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "lucataco.dev",
+   "hosts": {
+    "lucataco.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "mailpal.com",
+   "hosts": {
+    "mailpal.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "maker.co",
+   "hosts": {
+    "maker.co": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 www.maker.co. mandatory=alpn,port alpn=h2 port=443"
+     ],
+     "dnsaid_old_a2a": [
+      "1 www.maker.co. mandatory=alpn,port alpn=a2a,h2 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 www.maker.co. mandatory=alpn,port alpn=h2 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.maker.co": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 www.maker.co. mandatory=alpn,port alpn=h2 port=443"
+     ],
+     "dnsaid_old_a2a": [
+      "1 www.maker.co. mandatory=alpn,port alpn=a2a,h2 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 www.maker.co. mandatory=alpn,port alpn=h2 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mapmatix.com",
+   "hosts": {
+    "mapmatix.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mazingaimaze-a2a-sin-ci-cd.hf.space",
+   "hosts": {
+    "mazingaimaze-a2a-sin-ci-cd.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mazingaimaze-a2a-sin-damages.hf.space",
+   "hosts": {
+    "mazingaimaze-a2a-sin-damages.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mazingaimaze-a2a-sin-devto.hf.space",
+   "hosts": {
+    "mazingaimaze-a2a-sin-devto.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mazingaimaze-a2a-sin-evidence.hf.space",
+   "hosts": {
+    "mazingaimaze-a2a-sin-evidence.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mazingaimaze-a2a-sin-indiehackers.hf.space",
+   "hosts": {
+    "mazingaimaze-a2a-sin-indiehackers.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mazingaimaze-a2a-sin-zoom.hf.space",
+   "hosts": {
+    "mazingaimaze-a2a-sin-zoom.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mcpcentral.io",
+   "hosts": {
+    "mcpcentral.io": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mibelleza.uy",
+   "hosts": {
+    "mibelleza.uy": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "microvb.com",
+   "hosts": {
+    "microvb.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.microvb.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "miru.so",
+   "hosts": {
+    "app.miru.so": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "miru.so": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "money-happiness.com",
+   "hosts": {
+    "money-happiness.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "moonlightmartini.com",
+   "hosts": {
+    "moonlightmartini.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.moonlightmartini.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "moss.dev",
+   "hosts": {
+    "moss.dev": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "service.usemoss.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.moss.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "movermarketing.ai",
+   "hosts": {
+    "movermarketing.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mulimul-a2a-sin-chatroom.hf.space",
+   "hosts": {
+    "mulimul-a2a-sin-chatroom.hf.space": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "mydriverparis.com",
+   "hosts": {
+    "mcp-mydriverparis.mydriverparis.workers.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mydriverparis.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 mcp-mydriverparis.mydriverparis.workers.dev. alpn=mcp,h2 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 mcp-mydriverparis.mydriverparis.workers.dev. alpn=mcp,h2 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.mydriverparis.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 mcp-mydriverparis.mydriverparis.workers.dev. alpn=mcp,h2 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 mcp-mydriverparis.mydriverparis.workers.dev. alpn=mcp,h2 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "namupridavimas.lt",
+   "hosts": {
+    "namupridavimas.lt": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.namupridavimas.lt": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "nap-nap.com",
+   "hosts": {
+    "nap-nap.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "nerdear.la",
+   "hosts": {
+    "nerdear.la": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "nerdearla.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "nerdearla.com",
+   "hosts": {
+    "nerdearla.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "newsworthy.ai",
+   "hosts": {
+    "app.newsworthyai.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "newsworthy.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "newsworthy.email",
+   "hosts": {
+    "app.newsworthyai.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "newsworthy.email": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "nextwo.com",
+   "hosts": {
+    "nextwo.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "nloureiro.com",
+   "hosts": {
+    "nloureiro.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "no8.io",
+   "hosts": {
+    "no8.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "nolus.io",
+   "hosts": {
+    "app.nolus.io": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "nolus.io": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "nowreading.dev",
+   "hosts": {
+    "nowreading.dev": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "ocoda.com",
+   "hosts": {
+    "ocoda.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "ole-hartwig.eu",
+   "hosts": {
+    "ole-hartwig.eu": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 ole-hartwig.eu. alpn=h3,h2,http/1.1 port=443 ipv4hint=13.61.131.42 ipv6hint=2a05:d016:4cb:1606:f31a:52c:27f4:6017"
+     ],
+     "dnsaid_old_a2a": [
+      "0 a2a.agent.ole-hartwig.eu."
+     ],
+     "dnsaid_old_mcp": [
+      "0 mcp.agent.ole-hartwig.eu."
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "openfunnel.ai",
+   "hosts": {
+    "api.openfunnel.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "openfunnel.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "openstoa.xyz",
+   "hosts": {
+    "openstoa.xyz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.openstoa.xyz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "orgcanvas.app",
+   "hosts": {
+    "api.orgcanvas.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "orgcanvas.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "otocrew.com",
+   "hosts": {
+    "otocrew.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "oud.so",
+   "hosts": {
+    "oud.so": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "palais-unterkunft.de",
+   "hosts": {
+    "palais-unterkunft.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "perkoon.com",
+   "hosts": {
+    "perkoon.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "petroprime.kz",
+   "hosts": {
+    "petroprime.kz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "phish.in",
+   "hosts": {
+    "phish.in": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "phoenixinn.com",
+   "hosts": {
+    "4c11ab75-217f-47fc-b47c-0288efb8d67d.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "phoenixinn.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "phoenixsolarpumps.com",
+   "hosts": {
+    "phoenixsolarpumps.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "pinchwork.dev",
+   "hosts": {
+    "pinchwork.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "pitertrade.ru",
+   "hosts": {
+    "pitertrade.ru": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "pixelarticons.com",
+   "hosts": {
+    "pixelarticons.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "polimexgroup.com",
+   "hosts": {
+    "polimexgroup.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "postulit.com",
+   "hosts": {
+    "postulit.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.postulit.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "predictai.ai",
+   "hosts": {
+    "predictai.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "preisplan.net",
+   "hosts": {
+    "preisplan.net": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "prepilot.cloud",
+   "hosts": {
+    "prepilot.cloud": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "presengage.com",
+   "hosts": {
+    "presengage.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 presengage.com. alpn=h2,http/1.1 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 presengage.com. alpn=h2,http/1.1 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "promptmention.com",
+   "hosts": {
+    "google.github.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "promptmention.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "ptf.cz",
+   "hosts": {
+    "ptf.cz": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.ptf.cz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "pwn-all.net",
+   "hosts": {
+    "pwn-all.net": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "quemantequilla.online",
+   "hosts": {
+    "quemantequilla.online": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "razorpay.com",
+   "hosts": {
+    "mcp.razorpay.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "razorpay.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "recruitly.io",
+   "hosts": {
+    "mcp.recruitly.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "recruitly.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "redditradar.ai",
+   "hosts": {
+    "redditradar.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "redfactory.co",
+   "hosts": {
+    "redfactory.co": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "redfactory.nl": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "redfactory.nl",
+   "hosts": {
+    "redfactory.nl": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "referee-project.com",
+   "hosts": {
+    "referee-project.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.referee-project.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "remoteclaw.xyz",
+   "hosts": {
+    "remoteclaw.xyz": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "revops.ai",
+   "hosts": {
+    "revops.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "riolatravel.com",
+   "hosts": {
+    "riolatravel.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "robotetdragon.com",
+   "hosts": {
+    "robotetdragon.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "rosenbaum.adv.br",
+   "hosts": {
+    "legaltech.rosenbaum.adv.br": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "rosenbaum.adv.br": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.rosenbaum.adv.br": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "rtrvr.ai",
+   "hosts": {
+    "agent.rtrvr.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "rtrvr.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "salemconventioncenter.org",
+   "hosts": {
+    "5912fccd-54a7-4969-89c7-47872ccd966b.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "salemconventioncenter.org": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "sanyoulondon.com",
+   "hosts": {
+    "sanyoulondon.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "savemarkdown.co",
+   "hosts": {
+    "savemarkdown.co": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.savemarkdown.co": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "scrapfly.io",
+   "hosts": {
+    "mcp.scrapfly.io": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "scrapfly.io": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "seapalms.com",
+   "hosts": {
+    "a48fea91-86ec-4632-b22a-de53ad8b20e8.agents.inhotel.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "seapalms.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "sendfax.pro",
+   "hosts": {
+    "sendfax.pro": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "seyekuyinu.com",
+   "hosts": {
+    "seyekuyinu.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "seyhunakyurek.com",
+   "hosts": {
+    "seyhunakyurek.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 seyhunakyurek.com. mandatory=alpn,port alpn=a2a port=443"
+     ],
+     "dnsaid_old_a2a": [
+      "1 seyhunakyurek.com. mandatory=alpn,port alpn=a2a port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 seyhunakyurek.com. mandatory=alpn,port alpn=mcp port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.seyhunakyurek.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "shopsavvy.com",
+   "hosts": {
+    "shopsavvy.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "sirenaffiliates.com",
+   "hosts": {
+    "sirenaffiliates.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 www.sirenaffiliates.com. alpn=h2 port=443 key65409=ai-catalog.json"
+     ],
+     "dnsaid_old_mcp": [
+      "1 www.sirenaffiliates.com. alpn=h2 port=443 key65400=https://www.sirenaffiliates.com/.well-known/mcp/server-card.json key65402=mcp"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.sirenaffiliates.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "skida.fr",
+   "hosts": {
+    "skida.fr": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.skida.fr": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "sklep-internet.pl",
+   "hosts": {
+    "sklep-internet.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "skyskraber.dk",
+   "hosts": {
+    "skyskraber.dk": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "slickrock.dev",
+   "hosts": {
+    "slickrock.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "smart-hotline.com",
+   "hosts": {
+    "smart-hotline.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": false
+    },
+    "www.smart-hotline.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": false
+    }
+   }
+  },
+  {
+   "domain": "snaplensstudio.com",
+   "hosts": {
+    "snaplensstudio.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "sombra.so",
+   "hosts": {
+    "sombra.so": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "sp3nd.shop",
+   "hosts": {
+    "sp3nd.shop": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "us-central1-sp3nddotshop-prod.cloudfunctions.net": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "speaksafely.com",
+   "hosts": {
+    "speaksafely.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "startupignition.com",
+   "hosts": {
+    "startupignition.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.startupignition.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "steadman.ai",
+   "hosts": {
+    "google.github.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "steadman.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "stegger.dk",
+   "hosts": {
+    "stegger.dk": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "strategicplanningai.com",
+   "hosts": {
+    "strategicplanningai.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "streamkap.com",
+   "hosts": {
+    "api.streamkap.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "mcp.streamkap.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "streamkap.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "sunrayus.com",
+   "hosts": {
+    "sunrayus.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "supwriter.com",
+   "hosts": {
+    "supwriter.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "syntari-ai.com",
+   "hosts": {
+    "syntari-ai.com": {
+     "a_error": null,
+     "dnsaid_old_a2a": [
+      "1 syntari-ai.com. mandatory=alpn,port alpn=a2a port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "systemprompt.io",
+   "hosts": {
+    "systemprompt.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "szmarket.ru",
+   "hosts": {
+    "szmarket.ru": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tankyudistillery.jp",
+   "hosts": {
+    "tankyudistillery.jp": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tano.ai",
+   "hosts": {
+    "tano.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tavily.com",
+   "hosts": {
+    "api.tavily.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "tavily.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "taxiserviceksa.com",
+   "hosts": {
+    "taxiserviceksa.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "teamsatori.asia",
+   "hosts": {
+    "teamsatori.asia": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "techfino.com",
+   "hosts": {
+    "techfino.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.techfino.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "telnyx.com",
+   "hosts": {
+    "telnyx.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tenbyte.io",
+   "hosts": {
+    "tenbyte.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.tenbyte.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "terminaltrove.com",
+   "hosts": {
+    "terminaltrove.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "teslamr.com",
+   "hosts": {
+    "teslamr.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 teslamr.com. mandatory=alpn,port alpn=h2,h3 port=443"
+     ],
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "testfeld-berlin.de",
+   "hosts": {
+    "testfeld-berlin.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.testfeld-berlin.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "teststory.ai",
+   "hosts": {
+    "teststory.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "thebestcanoecompanyever.com",
+   "hosts": {
+    "thebestcanoecompanyever.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "thecafe.dev",
+   "hosts": {
+    "thecafe.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "thecolony.cc",
+   "hosts": {
+    "thecolony.cc": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tickadoo.com",
+   "hosts": {
+    "mcp.tickadoo.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "tickadoo.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tidy.com",
+   "hosts": {
+    "api.tidy.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "tidy.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.tidy.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tidyhq.com",
+   "hosts": {
+    "tidyhq.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tigrisdata.com",
+   "hosts": {
+    "tigrisdata.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.tigrisdata.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tomborvan.com",
+   "hosts": {
+    "tomborvan.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.tomborvan.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tornado-plumbing.com",
+   "hosts": {
+    "tornado-plumbing.com": {
+     "a_error": null,
+     "dnsaid_index": [
+      "1 www.tornado-plumbing.com. alpn=h2 port=443"
+     ],
+     "dnsaid_old_a2a": [
+      "1 www.tornado-plumbing.com. alpn=a2a,h2 port=443"
+     ],
+     "dnsaid_old_mcp": [
+      "1 www.tornado-plumbing.com. alpn=mcp,h2 port=443"
+     ],
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.tornado-plumbing.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tradeit.app",
+   "hosts": {
+    "tradeit.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "trailblazersacademyict.com",
+   "hosts": {
+    "trailblazersacademyict.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.trailblazersacademyict.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "treningbiegacza.pl",
+   "hosts": {
+    "treningbiegacza.pl": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "trinzik.ai",
+   "hosts": {
+    "trinzik-backend.vercel.app": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "trinzik.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tskynet.com",
+   "hosts": {
+    "tskynet.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.tskynet.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "tuscanredinvestments.co.uk",
+   "hosts": {
+    "tuscanredinvestments.co.uk": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "udiapods.com",
+   "hosts": {
+    "udiapods.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "unratified.org",
+   "hosts": {
+    "unratified.org": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "unsoldantarctica.com",
+   "hosts": {
+    "api.unsoldantarctica.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "mcp.unsoldantarctica.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "unsoldantarctica.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "usemoss.dev",
+   "hosts": {
+    "service.usemoss.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "usemoss.dev": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.moss.dev": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "uygarduzgun.com",
+   "hosts": {
+    "uygarduzgun.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "valorflights.com",
+   "hosts": {
+    "valorflights.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "vidext.io",
+   "hosts": {
+    "vidext.io": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.vidext.io": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "vitadao.com",
+   "hosts": {
+    "vitadao.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.vitadao.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "voidly.ai",
+   "hosts": {
+    "voidly.ai": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "wallet-connectors.com",
+   "hosts": {
+    "wallet-connectors.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "wallet4agent.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "wallet4agent.com",
+   "hosts": {
+    "wallet4agent.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "wamberalchiropractic.com.au",
+   "hosts": {
+    "api.chilledsites.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "wamberalchiropractic.com.au": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "we-crafted.com",
+   "hosts": {
+    "we-crafted.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "webevo.ai",
+   "hosts": {
+    "webevo.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.webevo.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "webority.com",
+   "hosts": {
+    "webority.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    },
+    "www.webority.com": {
+     "a_error": null,
+     "dnssec_ad": true,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "webotit.ai",
+   "hosts": {
+    "webotit.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.webotit.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "wheelienames.com",
+   "hosts": {
+    "wheelienames.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.wheelienames.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "whiskyfanblog.de",
+   "hosts": {
+    "whiskyfanblog.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    },
+    "www.whiskyfanblog.de": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "wittify.ai",
+   "hosts": {
+    "wittify.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "wonkrew.com",
+   "hosts": {
+    "wonkrew.com": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  },
+  {
+   "domain": "workprotocol.ai",
+   "hosts": {
+    "workprotocol.ai": {
+     "a_error": null,
+     "dnssec_ad": false,
+     "resolves": true
+    }
+   }
+  }
+ ]
+}

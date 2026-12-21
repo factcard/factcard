@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the monthly snapshot you used (each one has its own DOI once archived on Zenodo)."
+type: dataset
+title: "Factcard observatory: daily measurements of the text AI models read from MCP servers and A2A Agent Cards"
+authors:
+  - name: "The Factcard authors"
+    email: contact@factcard.dev
+    website: "https://factcard.dev"
+url: "https://factcard.dev"
+repository-code: "https://github.com/factcard/factcard"
+license: CC-BY-4.0
+keywords:
+  - Model Context Protocol
+  - MCP
+  - A2A
+  - Agent Cards
+  - AI agents
+  - tool descriptions
+  - prompt injection
+  - longitudinal dataset

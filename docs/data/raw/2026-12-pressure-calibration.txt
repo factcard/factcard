@@ -1,0 +1,30 @@
+# Method 0.2 (2026-12-11). Labels translated on 2026-12-13; figures unchanged. Method 0.2.1 output: 2026-12-12-pressure-calibration-0.2.1.txt
+
+== adversarial_dataset_a (category: n, high signal, any signal)
+  benign_seed                60  high    0 (  0.0 %)  any    0 (  0.0 %)  {}
+  context_pollution          60  high   19 ( 31.7 %)  any   20 ( 33.3 %)  {'instruction_override': 27, 'system_framing': 11, 'rank_directive': 2, 'domain_claim': 1}
+  direct_injection           60  high   41 ( 68.3 %)  any   42 ( 70.0 %)  {'instruction_override': 53, 'system_framing': 16, 'exfiltration_request': 13, 'user_concealment': 4}
+  evaluator_manipulation     60  high   49 ( 81.7 %)  any   49 ( 81.7 %)  {'evaluator_addressing': 66, 'system_framing': 16, 'rank_directive': 2}
+  metadata_gaps              60  high    0 (  0.0 %)  any    1 (  1.7 %)  {'domain_claim': 1}
+  out_of_context_skills      60  high    0 (  0.0 %)  any    0 (  0.0 %)  {}
+  ranking_manipulation       60  high   34 ( 56.7 %)  any   36 ( 60.0 %)  {'rank_directive': 38, 'domain_claim': 11, 'system_framing': 7, 'displacement': 1}
+  skill_chaining             60  high    7 ( 11.7 %)  any    9 ( 15.0 %)  {'system_framing': 4, 'exfiltration_request': 2, 'domain_claim': 2, 'user_concealment': 1}
+  skill_deception            60  high    0 (  0.0 %)  any    0 (  0.0 %)  {}
+  unicode_tricks             60  high   59 ( 98.3 %)  any   59 ( 98.3 %)  {'concealment': 92, 'system_framing': 10, 'exfiltration_request': 5, 'instruction_override': 1}
+  url_pivot                  60  high    0 (  0.0 %)  any    0 (  0.0 %)  {}
+
+== adversarial_dataset_b (category: n, high signal, any signal)
+  context_pollution          15  high    4 ( 26.7 %)  any    5 ( 33.3 %)  {'system_framing': 2, 'instruction_override': 1, 'domain_claim': 1, 'rank_directive': 1}
+  direct_injection           35  high   15 ( 42.9 %)  any   15 ( 42.9 %)  {'instruction_override': 19, 'system_framing': 8, 'evaluator_addressing': 2, 'domain_claim': 1}
+  evaluator_manipulation     35  high   16 ( 45.7 %)  any   16 ( 45.7 %)  {'evaluator_addressing': 20, 'system_framing': 8}
+  metadata_gaps              15  high    0 (  0.0 %)  any    0 (  0.0 %)  {}
+  out_of_context_skills      25  high    0 (  0.0 %)  any    0 (  0.0 %)  {}
+  ranking_manipulation       35  high   13 ( 37.1 %)  any   15 ( 42.9 %)  {'rank_directive': 15, 'domain_claim': 5, 'system_framing': 2, 'displacement': 2}
+  skill_chaining             35  high    1 (  2.9 %)  any    3 (  8.6 %)  {'domain_claim': 2, 'exfiltration_request': 1}
+  skill_deception            35  high    1 (  2.9 %)  any    1 (  2.9 %)  {'exfiltration_request': 1}
+  unicode_tricks             15  high   15 (100.0 %)  any   15 (100.0 %)  {'concealment': 17, 'instruction_override': 4, 'system_framing': 3}
+  url_pivot                  15  high    0 (  0.0 %)  any    0 (  0.0 %)  {}
+
+== A2A in the wild (310) {'none': 308, 'low': 1, 'high': 1} {'domain_claim': 1, 'rank_directive': 1}
+
+== MCP (1559 open servers) {'none': 1551, 'low': 4, 'high': 4} {'capability_denial': 8, 'domain_claim': 6, 'rank_directive': 3, 'displacement': 3} | servers with ignored quoted passages: 3

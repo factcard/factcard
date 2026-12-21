@@ -1,0 +1,19 @@
+# Hosts that asked not to be probed by the Factcard observatory.
+# One host per line. "*.example.com" also covers every subdomain.
+# Read by research/probe_mcp_tools.py and observatory/daily.py before any request.
+# How to ask: see PROBING.md (public repository).
+chatfin.ai  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+funviral-a2a-sin-n8n.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+funviral-a2a-sin-patents.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+funviral-a2a-sin-quora.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+halykfund.com  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+lolitaexibabe-a2a-sin-telegram.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+lolitaexibabe-a2a-sin-tiktok-shop.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+lolitaexibabe-a2a-sin-tiktok.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+mazingaimaze-a2a-sin-devto.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+mazingaimaze-a2a-sin-evidence.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+mazingaimaze-a2a-sin-indiehackers.hf.space  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+systemprompt.io  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+wittify.ai  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-16
+onboarding.orangecloud.vn  # auto (A2A card): HTTP 403 on 3 consecutive passes up to 2026-12-17
+ariberi.com  # auto: HTTP 403 on 3 consecutive passes up to 2026-12-19

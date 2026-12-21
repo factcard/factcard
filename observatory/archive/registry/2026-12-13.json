@@ -1,0 +1,94 @@
+{
+ "by_status": {
+  "active": 90050,
+  "deleted": 25,
+  "deprecated": 1337
+ },
+ "counts": {
+  "new": 5,
+  "new_version": 47,
+  "status_change": 0
+ },
+ "new": [
+  "au.com.rewardspoints/rewardspoints",
+  "com.apisamurai/mcp",
+  "com.stitchingvoices/mcp",
+  "io.github.psvcyber/satconnect",
+  "no.finnarkitekt/finnarkitekt"
+ ],
+ "new_version": [
+  "ai.cellect/data",
+  "app.enarro/enarro",
+  "app.vercel.rtf-stats/rtf-nfl",
+  "com.alonzio/alonzio",
+  "com.getalomo/alomo",
+  "com.getalomo/business-online",
+  "com.getalomo/dev-utils",
+  "com.getalomo/finance-calc",
+  "com.getalomo/lookups",
+  "com.matricdata/cars",
+  "com.matricdata/cities",
+  "com.matricdata/colleges",
+  "com.opus-growth/mcp",
+  "com.thecharterdesk/yacht-charter",
+  "com.vanbornlabs/data-tools",
+  "com.withruntime/runtime",
+  "dev.liveme/liveme",
+  "dev.musher/musher",
+  "dev.wirecat/files-cli",
+  "in.co.cardzo.hirevelle/mcp",
+  "io.github.CDCStream/captapi",
+  "io.github.D4Vinci/Scrapling",
+  "io.github.F7BRASIL/compress-token",
+  "io.github.RaananW/web3d-skills",
+  "io.github.Sharp-API/sharpapi-mcp",
+  "io.github.The-Wordlab/aua",
+  "io.github.VirilePeak/breachsweep",
+  "io.github.costajohnt/oss-autopilot",
+  "io.github.cyanheads/obsidian-mcp-server",
+  "io.github.gui-smoura/ecobrasil-mcp",
+  "io.github.jefgmz/ableton-cadence",
+  "io.github.joowani/tree-sitter-mcp-server",
+  "io.github.kaiser-data/kitsune-mcp",
+  "io.github.khsarvar/siftdog",
+  "io.github.labstack/monk",
+  "io.github.matryoshka-paradigms/business-frameworks",
+  "io.github.moxno/privacyscrubber-mcp",
+  "io.github.qingkuai-js/qingkuai-mcp-server",
+  "io.github.reynolds-uk/validationroom",
+  "io.github.rxlee123/agent-trace-mcp-server",
+  "io.github.rxlee123/mcp-server-starter-core",
+  "io.github.rxlee123/rag-eval-mcp-server",
+  "io.github.scrape-badger/scrapebadger",
+  "io.github.shashwatgtm/gtm-alpha-consultant",
+  "io.github.transistorsoft/background-geolocation-mcp",
+  "io.microlink/mcp",
+  "site.chatgpt.greatclock512.aia-mcp/aia"
+ ],
+ "servers_after": 91412,
+ "servers_before": 91407,
+ "since": "2026-12-13T18:54:35Z",
+ "status_change": [],
+ "top_new_publishers": [
+  [
+   "au.com.rewardspoints",
+   1
+  ],
+  [
+   "com.apisamurai",
+   1
+  ],
+  [
+   "com.stitchingvoices",
+   1
+  ],
+  [
+   "io.github.psvcyber",
+   1
+  ],
+  [
+   "no.finnarkitekt",
+   1
+  ]
+ ]
+}

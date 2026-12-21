@@ -1,0 +1,68 @@
+# Factcard
+
+**Know what your model reads.**
+
+Before an AI model picks a tool or delegates to another agent, it reads text written by third parties: MCP tool descriptions and server instructions, A2A Agent Cards, Agent Skills. This repository measures that text: how much there is, what it claims, who can prove they wrote it, and what happens when several sources compete for the same task.
+
+It is an independent, non-commercial observatory. Everything here is reproducible from the scripts in `research/` and `observatory/`.
+
+## Baseline (December 2026)
+
+| Indicator | Value | Source |
+|---|---|---|
+| Public A2A Agent Cards found in a 36.1 M-domain crawl | 310 | SECCARD corpus |
+| Of which cryptographically signed | 0 | SECCARD corpus |
+| Hosts serving a card, found through cards published on GitHub | 580 (16 with a signature, 11 of which verify: [signatures](docs/data/2026-12-a2a-signatures.md)) | [A2A cards on GitHub](docs/data/2026-12-a2a-github-cards.md) |
+| Card domains publishing an agent DNS record (DNS-AID, ANS, ApertoID…) | 14 DNS-AID, none pinning the card | [DNS adoption](docs/data/2026-12-dns-adoption.md) |
+| Servers in the official MCP registry | ≈ 90,400 (≈ 800 new per day) | [MCP registry](docs/data/2026-12-mcp-registry.md) |
+| Remote MCP servers answering `tools/list` without authentication | 52 % | three samples of 3,000 hosts |
+| Text a model reads per open MCP server (median) | ≈ 3,400 characters | same |
+| Servers sending instructions to the model | ≈ 80 % | same |
+| Servers with explicit, correct selection pressure | ≈ 0.5 % | [calibration](docs/data/2026-12-pressure-calibration.md) |
+| Servers whose tools changed within 24 h | 8 % | 108 servers seen twice |
+| Real MCP configurations (≥ 5 servers) with competing tools | 24 to 47 % | [inventories](docs/data/2026-12-inventory-collisions.md), 11,172 configurations |
+
+Full indicator definitions: [docs/03-signals.md](docs/03-signals.md).
+
+## What is in this repository
+
+| Path | Content |
+|---|---|
+| `docs/data/` | One note per measurement: method, results, limits |
+| `docs/data/raw/` | Aggregated outputs of the scripts (no raw third-party text) |
+| `docs/08-factcard-spec.md`, `spec/` | Draft specification of the Factcard fiche (facts, claims, pressure, diff, inventory) |
+| `research/` | Measurement scripts, Python standard library only |
+| `observatory/` | Daily archive code, fixed panels (MCP servers, A2A cards), opt-out list, daily indicator series (`archive/summary.jsonl`) |
+
+## Principles
+
+- **Measure, don't judge.** No scores, no rankings of named publishers. Quotations are verbatim; authors of text addressed to the model are not named.
+- **Publish error rates.** Detection rules are evaluated on samples drawn after the rules were frozen; the held-out figure is the one reported.
+- **Neutral on technology.** The same grid for every protocol and every draft standard.
+- **Read-only probing, with an opt-out.** See [PROBING.md](PROBING.md).
+
+## Credits
+
+A2A card corpus and adversarial sets: SECCARD (Guirao Aguilera, Misra, López-Morales, arXiv 2611.18887), CC BY 4.0. MCP data: the official MCP registry and public MCP servers.
+
+## MCP server
+
+The observatory's data is also available to AI assistants as a remote MCP server: `https://factcard.dev/mcp` (Streamable HTTP, read-only, no account, no state). Server Card: `https://factcard.dev/mcp/server-card`. Registry name: `dev.factcard/observatory` ([server.json](server.json)).
+
+| Tool | Returns |
+|---|---|
+| `get_latest_indicators` | The indicators of one day (default: the latest pass) |
+| `get_indicator_history` | One row per day with the main indicators |
+| `get_recent_changes` | The latest entries of the change feed |
+| `list_measurement_notes`, `get_measurement_note` | The measurement notes: method, sample, results, error rates, limits |
+
+It serves the same public files as the site (code: [worker.js](worker.js)) and calls no other host. Its own tool descriptions pass the observatory's pressure and selection-framing rules with no flag.
+
+## Follow and cite
+
+- **Change feed**: [feed.xml](https://factcard.dev/feed.xml) (Atom) or [feed.json](https://factcard.dev/feed.json) (JSON Feed), one entry per daily pass, notable changes first. Counts only; rebuilt from `observatory/archive/summary.jsonl` by `observatory/feed.py`.
+- **Monthly snapshots**: at the start of each month the previous month is tagged `snapshot-YYYY-MM` and published as a release; each release is archived on Zenodo with its own DOI. Cite the snapshot you used ([CITATION.cff](CITATION.cff)).
+
+## Licence
+
+Code: MIT ([LICENSE](LICENSE)). Documentation and data: CC BY 4.0 ([LICENSE-data.md](LICENSE-data.md)).

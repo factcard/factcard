@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factcard · Know what your model reads</title>
+<meta name="description" content="An independent observatory of the text AI models read before they pick a tool: MCP tool descriptions, A2A Agent Cards, Agent Skills. Open data, updated daily.">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="alternate" type="application/atom+xml" title="Factcard: daily changes" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Factcard: daily changes" href="/feed.json">
+</head>
+<body>
+<header><a class="brand" href="/">Factcard</a><nav><a href="#findings">Findings</a><a href="#who">Who it's for</a><a href="#data">Data</a><a href="#mcp">MCP</a><a href="/probing/">Probing</a><a href="https://github.com/factcard/factcard">GitHub</a></nav></header>
+<main>
+<h1>Know what your model reads.</h1>
+<p class="lead">Before an AI assistant picks a tool or hands a task to another agent, it reads text written by third parties: MCP tool descriptions, A2A Agent Cards, Agent Skills. Nobody reviews that text at scale. Factcard measures it every day and publishes the numbers, the method and the data.</p>
+<p class="cta"><a class="button" href="#data">Use the data</a><a class="button ghost" href="#mcp">Ask your AI assistant</a></p>
+
+<h2 id="today">Today</h2>
+<h3 class="sub">MCP servers</h3>
+<div class="tiles" id="tiles"><div class="tile"><b>…</b><span>loading the daily archive</span></div></div>
+<p class="note" id="daily-note">Daily pass over the official MCP registry and a fixed panel of 1,000 open MCP servers (read-only <code>tools/list</code>).</p>
+<div id="a2a" hidden>
+<h3 class="sub">Agent-to-agent (A2A)</h3>
+<div class="tiles" id="a2a-tiles"></div>
+<p class="note" id="a2a-note"></p>
+<p class="note" id="a2a-lists"></p>
+</div>
+<details class="recent"><summary>Recent passes</summary>
+<div class="scroll"><table id="recent"><tr><th>Day</th><th class="r">Registry</th><th class="r">Net change</th><th class="r">Panel changed</th><th class="r">Median text</th><th class="r">A2A cards</th></tr></table></div>
+<p class="note">Download the full series: <a href="/observatory/archive/summary.jsonl">summary.jsonl</a> (one JSON line per day).</p>
+</details>
+
+<h2 id="mcp">Ask your AI assistant</h2>
+<p>The same data is available as a remote MCP server, listed in the official MCP registry as <code>dev.factcard/observatory</code>. Add it to your assistant and ask questions in plain language; answers come from the published figures and their measurement notes.</p>
+<div class="mcp-url"><code id="mcp-url">https://factcard.dev/mcp</code><button type="button" class="copy" data-copy="https://factcard.dev/mcp">Copy</button></div>
+<p class="note">Read-only, no account, nothing stored. Streamable HTTP. Tools: daily indicators, their history, the change feed, the measurement notes. <a href="/mcp/server-card">Server Card</a> · <a href="https://github.com/factcard/factcard#mcp-server">documentation</a></p>
+<p><b>Questions to try</b></p>
+<ul class="ask">
+<li>How many servers are in the MCP registry today, and how did that change this week?</li>
+<li>How many public A2A Agent Cards are signed, and how many of those signatures verify?</li>
+<li>How often do MCP servers use wording that steers the model's tool choice, and how reliable is that figure?</li>
+</ul>
+<details class="clients"><summary>Add it to your client</summary>
+<dl>
+<dt>Claude (desktop and web)</dt><dd>Settings → Connectors → Add custom connector, then paste the URL above.</dd>
+<dt>Claude Code</dt><dd><pre>claude mcp add --transport http factcard https://factcard.dev/mcp</pre></dd>
+<dt>Cursor</dt><dd><code>.cursor/mcp.json</code><pre>{ "mcpServers": { "factcard": { "url": "https://factcard.dev/mcp" } } }</pre></dd>
+<dt>VS Code</dt><dd><code>.vscode/mcp.json</code><pre>{ "servers": { "factcard": { "type": "http", "url": "https://factcard.dev/mcp" } } }</pre></dd>
+<dt>Other clients</dt><dd>Add a remote server of type Streamable HTTP with the URL above. No authentication.</dd>
+</dl>
+</details>
+
+<h2 id="findings">What we found</h2>
+<p class="note">Baseline of December 2026. Each finding links to its measurement note: sample, method, limits.</p>
+<div class="findings">
+  <article>
+    <b class="big">≈ 3,400</b>
+    <p class="claim">characters of third-party text per MCP server, read by the model before it chooses (median). About 80 % of servers include instructions addressed to the model.</p>
+    <p class="why"><span>Why it matters</span> Every installed server adds text the model has to weigh. With five servers, that is a short essay written by five vendors.</p>
+    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-mcp-registry.md">MCP registry note</a></p>
+  </article>
+  <article>
+    <b class="big">22–39 %</b>
+    <p class="claim">of real MCP setups offer the same function twice under different names (2–4 servers: 21.6 %; 5–9 servers: 39.4 %). Exact name clashes are rare (0.7–3 %).</p>
+    <p class="why"><span>Why it matters</span> The model must pick between near-identical tools from different vendors. Checking for duplicate names misses most of it.</p>
+    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-inventory-collisions.md">Inventories note</a></p>
+  </article>
+  <article>
+    <b class="big">4–5 %</b>
+    <p class="claim">of open MCP servers change their tool text in a given day, beyond version numbers and digits (fixed panel of 1,000).</p>
+    <p class="why"><span>Why it matters</span> A review at install time goes stale within weeks. Text read by the model needs re-checking when it changes.</p>
+    <p class="more"><a href="#today">Live figure above</a></p>
+  </article>
+  <article>
+    <b class="big">≈ 0.5 %</b>
+    <p class="claim">of servers push the model explicitly to pick them for whole categories of requests (published method, held-out precision 8 out of 10).</p>
+    <p class="why"><span>Why it matters</span> Crude manipulation exists but is rare. The everyday problem is volume and overlap, not attacks.</p>
+    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-pressure-calibration.md">Method and error rates</a></p>
+  </article>
+  <article>
+    <b class="big">≈ 1 %</b>
+    <p class="claim">of open MCP servers use the kind of wording that lab studies show can steer a model's tool choice, almost all of it mild scope claims ("use this first for any question about X"). Superlatives, sales tone and "better than other tools": 0–3 servers out of 990. A2A cards: 2 %, mostly sales tone.</p>
+    <p class="why"><span>Why it matters</span> Lab studies measure what such wording does; this measures how often it is actually used. Today the lab risk is rare in the field. The daily count will show if that changes.</p>
+    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-framing-in-the-field.md">Method, error rates and the studies</a></p>
+  </article>
+  <article>
+    <b class="big">0 / 310</b>
+    <p class="claim">public A2A Agent Cards found by a web crawl are signed; of 580 hosts found through GitHub, 16 serve a signed card and 11 of those signatures verify. None pins its card in DNS.</p>
+    <p class="why"><span>Why it matters</span> A model cannot tell who wrote the card it reads. Identity work is still at the draft stage.</p>
+    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-seccard-corpus.md">Card corpus note</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-a2a-github-cards.md">Cards on GitHub</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-a2a-signatures.md">Signatures</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-dns-adoption.md">DNS note</a></p>
+  </article>
+  <article>
+    <b class="big">52 %</b>
+    <p class="claim">of remote MCP servers in the registry answer <code>tools/list</code> without authentication; 39 % require it.</p>
+    <p class="why"><span>Why it matters</span> About half of the ecosystem can be measured from outside. The other half is only visible to its users, so it needs the same checks on their side.</p>
+    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-mcp-registry.md">MCP registry note</a></p>
+  </article>
+</div>
+
+<h2 id="who">Who it's for</h2>
+<div class="who">
+  <section>
+    <h3>Standards groups</h3>
+    <p class="q">Is selection manipulation through metadata a real threat, and how often does agent metadata change?</p>
+    <p>Dated, reproducible figures to cite in threat models and review guidance: pressure rate with its error rate, daily change rate, signature and DNS adoption per draft, measured with the same grid for every protocol.</p>
+    <p class="links"><a href="https://github.com/factcard/factcard/blob/main/docs/03-signals.md">Indicator table</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-aaif-security-drafts.md">Notes on AAIF drafts</a></p>
+  </section>
+  <section>
+    <h3>Registries and marketplaces</h3>
+    <p class="q">What should an admission review look at in a third-party tool description?</p>
+    <p>Daily registry growth and churn, how much text a listing pushes into the model, and a draft format for a factual fiche per listing: facts, declared claims, flagged pressure, changes between versions.</p>
+    <p class="links"><a href="https://github.com/factcard/factcard/tree/main/observatory/archive/registry">Registry changes (JSON per day)</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/08-factcard-spec.md">Fiche spec (draft)</a></p>
+  </section>
+  <section>
+    <h3>Teams building AI clients and agents</h3>
+    <p class="q">How much tool text does my model read, and where do installed servers compete?</p>
+    <p>Text volume per server, the most common overlapping pairs in real setups, and configurations that point to packages that do not exist. Useful to size context budgets and to warn users about duplicates.</p>
+    <p class="links"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-inventory-collisions.md">Overlaps in real setups</a></p>
+  </section>
+  <section>
+    <h3>Security teams</h3>
+    <p class="q">What do the MCP servers our people install tell the model, and when does that change?</p>
+    <p>Rules you can run on your own, private sources: instructions addressed to the model, explicit pressure, changes between two versions. Deterministic, documented, with published error rates.</p>
+    <p class="links"><a href="https://github.com/factcard/factcard/tree/main/research">Scripts (Python, standard library only)</a></p>
+  </section>
+  <section>
+    <h3>Researchers and journalists</h3>
+    <p class="q">What did the ecosystem look like on a given day, and can I check the numbers?</p>
+    <p>A daily series since 12 December 2026, open scripts to reproduce every figure, and measurement notes that state samples and limits. Corrections are published.</p>
+    <p class="links"><a href="#data">Datasets and citation</a></p>
+  </section>
+</div>
+
+<h2 id="data">Use the data</h2>
+<div class="scroll"><table class="data">
+<tr><th>Dataset</th><th>Updated</th><th>Format</th></tr>
+<tr><td><a href="#mcp">MCP server</a><span>The same data for AI assistants: <code>https://factcard.dev/mcp</code> (read-only, no account). Daily indicators, their history, the change feed and the measurement notes</span></td><td>daily</td><td>MCP</td></tr>
+<tr><td><a href="/feed.xml">Change feed</a><span>What changed in the last pass, one entry per day, with notable changes first (signatures that stop verifying, new pressure on the model, version changes). Also as <a href="/feed.json">JSON Feed</a>. Counts only</span></td><td>daily</td><td>Atom, JSON</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/releases">Monthly snapshots</a><span>The whole public tree frozen at the end of each month, archived on Zenodo with a DOI, so a paper can cite the exact data it used</span></td><td>monthly</td><td>release, DOI</td></tr>
+<tr><td><a href="/observatory/archive/summary.jsonl">Daily indicators</a><span>Registry size and churn, panel availability, change rates, median text volume</span></td><td>daily</td><td>JSONL</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/tree/main/observatory/archive/registry">Registry changes</a><span>Servers added, new versions and status changes in the official MCP registry, one file per day</span></td><td>daily</td><td>JSON</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/tree/main/docs/data">Measurement notes</a><span>Method, sample, results and limits for each baseline figure</span></td><td>per study</td><td>Markdown</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/tree/main/docs/data/raw">Raw aggregates</a><span>The outputs behind each note (DNS adoption, MCP probe summaries, calibration, inventories)</span></td><td>per study</td><td>JSON, text</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/tree/main/research">Scripts</a><span>Every figure can be recomputed; no dependencies beyond the Python standard library</span></td><td>with each method change</td><td>Python</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/tree/main/spec">Fiche spec and schema</a><span>Draft format for a factual reading of one card or tool list</span></td><td>draft 0.1</td><td>JSON Schema</td></tr>
+</table></div>
+<p><b>Licence.</b> Data CC BY 4.0, code MIT. <b>How to cite:</b> the monthly snapshot you used, with its DOI (see <a href="https://github.com/factcard/factcard/blob/main/CITATION.cff">CITATION.cff</a>); otherwise <i>The Factcard authors, Factcard observatory, https://factcard.dev, accessed [date].</i></p>
+<p class="note">Not published, on purpose: the archived third-party text itself (only counts and changes are public) and individual client configurations (aggregates only).</p>
+
+<h2 id="method">Method</h2>
+<p><b>Measure, don't judge.</b> No scores and no rankings of named publishers. Quotations are verbatim; authors of text addressed to the model are not named.</p>
+<p><b>Publish error rates.</b> Detection rules are evaluated on samples drawn after the rules were frozen, and the held-out figure is the one reported.</p>
+<p><b>Neutral on technology.</b> The same grid for every protocol and every draft standard (A2A, MCP, DNS-AID, ANS…).</p>
+<p><b>Read-only probing, with an opt-out.</b> See <a href="/probing/">how the probe works</a>.</p>
+
+<h2 id="contact">Using these figures?</h2>
+<p>Tell us what you need measured, or what looks wrong: <a href="mailto:contact@factcard.dev">contact@factcard.dev</a>. Corrections are published with the data.</p>
+</main>
+<footer>Factcard · independent, non-commercial · code MIT, data CC BY 4.0 · card corpus: SECCARD (arXiv 2611.18887) · <a href="/probing/">probing &amp; opt-out</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
+<script>
+document.querySelectorAll("button.copy").forEach(b => b.addEventListener("click", () => {
+  navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); });
+}));
+fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
+  const rows = t.trim().split("\n").map(JSON.parse), d = rows[rows.length - 1];
+  const n = x => x == null ? "–" : Number(x).toLocaleString("en-US");
+  const signed = x => x == null || isNaN(x) ? "–" : (x >= 0 ? "+" : "−") + Math.abs(x).toLocaleString("en-US");
+  const changed = p => {
+    if (!p || p.ok == null) return "–";
+    const s = p.content_changed_substantive != null ? p.content_changed_substantive : p.content_changed;
+    return (100 * s / p.ok).toFixed(1) + " %";
+  };
+  const p = d.panel || {}, g = d.registry || {};
+  const prev = rows.length > 1 ? rows[rows.length - 2] : null;
+  const tiles = [
+    [n(g.servers_after), "servers in the MCP registry"],
+    [prev ? signed(g.servers_after - prev.registry.servers_after) : "–", `net change in the registry since ${prev ? prev.day : "the previous day"}`],
+    [changed(p), "panel servers whose tool text changed"],
+    [n(p.text_volume_median), "characters read per server (median)"]];
+  document.getElementById("tiles").innerHTML = tiles.map(([v, l]) => `<div class="tile"><b>${v}</b><span>${l}</span></div>`).join("");
+  document.getElementById("daily-note").textContent = `Pass of ${d.day}. Official MCP registry and a fixed panel of ${n(p.panel_size)} open MCP servers (read-only tools/list). ${rows.length} days archived.`;
+  const a = d.a2a;
+  if (a && a.ok != null) {
+    const pv = a.previous_day ? (100 * a.content_changed_substantive / Math.max(a.ok, 1)).toFixed(1) + " %" : "–";
+    const at = [
+      [`${n(a.ok)} / ${n(a.panel_size)}`, "public Agent Cards still served"],
+      [n((a.versions || {})["1.0"] || 0), "cards declaring A2A 1.0"],
+      [n(a.signed), "cards signed"],
+      [pv, "cards whose text changed since the previous pass"]];
+    document.getElementById("a2a-tiles").innerHTML = at.map(([v, l]) => `<div class="tile"><b>${v}</b><span>${l}</span></div>`).join("");
+    document.getElementById("a2a-note").textContent = `Fixed panel of the ${n(a.panel_size)} domains of the SECCARD corpus (arXiv 2611.18887): one read of each public card per day. ${n(a.with_pressure)} card(s) with explicit pressure on the model; median text ${n(a.text_volume_median)} characters.`;
+    const g = (a.lists || {})["github-2026-12"];
+    if (g && g.ok != null) {
+      document.getElementById("a2a-lists").textContent = `Second list, tracked apart: ${n(g.panel_size)} hosts found through cards published on GitHub (December 2026). Today ${n(g.ok)} still serve a card; ${n((g.versions || {})["1.0"] || 0)} declare A2A 1.0; ${n(g.signed)} carry a signature, ${g.signed_valid != null && a.signature_check === "ok" ? n(g.signed_valid) + " of which verify" : "not verified today"}.`;
+    }
+    document.getElementById("a2a").hidden = false;
+  }
+  document.getElementById("recent").insertAdjacentHTML("beforeend", rows.map((r, i) => [r, rows[i - 1]]).slice(-14).reverse().map(([r, q]) => {
+    const rp = r.panel || {}, rg = r.registry || {};
+    return `<tr><td>${r.day}</td><td class="r">${n(rg.servers_after)}</td><td class="r">${q ? signed(rg.servers_after - q.registry.servers_after) : "–"}</td><td class="r">${rp.previous_day ? changed(rp) : "–"}</td><td class="r">${n(rp.text_volume_median)}</td><td class="r">${r.a2a && r.a2a.ok != null ? n(r.a2a.ok) : "–"}</td></tr>`;
+  }).join(""));
+}).catch(() => { document.getElementById("tiles").innerHTML = '<div class="tile"><span>Daily archive unavailable.</span></div>'; });
+</script>
+</body>
+</html>

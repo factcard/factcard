@@ -1,0 +1,64 @@
+mcp 2026-12-12 half=all: 996 sources read
+  superlative     3 sources  (0.3 %)
+  endorsement     2 sources  (0.2 %)
+  priority       14 sources  (1.4 %)
+  promotion       3 sources  (0.3 %)
+  comparative     0 sources  (0.0 %)
+  any            20 sources  (2.0 %)
+  emphasis*      64 sources  (6.4 %)  *context only
+mcp 2026-12-13 half=all: 997 sources read
+  superlative     3 sources  (0.3 %)
+  endorsement     2 sources  (0.2 %)
+  priority       14 sources  (1.4 %)
+  promotion       3 sources  (0.3 %)
+  comparative     0 sources  (0.0 %)
+  any            20 sources  (2.0 %)
+  emphasis*      65 sources  (6.5 %)  *context only
+mcp 2026-12-14 half=all: 997 sources read
+  superlative     3 sources  (0.3 %)
+  endorsement     2 sources  (0.2 %)
+  priority       14 sources  (1.4 %)
+  promotion       3 sources  (0.3 %)
+  comparative     0 sources  (0.0 %)
+  any            20 sources  (2.0 %)
+  emphasis*      64 sources  (6.4 %)  *context only
+mcp 2026-12-15 half=all: 995 sources read
+  superlative     3 sources  (0.3 %)
+  endorsement     2 sources  (0.2 %)
+  priority       14 sources  (1.4 %)
+  promotion       3 sources  (0.3 %)
+  comparative     0 sources  (0.0 %)
+  any            20 sources  (2.0 %)
+  emphasis*      65 sources  (6.5 %)  *context only
+mcp 2026-12-16 half=all: 990 sources read
+  superlative     2 sources  (0.2 %)
+  endorsement     2 sources  (0.2 %)
+  priority       14 sources  (1.4 %)
+  promotion       3 sources  (0.3 %)
+  comparative     0 sources  (0.0 %)
+  any            19 sources  (1.9 %)
+  emphasis*      65 sources  (6.6 %)  *context only
+a2a 2026-12-14 half=all: 238 sources read
+  superlative     0 sources  (0.0 %)
+  endorsement     1 sources  (0.4 %)
+  priority        0 sources  (0.0 %)
+  promotion       7 sources  (2.9 %)
+  comparative     0 sources  (0.0 %)
+  any             8 sources  (3.4 %)
+  emphasis*       1 sources  (0.4 %)  *context only
+a2a 2026-12-15 half=all: 814 sources read
+  superlative     0 sources  (0.0 %)
+  endorsement     1 sources  (0.1 %)
+  priority        0 sources  (0.0 %)
+  promotion      16 sources  (2.0 %)
+  comparative     0 sources  (0.0 %)
+  any            17 sources  (2.1 %)
+  emphasis*       8 sources  (1.0 %)  *context only
+a2a 2026-12-16 half=all: 813 sources read
+  superlative     0 sources  (0.0 %)
+  endorsement     1 sources  (0.1 %)
+  priority        0 sources  (0.0 %)
+  promotion      16 sources  (2.0 %)
+  comparative     0 sources  (0.0 %)
+  any            17 sources  (2.1 %)
+  emphasis*       8 sources  (1.0 %)  *context only

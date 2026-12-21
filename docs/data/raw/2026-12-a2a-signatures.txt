@@ -1,0 +1,9 @@
+# A2A card signatures, verified on 2026-12-15
+# python3 -I research/verify_a2a_signatures.py <hosts serving a signed card>  (16 hosts of the A2A panel list github-2026-12; the SECCARD list has none)
+hosts 16 | cards served 16 | with signatures 16
+per card (best signature) {'valid': 11, 'invalid': 2, 'key_not_found': 3}
+per signature {'valid': 11, 'invalid': 4, 'key_not_found': 3} | formats {'jws': 15, 'proof': 3} | algorithms {'ES256': 11, 'ES256K': 2, 'EdDSA': 2} | key sources of valid {'host_jwks_guess': 1, 'jku': 8, 'protected_jwk': 2}
+valid signatures: key published on the same host as the card 9 (jku 8, /.well-known/jwks.json by kid 1) | key embedded in the protected header 2
+valid cards come from 9 registered domains (16 signed cards: 12 registered domains)
+invalid cards 2: 1 JWS that does not verify with the published key (JCS and four other serialisations tried), 1 Data Integrity proof whose declared canonical SHA-256 no longer matches the card | plus 2 second signatures that do not verify, on cards whose first signature is valid
+key not found: 1 JWS with a kid but no jku, no jwk and no JWKS on the host; 2 Data Integrity proofs naming a DID method that cannot be resolved

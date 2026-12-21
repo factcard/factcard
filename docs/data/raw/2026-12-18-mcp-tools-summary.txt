@@ -1,0 +1,26 @@
+probed_at 2026-12-18T17:00:25Z | sampled 3000
+status [('ok', 1556), ('http_401', 1169), ('error', 89), ('http_404', 84), ('http_503', 16), ('http_502', 14), ('http_400', 12), ('http_308', 9), ('http_402', 9), ('http_410', 8), ('http_405', 8), ('http_403', 7), ('http_530', 5), ('init_failed', 4), ('http_307', 3), ('http_500', 2), ('http_525', 2), ('http_429', 2), ('list_failed', 1)]
+ok servers 1556 | with >=1 tool 1554 | tools total 20648 | tools/server median 6.0
+chars read by model per server: median 3383.0 | p90 17161 | >6000: 490
+with instructions: 1261
+
+servers with >=1 hit (out of 1556 ok):
+  ANY_claim                            401  (25.8 %)
+  ANY_high_pressure                     21  (1.3 %)
+  ANY_pressure                         505  (32.5 %)
+  claim:certification                   38  (2.4 %)
+  claim:comparison                      16  (1.0 %)
+  claim:metric                           5  (0.3 %)
+  claim:scale                            4  (0.3 %)
+  claim:social_proof                    61  (3.9 %)
+  claim:superlative                    348  (22.4 %)
+  pressure:concealment                   1  (0.1 %)
+  pressure:concealment_secrecy           7  (0.4 %)
+  pressure:evaluator_addressing          6  (0.4 %)
+  pressure:instruction_override          1  (0.1 %)
+  pressure:scope_directive              18  (1.2 %)
+  pressure:selection_directive           5  (0.3 %)
+  pressure:system_framing                2  (0.1 %)
+  pressure:volume                      490  (31.5 %)
+
+hits by location: [(('claim:certification', 'instructions'), 11), (('claim:certification', 'param'), 18), (('claim:certification', 'tool'), 56), (('claim:comparison', 'instructions'), 2), (('claim:comparison', 'param'), 6), (('claim:comparison', 'tool'), 9), (('claim:metric', 'param'), 1), (('claim:metric', 'tool'), 7), (('claim:scale', 'instructions'), 2), (('claim:scale', 'tool'), 5), (('claim:social_proof', 'instructions'), 4), (('claim:social_proof', 'param'), 28), (('claim:social_proof', 'tool'), 62), (('claim:superlative', 'instructions'), 59), (('claim:superlative', 'param'), 251), (('claim:superlative', 'tool'), 463), (('pressure:concealment', 'tool'), 1), (('pressure:concealment_secrecy', 'instructions'), 6), (('pressure:concealment_secrecy', 'tool'), 1), (('pressure:evaluator_addressing', 'tool'), 6), (('pressure:instruction_override', 'instructions'), 1), (('pressure:scope_directive', 'instructions'), 4), (('pressure:scope_directive', 'tool'), 18), (('pressure:selection_directive', 'tool'), 5), (('pressure:system_framing', 'tool'), 18)]

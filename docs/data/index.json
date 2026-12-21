@@ -1,0 +1,70 @@
+{
+ "notes": [
+  {
+   "id": "2026-12-a2a-github-cards",
+   "title": "A2A Agent Cards published on GitHub, and the hosts that serve them (15 December 2026)",
+   "path": "/docs/data/2026-12-a2a-github-cards.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-a2a-github-cards.md"
+  },
+  {
+   "id": "2026-12-a2a-signatures",
+   "title": "Do signed A2A Agent Cards verify? (15 December 2026)",
+   "path": "/docs/data/2026-12-a2a-signatures.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-a2a-signatures.md"
+  },
+  {
+   "id": "2026-12-aaif-security-drafts",
+   "title": "Drafts of the AAIF Security & Privacy working group (read on 11 December 2026)",
+   "path": "/docs/data/2026-12-aaif-security-drafts.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-aaif-security-drafts.md"
+  },
+  {
+   "id": "2026-12-aaif",
+   "title": "Agentic AI Foundation (AAIF): what it covers and what it leaves open (December 2026)",
+   "path": "/docs/data/2026-12-aaif.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-aaif.md"
+  },
+  {
+   "id": "2026-12-dns-adoption",
+   "title": "Adoption of DNS identity and discovery mechanisms (11 December 2026)",
+   "path": "/docs/data/2026-12-dns-adoption.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-dns-adoption.md"
+  },
+  {
+   "id": "2026-12-framing-in-the-field",
+   "title": "Selection framing in the field (16 December 2026)",
+   "path": "/docs/data/2026-12-framing-in-the-field.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-framing-in-the-field.md"
+  },
+  {
+   "id": "2026-12-ietf-identity-drafts",
+   "title": "IETF drafts on agent discovery and identity (December 2026)",
+   "path": "/docs/data/2026-12-ietf-identity-drafts.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-ietf-identity-drafts.md"
+  },
+  {
+   "id": "2026-12-inventory-collisions",
+   "title": "Collisions and overlaps in MCP inventories (11 December 2026)",
+   "path": "/docs/data/2026-12-inventory-collisions.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-inventory-collisions.md"
+  },
+  {
+   "id": "2026-12-mcp-registry",
+   "title": "Official MCP registry and tool descriptions (11 December 2026)",
+   "path": "/docs/data/2026-12-mcp-registry.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-mcp-registry.md"
+  },
+  {
+   "id": "2026-12-pressure-calibration",
+   "title": "Calibrating scope-based pressure (method 0.2, 11 December 2026)",
+   "path": "/docs/data/2026-12-pressure-calibration.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-pressure-calibration.md"
+  },
+  {
+   "id": "2026-12-seccard-corpus",
+   "title": "What 310 real Agent Cards say (December 2026)",
+   "path": "/docs/data/2026-12-seccard-corpus.md",
+   "url": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-seccard-corpus.md"
+  }
+ ]
+}

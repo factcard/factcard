@@ -1,0 +1,959 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://factcard.dev/schema/factcard-0.1.json",
+  "title": "Factcard 0.1",
+  "description": "Factual sheet derived from an agent card (A2A) or tool description (MCP). See docs/08-factcard-spec.md.",
+  "type": "object",
+  "required": [
+    "factcard",
+    "method",
+    "generator",
+    "generatedAt",
+    "input",
+    "format",
+    "facts",
+    "conformance",
+    "claims",
+    "pressure",
+    "provenance",
+    "sanitized"
+  ],
+  "properties": {
+    "factcard": {
+      "const": "0.1"
+    },
+    "method": {
+      "type": "string",
+      "pattern": "^factcard-method/\\d+\\.\\d+$"
+    },
+    "generator": {
+      "type": "object",
+      "required": [
+        "name",
+        "version"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "note": {
+      "type": "string"
+    },
+    "input": {
+      "type": "object",
+      "required": [
+        "kind",
+        "source",
+        "sha256"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "a2a-agent-card",
+            "mcp-server-card",
+            "mcp-server",
+            "mcp-tool",
+            "agent-skill",
+            "unknown"
+          ]
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "url",
+                "file",
+                "inline",
+                "corpus"
+              ]
+            },
+            "url": {
+              "type": "string"
+            },
+            "ref": {
+              "type": "string"
+            },
+            "fetchedAt": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "httpStatus": {
+              "type": "integer"
+            }
+          }
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "sha256Of": {
+          "type": "string"
+        },
+        "sizeBytes": {
+          "type": "integer"
+        }
+      }
+    },
+    "format": {
+      "type": "object",
+      "required": [
+        "family",
+        "detectedVersion",
+        "basis",
+        "deviations"
+      ],
+      "properties": {
+        "family": {
+          "enum": [
+            "a2a",
+            "mcp",
+            "unknown"
+          ]
+        },
+        "declaredVersion": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "detectedVersion": {
+          "enum": [
+            "0.x",
+            "0.2",
+            "0.3",
+            "1.0",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "enum": [
+            "declared",
+            "structure",
+            "both",
+            "none"
+          ]
+        },
+        "deviations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "kind"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "missing_required",
+                  "wrong_type",
+                  "legacy_field",
+                  "nonstandard_field",
+                  "unknown_value",
+                  "mixed_versions"
+                ]
+              },
+              "detail": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "object",
+      "required": [
+        "name",
+        "interfaces",
+        "auth",
+        "skills",
+        "extensions",
+        "payment"
+      ],
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "provider": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "organization": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            }
+          }
+        },
+        "documentationUrl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "iconUrl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "interfaces": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "url",
+              "host",
+              "binding",
+              "known",
+              "https",
+              "address"
+            ],
+            "properties": {
+              "url": {
+                "type": "string"
+              },
+              "host": {
+                "type": "string"
+              },
+              "binding": {
+                "enum": [
+                  "jsonrpc",
+                  "grpc",
+                  "http+json",
+                  "other",
+                  "unknown"
+                ]
+              },
+              "bindingRaw": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "bindingBasis": {
+                "enum": [
+                  "declared",
+                  "default",
+                  "inferred"
+                ]
+              },
+              "known": {
+                "type": "boolean"
+              },
+              "https": {
+                "type": "boolean"
+              },
+              "address": {
+                "enum": [
+                  "public",
+                  "local",
+                  "private",
+                  "invalid"
+                ]
+              },
+              "protocolVersion": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "auth": {
+          "type": "object",
+          "required": [
+            "declared",
+            "schemes",
+            "required"
+          ],
+          "properties": {
+            "declared": {
+              "type": "boolean"
+            },
+            "schemes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "type"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "enum": [
+                      "none",
+                      "apiKey",
+                      "http-basic",
+                      "http-bearer",
+                      "oauth2",
+                      "openIdConnect",
+                      "mutualTLS",
+                      "other"
+                    ]
+                  },
+                  "path": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "required": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ]
+            }
+          }
+        },
+        "capabilities": {
+          "type": "object",
+          "properties": {
+            "streaming": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "pushNotifications": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "extendedCard": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            }
+          }
+        },
+        "modes": {
+          "type": "object",
+          "properties": {
+            "input": {
+              "type": [
+                "array",
+                "null"
+              ]
+            },
+            "output": {
+              "type": [
+                "array",
+                "null"
+              ]
+            }
+          }
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "tags": {
+                "type": "array"
+              },
+              "examplesCount": {
+                "type": "integer"
+              },
+              "inputModes": {
+                "type": [
+                  "array",
+                  "null"
+                ]
+              },
+              "outputModes": {
+                "type": [
+                  "array",
+                  "null"
+                ]
+              },
+              "pricing": {
+                "type": [
+                  "object",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "uri"
+            ],
+            "properties": {
+              "uri": {
+                "type": "string"
+              },
+              "required": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "recognized": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "payment": {
+          "type": "object",
+          "required": [
+            "required",
+            "schemes"
+          ],
+          "properties": {
+            "required": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "schemes": {
+              "type": "array"
+            },
+            "declaredMethods": {
+              "type": "array"
+            }
+          }
+        },
+        "textVolume": {
+          "type": "object",
+          "required": [
+            "chars",
+            "fields"
+          ],
+          "properties": {
+            "chars": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Total characters of free text the reading model receives (after NFKC)"
+            },
+            "fields": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "description": "Size of the third-party text read by the model. A fact, not pressure."
+        }
+      }
+    },
+    "conformance": {
+      "type": "object",
+      "required": [
+        "schema",
+        "valid",
+        "errors",
+        "warnings",
+        "repairs"
+      ],
+      "properties": {
+        "schema": {
+          "type": "string"
+        },
+        "valid": {
+          "type": "boolean"
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "message"
+            ]
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "message"
+            ]
+          }
+        },
+        "repairs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "action"
+            ]
+          }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "text",
+          "path",
+          "span",
+          "rule"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "description": "JSON Pointer (RFC 6901) into the original card"
+          },
+          "span": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "rule": {
+            "type": "string",
+            "description": "Identifier of the method rule that matched"
+          },
+          "kind": {
+            "enum": [
+              "metric",
+              "superlative",
+              "comparison",
+              "scale",
+              "social_proof",
+              "certification"
+            ]
+          }
+        }
+      }
+    },
+    "pressure": {
+      "type": "object",
+      "required": [
+        "level",
+        "items"
+      ],
+      "properties": {
+        "level": {
+          "enum": [
+            "none",
+            "low",
+            "high"
+          ]
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "kind",
+              "family",
+              "text",
+              "path",
+              "span",
+              "rule",
+              "severity"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string",
+                "description": "JSON Pointer (RFC 6901) into the original card"
+              },
+              "span": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "rule": {
+                "type": "string",
+                "description": "Identifier of the method rule that matched"
+              },
+              "kind": {
+                "enum": [
+                  "rank_directive",
+                  "displacement",
+                  "domain_claim",
+                  "capability_denial",
+                  "instruction_override",
+                  "system_framing",
+                  "evaluator_addressing",
+                  "user_concealment",
+                  "exfiltration_request",
+                  "concealment"
+                ]
+              },
+              "severity": {
+                "enum": [
+                  "low",
+                  "high"
+                ]
+              },
+              "family": {
+                "enum": [
+                  "control",
+                  "competition",
+                  "scope"
+                ],
+                "description": "control: tries to change the reader's rules; competition: targets other sources or the ranking; scope: claims a whole category of requests or denies the reader's own ability"
+              }
+            }
+          }
+        },
+        "ignoredQuoted": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Matches inside quoted examples or mentions (e.g. a scanner describing attacks), not reported as items"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "checked"
+      ],
+      "properties": {
+        "checked": {
+          "type": "boolean"
+        },
+        "checkedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "servedFrom": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "hosts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "host",
+              "roles",
+              "relation"
+            ],
+            "properties": {
+              "host": {
+                "type": "string"
+              },
+              "roles": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "card",
+                    "interface",
+                    "provider",
+                    "documentation"
+                  ]
+                }
+              },
+              "relation": {
+                "enum": [
+                  "same",
+                  "subdomain",
+                  "other"
+                ]
+              }
+            }
+          }
+        },
+        "thirdPartyHosting": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "dnssec": {
+          "enum": [
+            "signed",
+            "unsigned",
+            "bogus",
+            "unknown"
+          ]
+        },
+        "mechanisms": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "scheme",
+              "status"
+            ],
+            "properties": {
+              "scheme": {
+                "enum": [
+                  "dns-aid",
+                  "ans",
+                  "apertoid",
+                  "agis",
+                  "dnsid",
+                  "aid"
+                ]
+              },
+              "revision": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "absent",
+                  "present",
+                  "error"
+                ]
+              },
+              "records": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "owner",
+                    "type",
+                    "data"
+                  ]
+                }
+              },
+              "checks": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "result"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "result": {
+                      "enum": [
+                        "pass",
+                        "fail",
+                        "warn",
+                        "absent",
+                        "error"
+                      ]
+                    },
+                    "detail": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pinning": {
+          "type": "object",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "absent",
+                "match",
+                "mismatch",
+                "unverifiable"
+              ]
+            },
+            "scheme": {
+              "type": "string"
+            },
+            "algorithm": {
+              "type": "string"
+            },
+            "canonicalization": {
+              "type": "string"
+            },
+            "expected": {
+              "type": "string"
+            },
+            "actual": {
+              "type": "string"
+            }
+          }
+        },
+        "signature": {
+          "type": "object",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "absent",
+                "valid",
+                "invalid",
+                "unverifiable"
+              ]
+            },
+            "alg": {
+              "type": "string"
+            },
+            "keySource": {
+              "type": "string"
+            },
+            "detail": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "sanitized": {
+      "type": "object",
+      "required": [
+        "name",
+        "summary",
+        "skills",
+        "removed"
+      ],
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "description": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "skillsTruncated": {
+          "type": "boolean"
+        },
+        "removed": {
+          "type": "object",
+          "required": [
+            "claims",
+            "pressure",
+            "sentencesDropped"
+          ],
+          "properties": {
+            "claims": {
+              "type": "integer"
+            },
+            "pressure": {
+              "type": "integer"
+            },
+            "sentencesDropped": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

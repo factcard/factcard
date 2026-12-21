@@ -1,0 +1,17 @@
+files: 23142 {'ok': 22536, 'error:parse': 270, 'vide': 329, 'error:fetch': 7} | per client: {'claude_desktop': 3077, 'claude_code': 5992, 'cursor': 3816, 'vscode': 4592, 'windsurf': 4423, 'cline': 407, 'roo': 835}
+kept (non-empty, no forks and no example paths ): 20809
+distinct inventories: 11172 | servers per inventory: median 2.0, moyenne 3.8, p90 7, max 1720
+inventories ≥ 5 servers: 2792 | ≥ 10: 641
+server kinds: {'remote': 9246, 'local': 5862, 'binary': 5817, 'npm': 16185, 'pypi': 3864, 'oci': 1358, 'unknown': 202}
+most installed servers: [('npm:@playwright/mcp', 1284), ('npm:@upstash/context7-mcp', 1157), ('npm:@modelcontextprotocol/server-filesystem', 1019), ('local:index.js', 960), ('pypi:None', 826), ('remote:local', 824), ('npm:@modelcontextprotocol/server-sequential-thinking', 725), ('npm:@modelcontextprotocol/server-github', 701), ('npm:mcp-remote', 585), ('remote:api.githubcopilot.com/mcp/', 583), ('npm:@modelcontextprotocol/server-memory', 558), ('binary:cmd', 534), ('npm:chrome-devtools-mcp', 464), ('remote:mcp.context7.com/mcp', 422), ('npm:shadcn', 396), ('npm:@modelcontextprotocol/server-postgres', 325), ('npm:None', 287), ('binary:bash', 268), ('local:server.py', 265), ('npm:@supabase/mcp-server-supabase', 257), ('remote:learn.microsoft.com/api/mcp', 256), ('remote:mcp.supabase.com/mcp', 233), ('npm:@modelcontextprotocol/server-puppeteer', 212), ('npm:next-devtools-mcp', 209), ('unknown:None', 202)]
+
+inventories ≥ 2 servers: 7344 | with ≥ 2 servers of the same category: 1413 (19.2 %)
+   browser        458 (6.2 %)
+   docs_context   370 (5.0 %)
+   git_forge      342 (4.7 %)
+   database       289 (3.9 %)
+   web_search      93 (1.3 %)
+   memory          79 (1.1 %)
+   web_fetch       56 (0.8 %)
+   filesystem      54 (0.7 %)
+   thinking        17 (0.2 %)

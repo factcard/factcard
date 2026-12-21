@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.factcard/observatory",
+  "title": "Factcard observatory",
+  "description": "Daily, read-only measurements of the text AI models read from MCP servers and A2A agent cards.",
+  "websiteUrl": "https://factcard.dev",
+  "repository": {
+    "url": "https://github.com/factcard/factcard",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://factcard.dev/mcp"
+    }
+  ]
+}

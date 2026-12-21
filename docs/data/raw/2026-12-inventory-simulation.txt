@@ -1,0 +1,7 @@
+inventories of 10 servers, 2000 draws, among 1558 servers
+total volume read: median 66946 | p90 130065 | ≈ tokens median 16736
+inventories with ≥ 1 tool-name collision: 699 (35.0 %) | collisions per inventory, mean 0.66
+most frequent colliding names: [('search', 127), ('submitenquiry', 87), ('listcategories', 83), ('enquirydescribe', 79), ('enquiryfields', 79), ('getproduct', 55), ('fetch', 53), ('searchproducts', 29), ('listproducts', 20), ('getpricing', 20), ('getaccount', 14), ('listevents', 14), ('getusage', 13), ('datasetcolumns', 12), ('datasetsearch', 12)]
+inventories with a reference from one source to another's tool: 28 (1.4 %), of which displacement phrasing: 0
+inventories with ≥ 2 sources carrying a scope/competition claim: 4 (0.2 %)
+tool names shared by the most servers (out of 1,558): [('search', 67), ('listcategories', 54), ('submitenquiry', 49), ('enquiryfields', 46), ('enquirydescribe', 46), ('fetch', 40), ('getproduct', 40), ('searchproducts', 28), ('getpricing', 22), ('listproducts', 22), ('getquote', 21), ('searchcatalog', 21), ('getaccount', 19), ('whoami', 19), ('searchdocs', 19)]

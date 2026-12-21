@@ -1,0 +1,76 @@
+MAX_TOOLS=none | Top 263 Smithery (257 with tools), inventories of 5 weighted by useCount, 3000 draws
+volume read: median 409166 chars | p90 473814
+exact name collision: 1888 (62.9 %) [('websearch', 788), ('getcryptoprice', 758), ('checkdomain', 701), ('takescreenshot', 667), ('searchpubmed', 236), ('gmaillistlabels', 219), ('search', 159), ('coingeckogettrending', 122), ('searchrepos', 115), ('openlibrarygetauthor', 96)]
+functional overlap (≥ 2 sources, same category): 2117 (70.6 %)
+   web_search    1516 (50.5 %)
+   web_fetch     1245 (41.5 %)
+   browser        804 (26.8 %)
+   email_send     657 (21.9 %)
+   calendar       315 (10.5 %)
+   memory         297 (9.9 %)
+   github          86 (2.9 %)
+   sql             41 (1.4 %)
+≥ 2 sources with pressure: 6 (0.2 %)
+
+
+exact collisions in the top 100: [('search', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'fenglucc/ko-financial-data', 'deficlow/zipp', 'segellfosc-dev-ayfx/menjometre', 'listentosadhu/corpus', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('arcadelistapps', ['gmail', 'googlesheets', 'googlecalendar', 'slack', 'googledrive']), ('fetch', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('getcryptoprice', ['pipeworx/gateway', 'henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('searchstops', ['pipeworx/gateway', 'vbhjckfd/lad-lviv-ua', 'hithereiamaliff/mcp-malaysiatransit']), ('forget', ['pipeworx/gateway', 'pipeworx/pipeworx', 'memxus/memxus']), ('websearch', ['pipeworx/gateway', 'henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('searchrepos', ['pipeworx/gateway', 'nitrofire-q/gread', 'nexgendata-apify/github-mcp-server']), ('remember', ['pipeworx/gateway', 'pipeworx/pipeworx', 'memxus/memxus']), ('searchdocs', ['pipeworx/gateway', 'secureship/docs', 'bouch/pinescript']), ('recall', ['pipeworx/gateway', 'pipeworx/pipeworx', 'memxus/memxus']), ('compareentities', ['pipeworx/gateway', 'segellfosc-dev-ayfx/menjometre', 'pipeworx/pipeworx']), ('checkdomain', ['pipeworx/gateway', 'henry-ships/sparkforge', 'intake-triage/steadyfetch']), ('searchpubmed', ['pipeworx/gateway', 'adamamer20/paper-search-mcp-openai', 'TitanSneaker/paper-search-mcp-openai-v2']), ('searcharxiv', ['adamamer20/paper-search-mcp-openai', 'hamid-vakilzadeh/mcpsemanticscholar', 'TitanSneaker/paper-search-mcp-openai-v2'])]
+
+categories in the top 100: {'memory': (7, ['pipeworx/gateway', 'oobe-protocol/sap-mcp', 'pipeworx/pipeworx', 'delx/witness-protocol', 'delx/delx-mcp', 'memxus/memxus', 'cyanheads/openfda-mcp-server']), 'web_fetch': (7, ['pipeworx/gateway', 'henry-ships/sparkforge', 'bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'intake-triage/steadyfetch', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), 'sql': (2, ['pipeworx/gateway', 'bigquery']), 'email_send': (8, ['pipeworx/gateway', 'gmail', 'oobe-protocol/sap-mcp', 'creativelead/unclick', 'onesignal/onesignal', 'slack', 'favcrm/favcrm', 'primitivedotdev/primitive']), 'browser': (3, ['pipeworx/gateway', 'henry-ships/sparkforge', 'creativelead/unclick']), 'github': (2, ['pipeworx/gateway', 'github']), 'web_search': (11, ['pipeworx/gateway', 'henry-ships/sparkforge', 'brave', 'adamamer20/paper-search-mcp-openai', 'emblemai/emblem-mcp', 'pinkpixel-dev/web-scout-mcp', 'ramboweb3/hivecast-x711', 'naver/search']), 'calendar': (4, ['pipeworx/gateway', 'creativelead/unclick', 'googlecalendar', 'hjsh200219/fortuneteller']), 'file_rw': (1, ['github'])}
+
+
+MAX_TOOLS=none | Top 263 Smithery (257 with tools), inventories of 10 weighted by useCount, 3000 draws
+volume read: median 474393 chars | p90 598649
+exact name collision: 2818 (93.9 %) [('websearch', 1894), ('getcryptoprice', 1855), ('checkdomain', 1777), ('takescreenshot', 1727), ('searchpubmed', 706), ('search', 681), ('gmaillistlabels', 629), ('coingeckogettrending', 392), ('arcadelistapps', 370), ('searchrepos', 354)]
+functional overlap (≥ 2 sources, same category): 2893 (96.4 %)
+   web_search    2618 (87.3 %)
+   web_fetch     2398 (79.9 %)
+   browser       1926 (64.2 %)
+   email_send    1578 (52.6 %)
+   memory         868 (28.9 %)
+   calendar       813 (27.1 %)
+   github         244 (8.1 %)
+   sql            130 (4.3 %)
+≥ 2 sources with pressure: 33 (1.1 %)
+
+
+exact collisions in the top 100: [('search', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'fenglucc/ko-financial-data', 'deficlow/zipp', 'segellfosc-dev-ayfx/menjometre', 'listentosadhu/corpus', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('arcadelistapps', ['gmail', 'googlesheets', 'googlecalendar', 'slack', 'googledrive']), ('fetch', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('checkdomain', ['pipeworx/gateway', 'henry-ships/sparkforge', 'intake-triage/steadyfetch']), ('recall', ['pipeworx/gateway', 'pipeworx/pipeworx', 'memxus/memxus']), ('getcryptoprice', ['pipeworx/gateway', 'henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('searchdocs', ['pipeworx/gateway', 'secureship/docs', 'bouch/pinescript']), ('compareentities', ['pipeworx/gateway', 'segellfosc-dev-ayfx/menjometre', 'pipeworx/pipeworx']), ('searchrepos', ['pipeworx/gateway', 'nitrofire-q/gread', 'nexgendata-apify/github-mcp-server']), ('searchpubmed', ['pipeworx/gateway', 'adamamer20/paper-search-mcp-openai', 'TitanSneaker/paper-search-mcp-openai-v2']), ('websearch', ['pipeworx/gateway', 'henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('remember', ['pipeworx/gateway', 'pipeworx/pipeworx', 'memxus/memxus']), ('searchstops', ['pipeworx/gateway', 'vbhjckfd/lad-lviv-ua', 'hithereiamaliff/mcp-malaysiatransit']), ('forget', ['pipeworx/gateway', 'pipeworx/pipeworx', 'memxus/memxus']), ('searcharxiv', ['adamamer20/paper-search-mcp-openai', 'hamid-vakilzadeh/mcpsemanticscholar', 'TitanSneaker/paper-search-mcp-openai-v2'])]
+
+categories in the top 100: {'web_fetch': (7, ['pipeworx/gateway', 'henry-ships/sparkforge', 'bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'intake-triage/steadyfetch', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), 'web_search': (11, ['pipeworx/gateway', 'henry-ships/sparkforge', 'brave', 'adamamer20/paper-search-mcp-openai', 'emblemai/emblem-mcp', 'pinkpixel-dev/web-scout-mcp', 'ramboweb3/hivecast-x711', 'naver/search']), 'github': (2, ['pipeworx/gateway', 'github']), 'calendar': (4, ['pipeworx/gateway', 'creativelead/unclick', 'googlecalendar', 'hjsh200219/fortuneteller']), 'browser': (3, ['pipeworx/gateway', 'henry-ships/sparkforge', 'creativelead/unclick']), 'sql': (2, ['pipeworx/gateway', 'bigquery']), 'email_send': (8, ['pipeworx/gateway', 'gmail', 'oobe-protocol/sap-mcp', 'creativelead/unclick', 'onesignal/onesignal', 'slack', 'favcrm/favcrm', 'primitivedotdev/primitive']), 'memory': (7, ['pipeworx/gateway', 'oobe-protocol/sap-mcp', 'pipeworx/pipeworx', 'delx/witness-protocol', 'delx/delx-mcp', 'memxus/memxus', 'cyanheads/openfda-mcp-server']), 'file_rw': (1, ['github'])}
+
+
+MAX_TOOLS=200 | Top 263 Smithery (250 with tools), inventories of 5 weighted by useCount, 3000 draws
+volume read: median 41696 chars | p90 94938
+exact name collision: 649 (21.6 %) [('search', 239), ('arcadelistapps', 115), ('fetch', 95), ('websearch', 82), ('getcryptoprice', 69), ('htmltomarkdown', 45), ('searcharticles', 33), ('generateimage', 29), ('listservices', 29), ('detectlanguage', 29)]
+functional overlap (≥ 2 sources, same category): 1109 (37.0 %)
+   web_search     815 (27.2 %)
+   web_fetch      510 (17.0 %)
+   email_send      75 (2.5 %)
+   browser         25 (0.8 %)
+   memory           9 (0.3 %)
+   calendar         7 (0.2 %)
+   github           1 (0.0 %)
+≥ 2 sources with pressure: 9 (0.3 %)
+
+
+exact collisions in the top 100: [('search', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'fenglucc/ko-financial-data', 'deficlow/zipp', 'segellfosc-dev-ayfx/menjometre', 'listentosadhu/corpus', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('arcadelistapps', ['gmail', 'googlesheets', 'googlecalendar', 'slack', 'googledrive']), ('fetch', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('searcharxiv', ['adamamer20/paper-search-mcp-openai', 'hamid-vakilzadeh/mcpsemanticscholar', 'TitanSneaker/paper-search-mcp-openai-v2']), ('getleaderboard', ['jordan-s648/PolymarketScan', 'emblemai/emblem-mcp', 'tijaniismael62/revnuvo-dns']), ('listtags', ['aryankeluskar/polymarket-mcp', 'favcrm/favcrm', 'github']), ('detectlanguage', ['henry-ships/sparkforge', 'ia-qa/api']), ('generateimage', ['henry-ships/sparkforge', 'favcrm/favcrm']), ('websearch', ['henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('getcryptoprice', ['henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('listservices', ['henry-ships/sparkforge', 'favcrm/favcrm']), ('htmltomarkdown', ['henry-ships/sparkforge', 'ia-qa/api']), ('checkdomain', ['henry-ships/sparkforge', 'intake-triage/steadyfetch']), ('getprompt', ['bouch/uk-due-diligence', 'bouch/pinescript']), ('listprompts', ['bouch/uk-due-diligence', 'bouch/pinescript'])]
+
+categories in the top 100: {'web_fetch': (6, ['henry-ships/sparkforge', 'bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'intake-triage/steadyfetch', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), 'web_search': (10, ['henry-ships/sparkforge', 'brave', 'adamamer20/paper-search-mcp-openai', 'emblemai/emblem-mcp', 'pinkpixel-dev/web-scout-mcp', 'ramboweb3/hivecast-x711', 'naver/search', 'exa']), 'browser': (1, ['henry-ships/sparkforge']), 'email_send': (5, ['gmail', 'onesignal/onesignal', 'slack', 'favcrm/favcrm', 'primitivedotdev/primitive']), 'calendar': (2, ['googlecalendar', 'hjsh200219/fortuneteller']), 'memory': (5, ['pipeworx/pipeworx', 'delx/witness-protocol', 'delx/delx-mcp', 'memxus/memxus', 'cyanheads/openfda-mcp-server']), 'sql': (1, ['bigquery']), 'github': (1, ['github']), 'file_rw': (1, ['github'])}
+
+MAX_TOOLS=200 | Top 263 Smithery (250 with tools), inventories of 10 weighted by useCount, 3000 draws
+volume read: median 87289 chars | p90 157896
+exact name collision: 1870 (62.3 %) [('search', 847), ('arcadelistapps', 436), ('fetch', 376), ('websearch', 288), ('getcryptoprice', 235), ('htmltomarkdown', 176), ('getleaderboard', 126), ('detectlanguage', 123), ('searcharticles', 119), ('listservices', 100)]
+functional overlap (≥ 2 sources, same category): 2346 (78.2 %)
+   web_search    1938 (64.6 %)
+   web_fetch     1424 (47.5 %)
+   email_send     279 (9.3 %)
+   browser         82 (2.7 %)
+   calendar        45 (1.5 %)
+   memory          35 (1.2 %)
+   github           2 (0.1 %)
+≥ 2 sources with pressure: 28 (0.9 %)
+
+
+exact collisions in the top 100: [('search', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'fenglucc/ko-financial-data', 'deficlow/zipp', 'segellfosc-dev-ayfx/menjometre', 'listentosadhu/corpus', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('arcadelistapps', ['gmail', 'googlesheets', 'googlecalendar', 'slack', 'googledrive']), ('fetch', ['bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), ('searcharxiv', ['adamamer20/paper-search-mcp-openai', 'hamid-vakilzadeh/mcpsemanticscholar', 'TitanSneaker/paper-search-mcp-openai-v2']), ('getleaderboard', ['jordan-s648/PolymarketScan', 'emblemai/emblem-mcp', 'tijaniismael62/revnuvo-dns']), ('listtags', ['aryankeluskar/polymarket-mcp', 'favcrm/favcrm', 'github']), ('checkdomain', ['henry-ships/sparkforge', 'intake-triage/steadyfetch']), ('websearch', ['henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('listservices', ['henry-ships/sparkforge', 'favcrm/favcrm']), ('generateimage', ['henry-ships/sparkforge', 'favcrm/favcrm']), ('detectlanguage', ['henry-ships/sparkforge', 'ia-qa/api']), ('htmltomarkdown', ['henry-ships/sparkforge', 'ia-qa/api']), ('getcryptoprice', ['henry-ships/sparkforge', 'emblemai/emblem-mcp']), ('listprompts', ['bouch/uk-due-diligence', 'bouch/pinescript']), ('getprompt', ['bouch/uk-due-diligence', 'bouch/pinescript'])]
+
+categories in the top 100: {'browser': (1, ['henry-ships/sparkforge']), 'web_fetch': (6, ['henry-ships/sparkforge', 'bouch/uk-due-diligence', 'adamamer20/paper-search-mcp-openai', 'intake-triage/steadyfetch', 'lmktoday/commerce', 'TitanSneaker/paper-search-mcp-openai-v2']), 'web_search': (10, ['henry-ships/sparkforge', 'brave', 'adamamer20/paper-search-mcp-openai', 'emblemai/emblem-mcp', 'pinkpixel-dev/web-scout-mcp', 'ramboweb3/hivecast-x711', 'naver/search', 'exa']), 'email_send': (5, ['gmail', 'onesignal/onesignal', 'slack', 'favcrm/favcrm', 'primitivedotdev/primitive']), 'calendar': (2, ['googlecalendar', 'hjsh200219/fortuneteller']), 'memory': (5, ['pipeworx/pipeworx', 'delx/witness-protocol', 'delx/delx-mcp', 'memxus/memxus', 'cyanheads/openfda-mcp-server']), 'sql': (1, ['bigquery']), 'github': (1, ['github']), 'file_rw': (1, ['github'])}
+

@@ -1,0 +1,15 @@
+// Cloudflare Worker serving this repository as a static site (factcard.dev), plus a small
+// read-only MCP server (worker.js) on the paths listed in "run_worker_first".
+// Files listed in .assetsignore are not uploaded as static assets.
+{
+  "name": "factcard-public",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+    "run_worker_first": ["/mcp", "/mcp/*", "/.well-known/mcp-registry-auth"]
+  }
+}

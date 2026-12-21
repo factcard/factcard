@@ -1,0 +1,49 @@
+# Turns each monthly tag (snapshot-YYYY-MM, pushed by the observatory's daily export) into a GitHub release.
+# Once this repository is public and enabled on Zenodo, every release is archived there with its own DOI.
+# Manual run: re-publishes the release of an existing tag (for example after enabling Zenodo).
+name: snapshot-release
+on:
+  push:
+    tags: ["snapshot-*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to (re)publish, e.g. snapshot-2026-12"
+        required: true
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+      - name: Write the release notes
+        run: |
+          python3 -I - "$TAG" > "$RUNNER_TEMP/notes.md" <<'PY'
+          import json, sys
+          tag = sys.argv[1]
+          month = tag.removeprefix("snapshot-")
+          rows = [json.loads(l) for l in open("observatory/archive/summary.jsonl") if l.strip()]
+          days = [r for r in rows if r["day"].startswith(month)]
+          last = rows[-1]
+          reg, p, a = last.get("registry") or {}, last.get("panel") or {}, last.get("a2a") or {}
+          f = lambda x: "–" if x is None else f"{x:,}"
+          print(f"Monthly snapshot of the Factcard observatory, {month}: data from {rows[0]['day']} to {last['day']} "
+                f"({len(rows)} days archived, {len(days)} in {month}).\n")
+          print(f"Last pass ({last['day']}): {f(reg.get('servers_after'))} servers in the MCP registry; "
+                f"{f(p.get('ok'))} / {f(p.get('panel_size'))} panel servers answered; "
+                f"{f(a.get('ok'))} / {f(a.get('panel_size'))} SECCARD-panel Agent Cards served.\n")
+          print("Contents: `observatory/archive/` (daily indicators and registry changes), `docs/data/` (measurement notes "
+                "and raw aggregates), `research/` and `observatory/` (scripts). Data CC BY 4.0, code MIT.\n")
+          print("How to cite: see `CITATION.cff`, and give the DOI of this snapshot.")
+          PY
+          cat "$RUNNER_TEMP/notes.md"
+      - name: Publish the release
+        run: |
+          gh release delete "$TAG" --yes 2>/dev/null || true
+          gh release create "$TAG" --verify-tag --title "Observatory data, ${TAG#snapshot-}" --notes-file "$RUNNER_TEMP/notes.md"

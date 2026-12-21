@@ -1,0 +1,75 @@
+{
+ "by_status": {
+  "active": 93728,
+  "deleted": 74,
+  "deprecated": 1431
+ },
+ "counts": {
+  "new": 6,
+  "new_version": 27,
+  "status_change": 0
+ },
+ "new": [
+  "com.2ndnuts/docs",
+  "com.2ndnuts/poker-tools",
+  "com.chatbooks/chatbooks",
+  "com.manutain/manutain",
+  "com.toptenfast/toptenfast-account",
+  "dev.factcard/observatory"
+ ],
+ "new_version": [
+  "app.pushtheme/wordpress",
+  "com.gamersheet/gamersheet",
+  "com.thecharterdesk/yacht-charter",
+  "com.withpostage/usps-letters-and-certified-mail",
+  "com.woizer/business-directory",
+  "dev.workers.agenttools-52465f.x402-endpoints/agent-risk-tools",
+  "io.github.Alchemical-3D/apprentice",
+  "io.github.Egoushka/chargehand",
+  "io.github.KittyCAD/zoo-mcp",
+  "io.github.MrGo2/icloud-mcp",
+  "io.github.Regsorm/code-index",
+  "io.github.amerged-org/ohmyhost-mcp",
+  "io.github.atuzlak/kicad-splitplane",
+  "io.github.biocatalystfeed/biocatalystfeed",
+  "io.github.chrischall/canvas-parent-mcp",
+  "io.github.chrischall/iaqualink-mcp",
+  "io.github.ergoscan/mcp",
+  "io.github.godotbridge/godotbridge",
+  "io.github.nassih-yassine/dep-vet",
+  "io.github.neat-technologies/neat",
+  "io.github.stackin-io/stackin",
+  "io.github.visubramaniam/vsp360-mcp",
+  "io.helious/market-intelligence",
+  "io.usefulapi/amenitiz",
+  "io.usefulapi/cin7-core",
+  "io.usefulapi/clockify",
+  "io.usefulapi/fatture-in-cloud"
+ ],
+ "servers_after": 95233,
+ "servers_before": 95227,
+ "since": "2026-12-16T18:43:55Z",
+ "status_change": [],
+ "top_new_publishers": [
+  [
+   "com.2ndnuts",
+   2
+  ],
+  [
+   "com.chatbooks",
+   1
+  ],
+  [
+   "com.manutain",
+   1
+  ],
+  [
+   "com.toptenfast",
+   1
+  ],
+  [
+   "dev.factcard",
+   1
+  ]
+ ]
+}

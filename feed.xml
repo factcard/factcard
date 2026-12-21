@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<title>Factcard observatory: daily changes</title>
+<link href="https://factcard.dev/"/>
+<link rel="self" href="https://factcard.dev/feed.xml"/>
+<id>https://factcard.dev/feed.xml</id>
+<updated>2026-12-21T12:01:49Z</updated>
+<author><name>The Factcard authors</name></author>
+<entry>
+<title>Pass of 2026-12-21: 41 MCP servers changed their tool text</title>
+<link href="https://factcard.dev/#pass-2026-12-21"/>
+<id>https://factcard.dev/#pass-2026-12-21</id>
+<updated>2026-12-21T12:01:49Z</updated>
+<content type="text">MCP registry: 101,122 servers (+1,494 since 2026-12-20); since the previous pass: 1,494 new, 1,443 new versions, 41 status changes
+MCP panel: 979 / 1,000 servers answered
+  tool text changed on 53 servers, 41 substantively
+  tools added 42, removed 6, modified 419
+  went down 6, came back 2; median text read 3,679 characters
+  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+A2A, SECCARD domains: 237 / 310 cards served
+  text changed: 3 substantive, 6 numbers only
+  went down 0, came back 0, declared version changed 0
+  selection framing (method 0.1): 9 cards
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 561 / 580 cards served
+  text changed: 19 substantive, 6 numbers only
+  went down 4, came back 3, declared version changed 0
+  selection framing (method 0.1): 9 cards
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-20: 35 MCP servers changed their tool text; 1 notable change</title>
+<link href="https://factcard.dev/#pass-2026-12-20"/>
+<id>https://factcard.dev/#pass-2026-12-20</id>
+<updated>2026-12-20T10:17:49Z</updated>
+<content type="text">Notable:
+- A2A, hosts found through GitHub (Dec 2026): 1 card(s) changed their declared A2A version
+
+MCP registry: 99,628 servers (+1,052 since 2026-12-19); since the previous pass: 1,052 new, 1,241 new versions, 49 status changes
+MCP panel: 983 / 1,000 servers answered
+  tool text changed on 45 servers, 35 substantively
+  tools added 16, removed 1, modified 198
+  went down 4, came back 2; median text read 3,647 characters
+  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+A2A, SECCARD domains: 237 / 310 cards served
+  text changed: 3 substantive, 4 numbers only
+  went down 0, came back 0, declared version changed 0
+  selection framing (method 0.1): 9 cards
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 562 / 580 cards served
+  text changed: 30 substantive, 7 numbers only
+  went down 2, came back 10, declared version changed 1
+  selection framing (method 0.1): 9 cards
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-19: 56 MCP servers changed their tool text</title>
+<link href="https://factcard.dev/#pass-2026-12-19"/>
+<id>https://factcard.dev/#pass-2026-12-19</id>
+<updated>2026-12-19T10:11:34Z</updated>
+<content type="text">MCP registry: 98,576 servers (+1,194 since 2026-12-18); since the previous pass: 1,194 new, 1,300 new versions, 34 status changes
+MCP panel: 985 / 1,000 servers answered
+  tool text changed on 71 servers, 56 substantively
+  tools added 65, removed 87, modified 253
+  went down 5, came back 2; median text read 3,617 characters
+  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+A2A, SECCARD domains: 237 / 310 cards served
+  text changed: 3 substantive, 6 numbers only
+  went down 0, came back 0, declared version changed 0
+  selection framing (method 0.1): 9 cards
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 554 / 580 cards served
+  text changed: 28 substantive, 7 numbers only
+  went down 22, came back 2, declared version changed 0
+  selection framing (method 0.1): 9 cards
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-18: 44 MCP servers changed their tool text; 1 notable change</title>
+<link href="https://factcard.dev/#pass-2026-12-18"/>
+<id>https://factcard.dev/#pass-2026-12-18</id>
+<updated>2026-12-18T10:41:48Z</updated>
+<content type="text">Notable:
+- A2A, hosts found through GitHub (Dec 2026): 1 card(s) changed their declared A2A version
+
+MCP registry: 97,382 servers (+1,276 since 2026-12-17); since the previous pass: 1,276 new, 1,481 new versions, 16 status changes
+MCP panel: 988 / 1,000 servers answered
+  tool text changed on 58 servers, 44 substantively
+  tools added 40, removed 10, modified 141
+  went down 2, came back 5; median text read 3,638 characters
+  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+A2A, SECCARD domains: 237 / 310 cards served
+  text changed: 5 substantive, 3 numbers only
+  went down 1, came back 1, declared version changed 0
+  selection framing (method 0.1): 9 cards
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 574 / 580 cards served
+  text changed: 31 substantive, 8 numbers only
+  went down 3, came back 0, declared version changed 1
+  selection framing (method 0.1): 9 cards
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-17: 35 MCP servers changed their tool text; 1 notable change</title>
+<link href="https://factcard.dev/#pass-2026-12-17"/>
+<id>https://factcard.dev/#pass-2026-12-17</id>
+<updated>2026-12-17T11:06:16Z</updated>
+<content type="text">Notable:
+- A2A, hosts found through GitHub (Dec 2026): 1 card(s) changed their declared A2A version
+
+MCP registry: 96,106 servers (+873 since 2026-12-16); since the previous pass: 873 new, 975 new versions, 21 status changes
+MCP panel: 985 / 1,000 servers answered
+  tool text changed on 45 servers, 35 substantively
+  tools added 31, removed 0, modified 102
+  went down 6, came back 4; median text read 3,658 characters
+  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+A2A, SECCARD domains: 237 / 310 cards served
+  text changed: 2 substantive, 5 numbers only
+  went down 0, came back 0, declared version changed 0
+  selection framing (method 0.1): 8 cards
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 577 / 580 cards served
+  text changed: 30 substantive, 8 numbers only
+  went down 1, came back 1, declared version changed 1
+  selection framing (method 0.1): 9 cards
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-16: 58 MCP servers changed their tool text</title>
+<link href="https://factcard.dev/#pass-2026-12-16"/>
+<id>https://factcard.dev/#pass-2026-12-16</id>
+<updated>2026-12-16T19:02:25Z</updated>
+<content type="text">MCP registry: 95,233 servers (+1,092 since 2026-12-15); since the previous pass: 6 new, 27 new versions, 0 status changes
+MCP panel: 987 / 1,000 servers answered
+  tool text changed on 75 servers, 58 substantively
+  tools added 57, removed 1, modified 239
+  went down 9, came back 1; median text read 3,582 characters
+  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+A2A, SECCARD domains: 237 / 310 cards served
+  text changed: 3 substantive, 6 numbers only
+  went down 1, came back 0, declared version changed 0
+  selection framing (method 0.1): 8 cards
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 577 / 580 cards served
+  text changed: 33 substantive, 5 numbers only
+  went down 0, came back 1, declared version changed 0
+  selection framing (method 0.1): 9 cards
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-15: 47 MCP servers changed their tool text</title>
+<link href="https://factcard.dev/#pass-2026-12-15"/>
+<id>https://factcard.dev/#pass-2026-12-15</id>
+<updated>2026-12-15T18:10:04Z</updated>
+<content type="text">MCP registry: 94,141 servers (+1,478 since 2026-12-14); since the previous pass: 1,478 new, 1,297 new versions, 18 status changes
+MCP panel: 995 / 1,000 servers answered
+  tool text changed on 61 servers, 47 substantively
+  tools added 14, removed 3, modified 239
+  went down 3, came back 1; median text read 3,525 characters
+A2A, SECCARD domains: 238 / 310 cards served
+  text changed: 3 substantive, 4 numbers only
+  went down 0, came back 0, declared version changed 0
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 576 / 580 cards served
+  went down 0, came back 0, declared version changed 0
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-14: 58 MCP servers changed their tool text</title>
+<link href="https://factcard.dev/#pass-2026-12-14"/>
+<id>https://factcard.dev/#pass-2026-12-14</id>
+<updated>2026-12-14T21:10:11Z</updated>
+<content type="text">MCP registry: 92,663 servers (+1,251 since 2026-12-13); since the previous pass: 78 new, 162 new versions, 0 status changes
+MCP panel: 997 / 1,000 servers answered
+  tool text changed on 76 servers, 58 substantively
+  tools added 57, removed 82, modified 210
+  went down 2, came back 2; median text read 3,483 characters
+A2A, SECCARD domains: 238 / 310 cards served
+  went down 0, came back 0, declared version changed 0
+  signed 0
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-13: 48 MCP servers changed their tool text</title>
+<link href="https://factcard.dev/#pass-2026-12-13"/>
+<id>https://factcard.dev/#pass-2026-12-13</id>
+<updated>2026-12-13T19:16:32Z</updated>
+<content type="text">MCP registry: 91,412 servers (+1,020 since 2026-12-12); since the previous pass: 5 new, 47 new versions, 0 status changes
+MCP panel: 997 / 1,000 servers answered
+  tool text changed on 64 servers, 48 substantively
+  tools added 141, removed 47, modified 230
+  went down 2, came back 3; median text read 3,433 characters
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+<entry>
+<title>Pass of 2026-12-12: first pass</title>
+<link href="https://factcard.dev/#pass-2026-12-12"/>
+<id>https://factcard.dev/#pass-2026-12-12</id>
+<updated>2026-12-12T18:02:17Z</updated>
+<content type="text">MCP registry: 90,392 servers (– since the previous pass); since the previous pass: – new, – new versions, – status changes
+MCP panel: 996 / 1,000 servers answered
+  tool text changed on 0 servers, – substantively
+  tools added 0, removed 0, modified 0
+  went down 0, came back 0; median text read 3,409 characters
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
+</feed>

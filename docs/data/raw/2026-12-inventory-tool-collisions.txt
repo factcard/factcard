@@ -1,0 +1,29 @@
+servers with known tools: 1594 | share of installations covered: 23.1 %
+
+FULLY resolved inventories (tools of all servers known):
+  2-4     273 inventories | exact tool-name collision: 2 (0.7 %) | median text read 14109 chars
+  5-9      33 inventories | exact tool-name collision: 1 (3.0 %) | median text read 28872 chars
+  10+       1 inventories | exact tool-name collision: 0 (0.0 %) | median text read 110472 chars
+PARTIALLY resolved inventories (collisions between known servers, lower bound):
+  2-4    1020 inventories | collision: 4 (0.4 %)
+  5-9    1193 inventories | collision: 10 (0.8 %)
+  10+     353 inventories | collision: 9 (2.5 %)
+
+colliding names (resolved inventories): [('updateissue', 2), ('searchissues', 2), ('resolvelibraryid', 1), ('querydocs', 1)]
+colliding server pairs: [(('npm:@modelcontextprotocol/server-github', 'npm:@sentry/mcp-server'), 4), (('npm:@upstash/context7-mcp', 'remote:mcp.context7.com/mcp'), 2)]
+
+near-collisions (same function, different names) in fully resolved inventories:
+  2-4     273 inventories | at least one near-collision: 59 (21.6 %)
+  5-9      33 inventories | at least one near-collision: 13 (39.4 %)
+  10+       1 inventories | at least one near-collision: 0 (0.0 %)
+most frequent pairs:
+   224  ('npm:@playwright/mcp', 'npm:chrome-devtools-mcp')  ex. ['browser_click / click', 'browser_close / close_page', 'browser_drag / drag', 'browser_file_upload / upload_file']
+    24  ('npm:@modelcontextprotocol/server-puppeteer', 'npm:@playwright/mcp')  ex. ['puppeteer_click / browser_click', 'puppeteer_evaluate / browser_evaluate', 'puppeteer_fill / browser_type', 'puppeteer_hover / browser_hover']
+    11  ('npm:@supabase/mcp-server-supabase', 'npm:@upstash/context7-mcp')  ex. ['search_docs / query-docs']
+    11  ('npm:@executeautomation/playwright-mcp-server', 'npm:@playwright/mcp')  ex. ['playwright_click / browser_click', 'playwright_close / browser_close', 'playwright_drag / browser_drag', 'playwright_evaluate / browser_evaluate']
+    11  ('npm:@executeautomation/playwright-mcp-server', 'npm:chrome-devtools-mcp')  ex. ['playwright_click / click', 'playwright_close / close_page', 'playwright_drag / drag', 'playwright_fill / fill']
+    10  ('npm:@modelcontextprotocol/server-postgres', 'npm:@playwright/mcp')  ex. ['query / browser_find']
+     9  ('npm:@modelcontextprotocol/server-github', 'npm:@supabase/mcp-server-supabase')  ex. ['get_issue / get_issues']
+     6  ('npm:@modelcontextprotocol/server-puppeteer', 'npm:chrome-devtools-mcp')  ex. ['puppeteer_click / click', 'puppeteer_fill / fill', 'puppeteer_hover / hover', 'puppeteer_navigate / open_devtools']
+     4  ('npm:@modelcontextprotocol/server-brave-search', 'npm:@playwright/mcp')  ex. ['brave_web_search / browser_find']
+     4  ('npm:@modelcontextprotocol/server-github', 'npm:@sentry/mcp-server')  ex. ['search_issues / search_issues', 'update_issue / update_issue']

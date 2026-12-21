@@ -1,0 +1,25 @@
+# A2A Agent Cards published on GitHub: aggregates (collected 2026-12-15)
+# python3 -I research/analyze_a2a_cards.py <collected file>
+files found 7202 | errors {'parse': 180, 'fetch': 2} | A2A cards 5294 (73.5 %)
+by query {'card': 3011, 'wellknown_agent': 524, 'agent_json_a2a': 1034, 'agent_json_skills': 2633} | A2A by query {'card': 2602, 'wellknown_agent': 435, 'agent_json_a2a': 376, 'agent_json_skills': 1881}
+in forks 0 (0.0 %) | example/test/doc paths 966 (18.2 %) | under .well-known 1786 (33.7 %) | file names {'agent-card.json': 2190, 'other': 1738, 'agent.json': 1366}
+declared version {'0.1': 10, '0.2': 361, '0.3': 1050, '0.4': 2, '01.00': 1, '02.02': 1, '1.0': 566, '1.1': 4, '1.3': 2, 'undeclared': 3297}
+signed 72 (1.4 %) | authentication declared 367 (6.9 %) | supportedInterfaces list 776 (14.7 %)
+skills: median 1.0 | none 1099 (20.8 %)
+text read by the model: median 714 | p90 2697
+with explicit pressure 34 (0.6 %) | kinds {'instruction_override': 4, 'evaluator_addressing': 4, 'system_framing': 4, 'domain_claim': 21, 'user_concealment': 1, 'concealment': 1}
+endpoint: none declared 1501 (28.4 %) | local only 1023 (19.3 %) | placeholder 206 (3.9 %) | public host 2565 (48.5 %)
+signed cards: in example/test/doc paths 39 (54.2 %) | versions {'0.3': 21, '1.0': 40, 'undeclared': 8, '0.2': 3}
+cards with pressure: in example/test/doc paths 5 (14.7 %) | under .well-known 4 (11.8 %)
+deployment-like cards (under .well-known, not an example path, public endpoint): 1442 | versions {'0.1': 3, '0.2': 330, '0.3': 504, '1.0': 112, '1.1': 4, 'undeclared': 489} | signed 14 | authentication declared 75 | with pressure 1
+distinct contents 4358 | largest copy groups [27, 24, 23, 22, 16]
+cards declaring at least one extension 466
+# Live check, 2026-12-15: one GET of /.well-known/agent-card.json (then agent.json) on each distinct public endpoint host
+# (1,036 hosts; 6 already in the A2A panel or IP addresses skipped; 1,030 probed)
+served a valid card 580 | unreachable 212 | not found 179 | HTTP errors 41 (403: 11, 402: 6, 500: 5, 503: 5, 530: 4, 401: 4, other: 6) | not JSON 14 | JSON but not a card 4
+served at /.well-known/agent-card.json 504 | at /.well-known/agent.json 76
+registered domains among the 580 hosts ≈ 456 (last two labels) | distinct cards 574 (largest identical group: 4)
+platform subdomains among the 580: vercel.app 27, pages.dev 12, github.io 11, onrender.com 10, workers.dev 4
+declared version: 0.1: 2, 0.2: 20, 0.3: 195, 1.0: 112, undeclared: 251
+carry a signature 16 (13 JWS-shaped {protected, signature}, 3 DID-style proofs; validity not checked) | authentication declared 66 | explicit pressure 0
+text read by the model: median 912 characters
