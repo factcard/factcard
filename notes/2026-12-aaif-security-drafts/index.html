@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drafts of the AAIF Security &amp; Privacy working group (read on 11 December 2026) · Factcard</title>
+<meta name="description" content="Source: public repository github.com/aaif/wg-security-and-privacy, commit 1fbb291 of 9 December 2026, read in full:">
+<link rel="canonical" href="https://factcard.dev/notes/2026-12-aaif-security-drafts/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Factcard">
+<meta property="og:title" content="Drafts of the AAIF Security &amp; Privacy working group (read on 11 December 2026)">
+<meta property="og:description" content="Source: public repository github.com/aaif/wg-security-and-privacy, commit 1fbb291 of 9 December 2026, read in full:">
+<meta property="og:url" content="https://factcard.dev/notes/2026-12-aaif-security-drafts/">
+<meta property="og:image" content="https://factcard.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header><a class="brand" href="/">Factcard</a><nav><a href="/#trends">Trends</a><a href="/#findings">Findings</a><a href="/notes/">Notes</a><a href="/#data">Data</a><a href="/#mcp">MCP</a><a href="/probing/">Probing</a></nav></header>
+<main class="note-page">
+<p class="crumb"><a href="/notes/">Measurement notes</a></p>
+<h1 id="drafts-of-the-aaif-security-amp-privacy-working-group-read-on-11-december-2026">Drafts of the AAIF Security &amp; Privacy working group (read on 11 December 2026)</h1>
+<p>Source: public repository <code>github.com/aaif/wg-security-and-privacy</code>, commit <code>1fbb291</code> of 9 December 2026, read in full:</p>
+<ul><li><strong>D2: Threat Modeling Gap Analysis</strong> (draft v0.1; leads Fernando Lucktemberg, Alon Mazor);</li><li><strong>D4: Security Best Practices Guide</strong> (draft v0.1; leads Fernando Lucktemberg, Matthew Khouzam);</li><li>practices matrix, meeting notes (February to November 2026), monthly reports.</li></ul>
+<p>These are working-group drafts, not positions adopted by the AAIF.</p>
+<h2 id="d4-best-practices-guide-what-concerns-us-directly">D4 · Best Practices Guide: what concerns us directly</h2>
+<h3 id="agent-cards-are-addressed-explicitly-3-2-3">Agent Cards are addressed explicitly (§ 3.2.3)</h3>
+<p>The guide describes the A2A card as "<em>the metadata an orchestrator consumes to decide what to trust and invoke</em>", "<em>the structural equivalent of an MCP tool description</em>", and notes that skill descriptions "<em>carry the same prompt-injection risk as MCP tool description fields</em>".</p>
+<p>The three recommended controls (also in the matrix, rows 3.7.1 to 3.7.5):</p>
+<ol><li><strong>Hash and pin the card at first approval</strong>, in an organisation registry.</li><li><strong>Re-verify at every session start</strong>; any change to skill descriptions, auth schemes or the endpoint triggers a <strong>new review</strong>.</li><li><strong>Restrict discovery to an internal registry</strong> (no open <code>.well-known</code> resolution in production); authenticated extended cards for privileged agents.</li></ol>
+<p><strong>What is missing</strong>: no control says <strong>how to examine the content</strong> of the card, neither at first approval nor at the new review. The injection risk is named, but the control stops at the hash. This is exactly the step Factcard equips.</p>
+<h3 id="mcp-tool-descriptions-3-1">MCP tool descriptions (§ 3.1)</h3>
+<ul><li>Attacks listed: <strong>tool poisoning</strong> (hidden instructions in the description, including invisible Unicode characters U+E0000–U+E007F), <strong>rug pulls</strong> (definitions changed after weeks), shadowing between servers…</li><li>Controls: static scanner before connecting (<strong>Cisco MCP Scanner</strong> at minimum, <strong>Snyk Agent Scan</strong> as a complement), gateway (agentgateway, Cloudflare MCP Portals), and <strong>comparing tool-description hashes at every session</strong>.</li></ul>
+<h3 id="agent-skills-3-2-1">Agent Skills (§ 3.2.1)</h3>
+<ul><li>Figures cited: 26.1 % of 31,132 marketplace skills with at least one vulnerability (arXiv:2601.10338); skill-based injection attacks succeeding 81.4 % of the time against coding agents (arXiv:2606.01567); Snyk ToxicSkills.</li><li>Four-level control: automated scan (<strong>Cisco Skill Scanner</strong>, <strong>Snyk Agent Scan</strong>; <strong>NVIDIA SkillSpector</strong> in the references), manual review of <code>allowed-tools</code>, internal registry with pinned version and hash, runtime monitoring.</li></ul>
+<h3 id="general-principle-4">General principle (§ 4)</h3>
+<p>"Screening models are a filter, not a boundary": filters reduce the likelihood of injection without preventing it; the controls that bound the damage are at runtime. The guide also recommends <strong>marking retrieved content as untrusted</strong> and keeping its provenance.</p>
+<h2 id="d2-threat-modeling-gap-analysis">D2 · Threat Modeling Gap Analysis</h2>
+<ul><li>Eight domains assessed against OWASP (LLM Top 10 and Agentic Top 10 2026), MITRE ATLAS and CSA MAESTRO: memory poisoning, multi-agent persuasion, sabotage/drift, tool calling, excessive autonomy, delegation, supply chain, payment.</li><li>Conclusion: the classification exists; the gaps are in governance and mechanisms. Five workstreams for the group, including a <strong>mandatory security baseline for MCP</strong> (since the AAIF governs MCP, the group can recommend it) and a <strong>runtime composition manifest</strong> for the supply chain.</li><li><strong>Missing</strong>: manipulation of <strong>selection</strong> through discovery metadata (cards, descriptions, Server Cards) is not a named domain. The nearby ATLAS codes (AML.T0104 "Publish Poisoned AI Agent Tool", AML.T0011.002) cover the poisoned tool, not biased ranking among legitimate candidates.</li></ul>
+<h2 id="how-the-group-works">How the group works</h2>
+<ul><li><strong>Open to the public</strong>: public meetings every two weeks (Tuesday) plus an APAC slot, public Discord, contributions by pull request on GitHub.</li><li>Recent activity: pattern catalogue (approval, kill switch, isolated runtime), a proposed "control surfaces" standard for agent harnesses, alignment with OWASP ASI; mentions of Project NANDA (MIT, Google: "verifiable trust manifest", decentralised discovery) and of ANS (GoDaddy) via HOL / HCS-27.</li><li>Actual pace: meetings sometimes thinly attended, drafts in review for weeks; a concrete, documented contribution has a good chance of being read.</li></ul>
+<h2 id="takeaways-for-factcard">Takeaways for Factcard</h2>
+<ol><li><strong>The need is written down</strong> in the AAIF guide: pin the card, detect a change, then review. Factcard can be <strong>the tool for that review</strong>, at first approval and at every change.</li><li><strong>New priority feature: diff.</strong> Compare two versions of a card (or a tool description, a skill) and say what changed: facts (endpoint, auth, skills), added claims, added pressure. This is the direct answer to "rug pulls" and to matrix row 3.7.3.</li><li><strong>Practical pinning is local</strong> (organisation registry), not DNS. This confirms the shift towards private deployments and the low priority of DNS provenance.</li><li><strong>Open lane for A2A, crowded lane for MCP and Skills</strong>: the guide cites four scanners for MCP and Skills, none for A2A cards. On MCP and Skills, Factcard must complement the scanners (normalisation, facts, diff), not compete with them.</li><li><strong>Two possible, concrete contributions</strong>:<ul><li>a pull request on D4 § 3.2.3 adding a "content review" step (facts / claims / pressure) before pinning, with the corpus data;</li><li>a proposal for an extra D2 domain: "selection manipulation through discovery metadata", with SECCARD and our figures as evidence.</li></ul></li></ol>
+<p class="note source">Source of this page: <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-aaif-security-drafts.md">docs/data/2026-12-aaif-security-drafts.md</a> (Markdown, with its history). Corrections are published there.</p>
+</main>
+<footer>Factcard · independent, non-commercial · code MIT, data CC BY 4.0 · <a href="/notes/">all notes</a> · <a href="/probing/">probing &amp; opt-out</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
+</body>
+</html>

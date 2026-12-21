@@ -5,15 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Factcard · Know what your model reads</title>
 <meta name="description" content="An independent observatory of the text AI models read before they pick a tool: MCP tool descriptions, A2A Agent Cards, Agent Skills. Open data, updated daily.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://factcard.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Factcard">
+<meta property="og:title" content="Factcard · Know what your model reads">
+<meta property="og:description" content="An independent observatory of the text AI models read before they pick a tool: MCP tool descriptions, A2A Agent Cards, Agent Skills. Open data, updated daily.">
+<meta property="og:url" content="https://factcard.dev/">
+<meta property="og:image" content="https://factcard.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="alternate" type="application/atom+xml" title="Factcard: daily changes" href="/feed.xml">
 <link rel="alternate" type="application/feed+json" title="Factcard: daily changes" href="/feed.json">
 </head>
 <body>
-<header><a class="brand" href="/">Factcard</a><nav><a href="#findings">Findings</a><a href="#who">Who it's for</a><a href="#data">Data</a><a href="#mcp">MCP</a><a href="/probing/">Probing</a><a href="https://github.com/factcard/factcard">GitHub</a></nav></header>
+<header><a class="brand" href="/">Factcard</a><nav><a href="#trends">Trends</a><a href="#findings">Findings</a><a href="#who">Who it's for</a><a href="/notes/">Notes</a><a href="#data">Data</a><a href="#mcp">MCP</a><a href="/probing/">Probing</a><a href="https://github.com/factcard/factcard">GitHub</a></nav></header>
 <main>
 <h1>Know what your model reads.</h1>
 <p class="lead">Before an AI assistant picks a tool or hands a task to another agent, it reads text written by third parties: MCP tool descriptions, A2A Agent Cards, Agent Skills. Nobody reviews that text at scale. Factcard measures it every day and publishes the numbers, the method and the data.</p>
+<p class="status" id="status">Independent · non-commercial · open data (CC BY 4.0) · updated every day</p>
 <p class="cta"><a class="button" href="#data">Use the data</a><a class="button ghost" href="#mcp">Ask your AI assistant</a></p>
 
 <h2 id="today">Today</h2>
@@ -26,10 +38,13 @@
 <p class="note" id="a2a-note"></p>
 <p class="note" id="a2a-lists"></p>
 </div>
-<details class="recent"><summary>Recent passes</summary>
-<div class="scroll"><table id="recent"><tr><th>Day</th><th class="r">Registry</th><th class="r">Net change</th><th class="r">Panel changed</th><th class="r">Median text</th><th class="r">A2A cards</th></tr></table></div>
-<p class="note">Download the full series: <a href="/observatory/archive/summary.jsonl">summary.jsonl</a> (one JSON line per day).</p>
+<h2 id="trends">Trends</h2>
+<p class="note">One point per daily pass since 12 December 2026. Hover or tap a chart to read the values; the table below lists them all. Gaps mean the series did not exist yet.</p>
+<div class="charts" id="charts"></div>
+<details class="recent"><summary>All passes as a table</summary>
+<div class="scroll"><table id="recent"><tr><th>Day</th><th class="r">Registry</th><th class="r">Net change</th><th class="r">Panel answering</th><th class="r">Panel changed</th><th class="r">Median text</th><th class="r">Steering wording</th><th class="r">A2A cards (310)</th><th class="r">A2A cards (580)</th></tr></table></div>
 </details>
+<p class="note">Download the series: <a href="#" id="csv">CSV</a> (the columns above) · <a href="/observatory/archive/summary.jsonl">summary.jsonl</a> (every field, one JSON line per day) · <a href="/feed.xml">change feed</a>.</p>
 
 <h2 id="mcp">Ask your AI assistant</h2>
 <p>The same data is available as a remote MCP server, listed in the official MCP registry as <code>dev.factcard/observatory</code>. Add it to your assistant and ask questions in plain language; answers come from the published figures and their measurement notes.</p>
@@ -58,13 +73,13 @@
     <b class="big">≈ 3,400</b>
     <p class="claim">characters of third-party text per MCP server, read by the model before it chooses (median). About 80 % of servers include instructions addressed to the model.</p>
     <p class="why"><span>Why it matters</span> Every installed server adds text the model has to weigh. With five servers, that is a short essay written by five vendors.</p>
-    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-mcp-registry.md">MCP registry note</a></p>
+    <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
   </article>
   <article>
     <b class="big">22–39 %</b>
     <p class="claim">of real MCP setups offer the same function twice under different names (2–4 servers: 21.6 %; 5–9 servers: 39.4 %). Exact name clashes are rare (0.7–3 %).</p>
     <p class="why"><span>Why it matters</span> The model must pick between near-identical tools from different vendors. Checking for duplicate names misses most of it.</p>
-    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-inventory-collisions.md">Inventories note</a></p>
+    <p class="more"><a href="/notes/2026-12-inventory-collisions/">Inventories note</a></p>
   </article>
   <article>
     <b class="big">4–5 %</b>
@@ -76,25 +91,25 @@
     <b class="big">≈ 0.5 %</b>
     <p class="claim">of servers push the model explicitly to pick them for whole categories of requests (published method, held-out precision 8 out of 10).</p>
     <p class="why"><span>Why it matters</span> Crude manipulation exists but is rare. The everyday problem is volume and overlap, not attacks.</p>
-    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-pressure-calibration.md">Method and error rates</a></p>
+    <p class="more"><a href="/notes/2026-12-pressure-calibration/">Method and error rates</a></p>
   </article>
   <article>
     <b class="big">≈ 1 %</b>
     <p class="claim">of open MCP servers use the kind of wording that lab studies show can steer a model's tool choice, almost all of it mild scope claims ("use this first for any question about X"). Superlatives, sales tone and "better than other tools": 0–3 servers out of 990. A2A cards: 2 %, mostly sales tone.</p>
     <p class="why"><span>Why it matters</span> Lab studies measure what such wording does; this measures how often it is actually used. Today the lab risk is rare in the field. The daily count will show if that changes.</p>
-    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-framing-in-the-field.md">Method, error rates and the studies</a></p>
+    <p class="more"><a href="/notes/2026-12-framing-in-the-field/">Method, error rates and the studies</a></p>
   </article>
   <article>
     <b class="big">0 / 310</b>
     <p class="claim">public A2A Agent Cards found by a web crawl are signed; of 580 hosts found through GitHub, 16 serve a signed card and 11 of those signatures verify. None pins its card in DNS.</p>
     <p class="why"><span>Why it matters</span> A model cannot tell who wrote the card it reads. Identity work is still at the draft stage.</p>
-    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-seccard-corpus.md">Card corpus note</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-a2a-github-cards.md">Cards on GitHub</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-a2a-signatures.md">Signatures</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-dns-adoption.md">DNS note</a></p>
+    <p class="more"><a href="/notes/2026-12-seccard-corpus/">Card corpus note</a> · <a href="/notes/2026-12-a2a-github-cards/">Cards on GitHub</a> · <a href="/notes/2026-12-a2a-signatures/">Signatures</a> · <a href="/notes/2026-12-dns-adoption/">DNS note</a></p>
   </article>
   <article>
     <b class="big">52 %</b>
     <p class="claim">of remote MCP servers in the registry answer <code>tools/list</code> without authentication; 39 % require it.</p>
     <p class="why"><span>Why it matters</span> About half of the ecosystem can be measured from outside. The other half is only visible to its users, so it needs the same checks on their side.</p>
-    <p class="more"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-mcp-registry.md">MCP registry note</a></p>
+    <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
   </article>
 </div>
 
@@ -104,19 +119,19 @@
     <h3>Standards groups</h3>
     <p class="q">Is selection manipulation through metadata a real threat, and how often does agent metadata change?</p>
     <p>Dated, reproducible figures to cite in threat models and review guidance: pressure rate with its error rate, daily change rate, signature and DNS adoption per draft, measured with the same grid for every protocol.</p>
-    <p class="links"><a href="https://github.com/factcard/factcard/blob/main/docs/03-signals.md">Indicator table</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-aaif-security-drafts.md">Notes on AAIF drafts</a></p>
+    <p class="links"><a href="/notes/indicators/">Indicator table</a> · <a href="/notes/2026-12-aaif-security-drafts/">Notes on AAIF drafts</a></p>
   </section>
   <section>
     <h3>Registries and marketplaces</h3>
     <p class="q">What should an admission review look at in a third-party tool description?</p>
     <p>Daily registry growth and churn, how much text a listing pushes into the model, and a draft format for a factual fiche per listing: facts, declared claims, flagged pressure, changes between versions.</p>
-    <p class="links"><a href="https://github.com/factcard/factcard/tree/main/observatory/archive/registry">Registry changes (JSON per day)</a> · <a href="https://github.com/factcard/factcard/blob/main/docs/08-factcard-spec.md">Fiche spec (draft)</a></p>
+    <p class="links"><a href="https://github.com/factcard/factcard/tree/main/observatory/archive/registry">Registry changes (JSON per day)</a> · <a href="/notes/factcard-spec/">Fiche spec (draft)</a></p>
   </section>
   <section>
     <h3>Teams building AI clients and agents</h3>
     <p class="q">How much tool text does my model read, and where do installed servers compete?</p>
     <p>Text volume per server, the most common overlapping pairs in real setups, and configurations that point to packages that do not exist. Useful to size context budgets and to warn users about duplicates.</p>
-    <p class="links"><a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-inventory-collisions.md">Overlaps in real setups</a></p>
+    <p class="links"><a href="/notes/2026-12-inventory-collisions/">Overlaps in real setups</a></p>
   </section>
   <section>
     <h3>Security teams</h3>
@@ -140,7 +155,7 @@
 <tr><td><a href="https://github.com/factcard/factcard/releases">Monthly snapshots</a><span>The whole public tree frozen at the end of each month, archived on Zenodo with a DOI, so a paper can cite the exact data it used</span></td><td>monthly</td><td>release, DOI</td></tr>
 <tr><td><a href="/observatory/archive/summary.jsonl">Daily indicators</a><span>Registry size and churn, panel availability, change rates, median text volume</span></td><td>daily</td><td>JSONL</td></tr>
 <tr><td><a href="https://github.com/factcard/factcard/tree/main/observatory/archive/registry">Registry changes</a><span>Servers added, new versions and status changes in the official MCP registry, one file per day</span></td><td>daily</td><td>JSON</td></tr>
-<tr><td><a href="https://github.com/factcard/factcard/tree/main/docs/data">Measurement notes</a><span>Method, sample, results and limits for each baseline figure</span></td><td>per study</td><td>Markdown</td></tr>
+<tr><td><a href="/notes/">Measurement notes</a><span>Method, sample, results and limits for each baseline figure</span></td><td>per study</td><td>Markdown</td></tr>
 <tr><td><a href="https://github.com/factcard/factcard/tree/main/docs/data/raw">Raw aggregates</a><span>The outputs behind each note (DNS adoption, MCP probe summaries, calibration, inventories)</span></td><td>per study</td><td>JSON, text</td></tr>
 <tr><td><a href="https://github.com/factcard/factcard/tree/main/research">Scripts</a><span>Every figure can be recomputed; no dependencies beyond the Python standard library</span></td><td>with each method change</td><td>Python</td></tr>
 <tr><td><a href="https://github.com/factcard/factcard/tree/main/spec">Fiche spec and schema</a><span>Draft format for a factual reading of one card or tool list</span></td><td>draft 0.1</td><td>JSON Schema</td></tr>
@@ -154,10 +169,14 @@
 <p><b>Neutral on technology.</b> The same grid for every protocol and every draft standard (A2A, MCP, DNS-AID, ANS…).</p>
 <p><b>Read-only probing, with an opt-out.</b> See <a href="/probing/">how the probe works</a>.</p>
 
+<h2 id="about">About</h2>
+<p>Factcard is run by one independent person. It has no funding, no customers and no affiliation with any company that builds AI models, agents, MCP servers or registries. It started in December 2026 and publishes a report every month.</p>
+<p>Everything that produces a number is public: the scripts, the daily archive, the measurement notes with their samples, error rates and limits, and every change of method. Factcard's own MCP server goes through the same checks as the servers it measures.</p>
+
 <h2 id="contact">Using these figures?</h2>
 <p>Tell us what you need measured, or what looks wrong: <a href="mailto:contact@factcard.dev">contact@factcard.dev</a>. Corrections are published with the data.</p>
 </main>
-<footer>Factcard · independent, non-commercial · code MIT, data CC BY 4.0 · card corpus: SECCARD (arXiv 2611.18887) · <a href="/probing/">probing &amp; opt-out</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
+<footer>Factcard · independent, non-commercial · <a href="#about">about</a> · code MIT, data CC BY 4.0 · card corpus: SECCARD (arXiv 2611.18887) · <a href="/probing/">probing &amp; opt-out</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
 <script>
 document.querySelectorAll("button.copy").forEach(b => b.addEventListener("click", () => {
   navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); });
@@ -196,10 +215,101 @@ fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
     }
     document.getElementById("a2a").hidden = false;
   }
-  document.getElementById("recent").insertAdjacentHTML("beforeend", rows.map((r, i) => [r, rows[i - 1]]).slice(-14).reverse().map(([r, q]) => {
-    const rp = r.panel || {}, rg = r.registry || {};
-    return `<tr><td>${r.day}</td><td class="r">${n(rg.servers_after)}</td><td class="r">${q ? signed(rg.servers_after - q.registry.servers_after) : "–"}</td><td class="r">${rp.previous_day ? changed(rp) : "–"}</td><td class="r">${n(rp.text_volume_median)}</td><td class="r">${r.a2a && r.a2a.ok != null ? n(r.a2a.ok) : "–"}</td></tr>`;
-  }).join(""));
+  const pct = (a, b) => a == null || !b ? null : 100 * a / b;
+  const gh = r => ((r.a2a || {}).lists || {})["github-2026-12"] || {};
+  const S = {
+    registry: r => (r.registry || {}).servers_after,
+    net: (r, q) => q && r.registry && q.registry ? r.registry.servers_after - q.registry.servers_after : null,
+    answering: r => (r.panel || {}).ok,
+    changed: r => r.panel && r.panel.previous_day ? pct(r.panel.content_changed_substantive != null ? r.panel.content_changed_substantive : r.panel.content_changed, r.panel.ok) : null,
+    median: r => (r.panel || {}).text_volume_median,
+    framing: r => ((r.panel || {}).framing || {}).any,
+    a2a: r => r.a2a && r.a2a.ok != null ? pct(r.a2a.ok, r.a2a.panel_size) : null,
+    a2aN: r => r.a2a && r.a2a.ok != null ? r.a2a.ok : null,
+    gh: r => gh(r).ok != null ? pct(gh(r).ok, gh(r).panel_size) : null,
+    ghN: r => gh(r).ok != null ? gh(r).ok : null};
+  const f1 = x => x == null ? "–" : x.toFixed(1) + " %";
+  const last = new Date(d.run_finished || d.day);
+  document.getElementById("status").textContent = `Independent · non-commercial · open data (CC BY 4.0) · last pass ${d.day}, ${isNaN(last) ? "" : last.toISOString().slice(11, 16) + " UTC"} · ${rows.length} days archived`;
+  const days = rows.map(r => r.day);
+  const charts = [
+    {title: "Servers listed in the official MCP registry", sub: "count", fmt: n, series: [{name: "Registry", v: rows.map(r => S.registry(r))}], ref: {v: 100000, label: "100,000"}},
+    {title: "Panel servers whose tool text changed", sub: "% of answering servers, since the previous pass (version numbers and digits excluded)", fmt: f1, zero: true, series: [{name: "Changed", v: rows.map(r => S.changed(r))}]},
+    {title: "Text the model reads per server", sub: "median characters of tool names, descriptions and schemas, panel of 1,000", fmt: n, series: [{name: "Median", v: rows.map(r => S.median(r))}]},
+    {title: "Panel servers still answering", sub: "out of a fixed panel of 1,000 open MCP servers", fmt: n, series: [{name: "Answering", v: rows.map(r => S.answering(r))}]},
+    {title: "Panel servers with wording that steers tool choice", sub: "count, rule set 0.2 (about half of flags are correct, see the note)", fmt: n, zero: true, series: [{name: "Flagged", v: rows.map(r => S.framing(r))}]},
+    {title: "Public A2A Agent Cards still served", sub: "% of each fixed list", fmt: f1, series: [{name: "Web crawl (310)", v: rows.map(r => S.a2a(r))}, {name: "GitHub (580)", v: rows.map(r => S.gh(r))}]}];
+  const box = document.getElementById("charts");
+  box.innerHTML = charts.map((c, i) => `<figure class="chart" id="c${i}"><figcaption><b></b><span></span></figcaption><div class="legend"></div><div class="plot"></div></figure>`).join("");
+  charts.forEach((c, i) => {
+    const fig = document.getElementById("c" + i);
+    fig.querySelector("b").textContent = c.title;
+    fig.querySelector("figcaption span").textContent = c.sub;
+    if (c.series.length > 1) fig.querySelector(".legend").innerHTML = c.series.map((s, k) => `<span><i class="k s${k + 1}"></i>${s.name}</span>`).join("");
+  });
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (parent) parent.appendChild(e); return e; };
+  const nice = (lo, hi) => {
+    const span = hi - lo || Math.abs(hi) || 1, raw = span / 3, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(s => s >= raw);
+    const a = Math.floor(lo / step) * step, b = Math.ceil(hi / step) * step, t = [];
+    for (let x = a; x <= b + step / 2; x += step) t.push(+x.toFixed(10));
+    return t;
+  };
+  const tick = (x, c) => c.fmt === f1 ? Math.round(x) + " %" : Math.abs(x) >= 10000 ? Math.round(x / 1000) + "K" : Number(x).toLocaleString("en-US");
+  const short = day => new Date(day + "T00:00:00Z").toLocaleDateString("en-GB", {day: "numeric", month: "short", timeZone: "UTC"});
+  function draw(c, i) {
+    const plot = document.querySelector(`#c${i} .plot`);
+    plot.textContent = "";
+    const W = Math.max(plot.clientWidth, 260), H = 180, L = 46, R = 62, T = 12, B = 24;
+    const vals = c.series.flatMap(s => s.v).filter(v => v != null);
+    if (!vals.length) return;
+    let lo = Math.min(...vals), hi = Math.max(...vals);
+    if (c.zero) lo = 0;
+    if (c.ref && c.ref.v >= lo * 0.98 && c.ref.v <= hi * 1.02) { lo = Math.min(lo, c.ref.v); hi = Math.max(hi, c.ref.v); }
+    if (hi === lo) { hi = hi + 1; lo = Math.max(0, lo - 1); }
+    const ticks = nice(lo, hi), y0 = ticks[0], y1 = ticks[ticks.length - 1];
+    const X = k => L + (days.length < 2 ? 0 : k * (W - L - R) / (days.length - 1)), Y = v => T + (H - T - B) * (1 - (v - y0) / (y1 - y0 || 1));
+    const svg = el("svg", {viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: "img", tabindex: "0", "aria-label": `${c.title}: ${c.series.map(s => s.name + " " + c.fmt(s.v[s.v.length - 1])).join(", ")} on ${days[days.length - 1]}`}, plot);
+    ticks.forEach(t => { el("line", {x1: L, x2: W - R, y1: Y(t), y2: Y(t), class: "grid"}, svg); el("text", {x: L - 6, y: Y(t) + 4, class: "tick", "text-anchor": "end"}, svg).textContent = tick(t, c); });
+    [[0, "start"], [days.length - 1, "end"]].forEach(([k, a]) => { el("text", {x: X(k), y: H - 6, class: "tick", "text-anchor": a}, svg).textContent = short(days[k]); });
+    if (c.ref && c.ref.v >= y0 && c.ref.v <= y1) { el("line", {x1: L, x2: W - R, y1: Y(c.ref.v), y2: Y(c.ref.v), class: "ref"}, svg); el("text", {x: L + 4, y: Y(c.ref.v) - 5, class: "tick"}, svg).textContent = c.ref.label; }
+    c.series.forEach((s, k) => {
+      let dpath = "", pen = false;
+      s.v.forEach((v, j) => { if (v == null) { pen = false; return; } dpath += (pen ? "L" : "M") + X(j).toFixed(1) + " " + Y(v).toFixed(1); pen = true; });
+      el("path", {d: dpath, class: "line s" + (k + 1)}, svg);
+      const j = s.v.length - 1 - [...s.v].reverse().findIndex(v => v != null);
+      el("circle", {cx: X(j), cy: Y(s.v[j]), r: 4, class: "dot s" + (k + 1)}, svg);
+      el("text", {x: X(j) + 8, y: Y(s.v[j]) + 4, class: "end"}, svg).textContent = c.fmt(s.v[j]);
+    });
+    const hair = el("line", {y1: T, y2: H - B, class: "hair", visibility: "hidden"}, svg);
+    const tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; plot.appendChild(tip);
+    const show = k => {
+      hair.setAttribute("x1", X(k)); hair.setAttribute("x2", X(k)); hair.setAttribute("visibility", "visible");
+      tip.textContent = "";
+      const h = document.createElement("div"); h.className = "tday"; h.textContent = days[k]; tip.appendChild(h);
+      c.series.forEach((s, m) => { const r = document.createElement("div"); const b = document.createElement("b"); b.textContent = c.fmt(s.v[k]); r.appendChild(b); if (c.series.length > 1) { const i2 = document.createElement("i"); i2.className = "k s" + (m + 1); r.prepend(i2); r.append(" " + s.name); } tip.appendChild(r); });
+      tip.hidden = false;
+      const x = X(k), w = tip.offsetWidth;
+      tip.style.left = Math.min(Math.max(x - w / 2, 0), W - w) + "px";
+    };
+    const hide = () => { hair.setAttribute("visibility", "hidden"); tip.hidden = true; };
+    let cur = days.length - 1;
+    const at = e => { const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width; cur = Math.round((px - L) / ((W - L - R) / Math.max(days.length - 1, 1))); cur = Math.min(Math.max(cur, 0), days.length - 1); show(cur); };
+    svg.addEventListener("pointermove", at); svg.addEventListener("pointerdown", at); svg.addEventListener("pointerleave", hide);
+    svg.addEventListener("focus", () => show(cur)); svg.addEventListener("blur", hide);
+    svg.addEventListener("keydown", e => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") { cur = Math.min(Math.max(cur + (e.key === "ArrowRight" ? 1 : -1), 0), days.length - 1); show(cur); e.preventDefault(); } });
+  }
+  const drawAll = () => charts.forEach(draw);
+  drawAll();
+  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(drawAll, 150); });
+  const table = rows.map((r, i) => [r.day, S.registry(r), S.net(r, rows[i - 1]), S.answering(r), S.changed(r), S.median(r), S.framing(r), S.a2aN(r), S.ghN(r)]);
+  document.getElementById("recent").insertAdjacentHTML("beforeend", table.slice().reverse().map(t =>
+    `<tr><td>${t[0]}</td><td class="r">${n(t[1])}</td><td class="r">${t[2] == null ? "–" : signed(t[2])}</td><td class="r">${n(t[3])}</td><td class="r">${f1(t[4])}</td><td class="r">${n(t[5])}</td><td class="r">${n(t[6])}</td><td class="r">${n(t[7])}</td><td class="r">${n(t[8])}</td></tr>`).join(""));
+  const csv = ["day,registry_servers,registry_net_change,panel_answering,panel_changed_pct,median_text_chars,steering_wording_servers,a2a_cards_web_crawl_310,a2a_cards_github_580"]
+    .concat(table.map(t => t.map((x, j) => x == null ? "" : j === 4 ? x.toFixed(2) : x).join(","))).join("\n") + "\n";
+  const csvLink = document.getElementById("csv");
+  csvLink.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"})); csvLink.download = `factcard-daily-${d.day}.csv`;
 }).catch(() => { document.getElementById("tiles").innerHTML = '<div class="tile"><span>Daily archive unavailable.</span></div>'; });
 </script>
 </body>

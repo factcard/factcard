@@ -4,26 +4,26 @@
 <link href="https://factcard.dev/"/>
 <link rel="self" href="https://factcard.dev/feed.xml"/>
 <id>https://factcard.dev/feed.xml</id>
-<updated>2026-12-21T12:01:49Z</updated>
+<updated>2026-12-21T19:03:31Z</updated>
 <author><name>The Factcard authors</name></author>
 <entry>
-<title>Pass of 2026-12-21: 41 MCP servers changed their tool text</title>
+<title>Pass of 2026-12-21: 53 MCP servers changed their tool text</title>
 <link href="https://factcard.dev/#pass-2026-12-21"/>
 <id>https://factcard.dev/#pass-2026-12-21</id>
-<updated>2026-12-21T12:01:49Z</updated>
-<content type="text">MCP registry: 101,122 servers (+1,494 since 2026-12-20); since the previous pass: 1,494 new, 1,443 new versions, 41 status changes
-MCP panel: 979 / 1,000 servers answered
-  tool text changed on 53 servers, 41 substantively
-  tools added 42, removed 6, modified 419
-  went down 6, came back 2; median text read 3,679 characters
+<updated>2026-12-21T19:03:31Z</updated>
+<content type="text">MCP registry: 101,546 servers (+1,918 since 2026-12-20); since the previous pass: 424 new, 792 new versions, 4 status changes
+MCP panel: 976 / 1,000 servers answered
+  tool text changed on 67 servers, 53 substantively
+  tools added 45, removed 7, modified 492
+  went down 9, came back 2; median text read 3,704 characters
   selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
-A2A, SECCARD domains: 237 / 310 cards served
-  text changed: 3 substantive, 6 numbers only
-  went down 0, came back 0, declared version changed 0
+A2A, SECCARD domains: 236 / 310 cards served
+  text changed: 4 substantive, 6 numbers only
+  went down 1, came back 0, declared version changed 0
   selection framing (method 0.1): 9 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 561 / 580 cards served
-  text changed: 19 substantive, 6 numbers only
+  text changed: 20 substantive, 6 numbers only
   went down 4, came back 3, declared version changed 0
   selection framing (method 0.1): 9 cards
   signed 16, of which 11 verify
