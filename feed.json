@@ -13,6 +13,14 @@
  ],
  "items": [
   {
+   "id": "https://factcard.dev/#pass-2026-12-22",
+   "url": "https://factcard.dev/#pass-2026-12-22",
+   "title": "Pass of 2026-12-22: 37 MCP servers changed their tool text",
+   "content_text": "MCP registry: 102,374 servers (+828 since 2026-12-21); since the previous pass: 828 new, 1,185 new versions, 17 status changes\nMCP panel: 971 / 1,000 servers answered\n  tool text changed on 50 servers, 37 substantively\n  tools added 104, removed 73, modified 365\n  went down 8, came back 3; median text read 3,706 characters\n  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)\nA2A, SECCARD domains: 237 / 310 cards served\n  text changed: 3 substantive, 5 numbers only\n  went down 0, came back 1, declared version changed 0\n  selection framing (method 0.1): 9 cards\n  signed 0, of which 0 verify\nA2A, hosts found through GitHub (Dec 2026): 563 / 580 cards served\n  text changed: 22 substantive, 7 numbers only\n  went down 0, came back 2, declared version changed 0\n  selection framing (method 0.1): 9 cards\n  signed 16, of which 11 verify\n\nData: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.",
+   "date_published": "2026-12-22T11:48:41Z",
+   "tags": []
+  },
+  {
    "id": "https://factcard.dev/#pass-2026-12-21",
    "url": "https://factcard.dev/#pass-2026-12-21",
    "title": "Pass of 2026-12-21: 53 MCP servers changed their tool text",

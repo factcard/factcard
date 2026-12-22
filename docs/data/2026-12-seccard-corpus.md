@@ -1,6 +1,6 @@
 # Data · What 310 real Agent Cards say (December 2026)
 
-**Source**: the "in the wild" corpus published with the SECCARD paper (arXiv 2611.18887), <https://github.com/cps-sec/seccard>, data under **CC BY 4.0**. The authors probed 36.1 M domains over HTTPS (Common Crawl index CC-MAIN-2026-12) and kept 310 valid cards. Crawl dates are not given in the paper (references accessed July to September 2026).
+**Source**: the "in the wild" corpus published with the SECCARD paper, data under **CC BY 4.0**. Citation (the authors' preferred form): M. A. Guirao Aguilera, S. Misra and E. López-Morales, "We Have All the Cards: Securing Agent Cards at the Operational Trust Boundary of the Agent2Agent Protocol", in Proceedings of the Workshop on Agentic AI in Offensive and Defensive Cyber Operations (AIDC '26), co-located with ACSAC '26, December 2026, arXiv 2611.18887; dataset, benchmark and code at https://github.com/cps-sec/seccard. The authors probed 36.1 M domains over HTTPS (Common Crawl index CC-MAIN-2026-12) and kept 310 valid cards. The crawl ran in late March and early April 2026 (dates not in the paper; confirmed by the first author on 22 December 2026).
 
 **Method**: descriptive analysis of the raw cards and of the verdicts recorded by the authors. No crawl and no LLM re-run on our side. Script: [`research/analyze_seccard_corpus.py`](../../research/analyze_seccard_corpus.py).
 
@@ -45,6 +45,6 @@ The automatic ensemble flags **three times as many** suspicious cards as the hum
 ## Limits
 
 - A corpus discovered via `.well-known` on registered domains: it **misses** agents served only through registries, platforms or behind authentication.
-- Cards may have changed since the crawl.
+- Cards may have changed since the crawl (late March to early April 2026, about nine months before our first daily reading).
 - The security verdicts cited are the authors'; we did not re-run them.
 - Cards are cited as examples of published text, with no judgement on the companies.

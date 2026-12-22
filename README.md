@@ -43,7 +43,7 @@ Full indicator definitions: [docs/03-signals.md](docs/03-signals.md).
 
 ## Credits
 
-A2A card corpus and adversarial sets: SECCARD (Guirao Aguilera, Misra, López-Morales, arXiv 2611.18887), CC BY 4.0. MCP data: the official MCP registry and public MCP servers.
+A2A card corpus and adversarial sets: SECCARD, CC BY 4.0: M. A. Guirao Aguilera, S. Misra and E. López-Morales, "We Have All the Cards: Securing Agent Cards at the Operational Trust Boundary of the Agent2Agent Protocol", in Proceedings of the Workshop on Agentic AI in Offensive and Defensive Cyber Operations (AIDC '26), co-located with ACSAC '26, December 2026, arXiv 2611.18887; dataset, benchmark and code at https://github.com/cps-sec/seccard. MCP data: the official MCP registry and public MCP servers.
 
 ## MCP server
 

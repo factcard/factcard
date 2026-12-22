@@ -235,7 +235,7 @@ Thresholds to recalibrate on real inventories.
 
 ### 10.6 What remains to be done
 
-- **Near-collisions**: in v0.1 by rules on names (measured on real inventories); in v0.2, comparing input schemas and descriptions to reduce false matches.
+- **Near-collisions**: in v0.1 by rules on names (measured on real inventories). Method 0.2 (21 Dec 2026) adds a domain gate (browser, web, docs, sql, code forge, from each tool's name and description): on a held-out half of 42 hand-judged pairs from 31 popular packages, precision rises from 79 % to 94 % with no true pair lost. Comparing input schemas or description words was tried and separates pairs poorly.
 - **Semantic** collisions (`web_search` / `search_web` / `search`): outside v0.1 (exact rule only), to evaluate.
 - Exact format of the input file and output document: JSON Schema to write with the code.
 
