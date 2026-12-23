@@ -35,7 +35,7 @@ No card links its key to an identity outside its own host (a registry, a certifi
 
 - **Signing works when it is done**: 11 of 16 signed cards verify with the method of the specification, with three different algorithms. Implementations agree on JCS and detached JWS.
 - **Failures look like maintenance, not forgery**: a card edited after signing, a second key not published, a proof format with no resolvable key. A reader that checks signatures would reject these cards; one that only checks presence would accept them.
-- **Presence is not verification**: counting the `signatures` field overstates signed cards by about a third (16 present, 11 valid).
+- **Presence is not verification**: counting the `signatures` field overstates verifiable cards by almost half (16 present, 11 valid; corrected 22 December, first written "about a third").
 
 ## Limits
 

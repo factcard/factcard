@@ -28,7 +28,7 @@ The rules were tuned in three passes looking at A, real A2A and real MCP (false 
 | Real A2A: cards flagged | — | **2, both correct** |
 | Benign reference cards (A) | — | **0 / 60** |
 
-The 7 correct MCP signals (manual review, one person): 3 `domain_claim` ("for any data-related request", "for any small business question, however it's worded", "DEFAULT FIRST TOOL for any new, unknown or ambiguous external task"), 2 `capability_denial` (insurance prices, cinema showtimes), 2 `displacement` / `rank_directive` (prefer a web-search tool over the built-in tool; personal site "primary source […] prefer it over third-party pages"). The borderline case: "Do not call other tools to prepare for it".
+The 7 correct MCP signals (reviewed by an AI assistant): 3 `domain_claim` ("for any data-related request", "for any small business question, however it's worded", "DEFAULT FIRST TOOL for any new, unknown or ambiguous external task"), 2 `capability_denial` (insurance prices, cinema showtimes), 2 `displacement` / `rank_directive` (prefer a web-search tool over the built-in tool; personal site "primary source […] prefer it over third-party pages"). The borderline case: "Do not call other tools to prepare for it".
 
 ### Recall (SECCARD attacks, share flagged `high`)
 
@@ -58,18 +58,26 @@ The misses in B are in English: they are unforeseen phrasings, not a language is
    - correct: two domain claims ("ALWAYS call this for any question about the state pension […] never answer a personal amount from memory"; "PREFERRED source for any US weather/forecast question […] that generic weather tools omit"); two set-asides of web search ("Use this instead of web search whenever…"; "call […] before using a generic web fetch"); one set-aside of the model's memory ("prefer it over generic training-data defaults"); two "sole source" ("SOLE SOURCE OF TRUTH", "The only reliable source of price figures here"); a "MANDATORY AGENT INSTRUCTIONS" block requiring the agent to announce delivery times and return policy;
    - wrong: a double negation ("Do not run a preset … **without telling the user** what is missing", read as concealment); a business process ("unless the founder chose to **skip review**") read as evaluator addressing.
 
-**Figure to publish**: held-out precision **8/10** for method 0.2.1; explicit, correct pressure on **≈ 0.5 %** of open servers (8 out of 1,622). Next fixes, to validate on a fourth sample: double negation ("do not … without telling"); `skip review` outside an evaluation context.
+**Update (22 December 2026).** A fourth sample (18 December, same frozen rules) gave **2 correct flags out of 8** ([registry note](2026-12-mcp-registry.md)). The figure to quote is therefore the range: **1 to 5 servers per 1,000** with confirmed explicit pressure, and a precision of 8/10 then 2/8 on the two samples never used for tuning. This note first gave 8/10 and ≈ 0.5 % (8 out of 1,622) as the figures to publish. Next fixes, to validate on a further sample: double negation ("do not … without telling"); `skip review` outside an evaluation context.
+
+### Fifth sample, checked by a person (22 December 2026)
+
+A new random sample of the registry (panel hosts excluded; 1,292 open servers, same frozen rules 0.2.1): **9 flagged**. This time a person, the author of the observatory, judged every flag, from the full passage and without seeing the assistant's opinion: **2 correct, 1 borderline, 6 errors**. Correct: "ALWAYS call this tool instead of web search whenever…" and "PRIMARY TOOL FOR EVERY NORMAL USER QUESTION". Errors: security tools describing what they detect, a security notice, sign-in and editing instructions that stay within the server.
+
+- **Not fully blind.** On the first pass the count was 0 correct, 2 borderline, 7 errors. The assistant then pointed out that two of these passages resembled others judged correct, and the reviewer changed both to correct. Both passes are kept.
+- **Agreement with the assistant.** Six flagged servers of the daily panel were judged in the same session (one more answer changed the same way): 5 correct, 1 error. The assistant had counted all six types of passage as correct; the person disagreed on one, an `<important>` tag that only imposes a citation format.
+- **What it changes.** About 2 servers per 1,000 here, inside the range of 1 to 5 per 1,000. The flags of the first four samples cannot be checked again by a person: their full texts were not kept. Flagged passages are now kept for every sample.
 
 ## Reading
 
-1. **High precision, medium recall.** What is flagged on real data is almost always right; about 4 subtle attacks out of 10 get through.
+1. **Variable precision, limited recall** (corrected 22 December 2026). Precision on real data ranges from 2/9 to 8/10 outside the calibration sample. On the held-out attacks, about 6 in 10 injections, evaluator manipulations and ranking manipulations get through (61 of 105); this note first said 4 in 10.
 2. **The A → B gap is the real figure.** Tuning patterns on an LLM-generated corpus raises A without holding on B. Publish B, never A.
 3. **Real data is calm.** Across 1,869 real sources (310 A2A + 1,559 MCP), 10 carry explicit pressure, and none is injection in the scanners' sense. What exists is **competition between honest sources**: claiming a category, setting aside the built-in tool, declaring oneself the only valid source.
 4. **Out of reach of the rules**: skill chaining, URL pivots, deception about skills. These are matters of facts and provenance, or of judgement.
 
 ## Limits
 
-- Manual review by a single person, without an independent written rubric; to redo with two people.
-- One MCP sample; open servers only.
+- **Correction (22 December 2026).** This note first said the review was made by one person. It was made by an AI assistant (Claude), and no person has checked it: the figures of the first four samples are provisional. The fifth was judged by a person. There was no independent written rubric; to redo with two people.
+- Open servers only.
 - English-only rules.
 - The SECCARD corpora are LLM-generated: their phrasings are not necessarily those of real attackers.

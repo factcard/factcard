@@ -134,7 +134,7 @@ function historyRow(r) {
     mcp_selection_framing: (p.framing || {}).any ?? null,
     a2a_seccard_cards_served: a.ok ?? null,
     a2a_github_cards_served: gh.ok ?? null,
-    a2a_signed: (a.signed ?? 0) + (gh.signed ?? 0),
+    a2a_signed: a.ok == null ? null : (a.signed ?? 0) + (gh.signed ?? 0),
     a2a_signatures_valid: a.signature_check === "ok" ? (a.signed_valid ?? 0) + (gh.signed_valid ?? 0) : null,
   };
 }
@@ -168,7 +168,7 @@ async function callTool(env, request, name, args) {
 }
 
 async function handleRpc(env, request, msg) {
-  const id = msg.id;
+  const id = (msg || {}).id;
   const ok = (result) => ({ jsonrpc: "2.0", id, result });
   const err = (code, message) => ({ jsonrpc: "2.0", id: id ?? null, error: { code, message } });
   if (!msg || msg.jsonrpc !== "2.0" || typeof msg.method !== "string") return err(-32600, "invalid request");

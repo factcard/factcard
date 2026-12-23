@@ -29,6 +29,13 @@
    "source": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-aaif.md"
   },
   {
+   "id": "2026-12-agent-commerce",
+   "title": "Agent commerce: what sellers tell agents (22 December 2026)",
+   "path": "/docs/data/2026-12-agent-commerce.md",
+   "url": "https://factcard.dev/notes/2026-12-agent-commerce/",
+   "source": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-agent-commerce.md"
+  },
+  {
    "id": "2026-12-dns-adoption",
    "title": "Adoption of DNS identity and discovery mechanisms (11 December 2026)",
    "path": "/docs/data/2026-12-dns-adoption.md",

@@ -38,7 +38,7 @@ def main():
     a = ap.parse_args()
 
     rows = [json.loads(l) for l in open(a.configs)]
-    st = collections.Counter("error:" + r["error"] if r["error"] else ("vide" if not r["servers"] else "ok") for r in rows)
+    st = collections.Counter("error:" + r["error"] if r["error"] else ("empty" if not r["servers"] else "ok") for r in rows)
     print("files:", len(rows), dict(st), "| per client:", dict(collections.Counter(r["client"] for r in rows)))
     ok = [r for r in rows if r["servers"] and not r["fork"] and (a.include_examples or not r["example_path"])]
     print("kept (non-empty, no forks", "" if a.include_examples else "and no example paths", "):", len(ok))
@@ -52,7 +52,7 @@ def main():
             seen.add(key); inv.append((r, live))
     sizes = [len(l) for _, l in inv]
     print(f"distinct inventories: {len(inv)} | servers per inventory: median {statistics.median(sizes)}, "
-          f"moyenne {statistics.mean(sizes):.1f}, p90 {sorted(sizes)[int(.9*len(sizes))]}, max {max(sizes)}")
+          f"mean {statistics.mean(sizes):.1f}, p90 {sorted(sizes)[int(.9*len(sizes))]}, max {max(sizes)}")
     print("inventories ≥ 5 servers:", sum(1 for s in sizes if s >= 5), "| ≥ 10:", sum(1 for s in sizes if s >= 10))
     kinds = collections.Counter(s["kind"] for _, l in inv for s in l)
     print("server kinds:", dict(kinds))

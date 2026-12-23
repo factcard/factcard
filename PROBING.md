@@ -12,10 +12,10 @@ Factcard is an independent, non-commercial observatory of how AI agents and tool
 |---|---|
 | **Who is contacted (MCP)** | Remote MCP servers listed in the official MCP registry (`registry.modelcontextprotocol.io`) with a public `streamable-http` endpoint. One endpoint per host. |
 | **Requests (MCP)** | `initialize`, `notifications/initialized`, `tools/list`. Nothing else. |
-| **Who is contacted (A2A)** | Domains that published a public A2A Agent Card, starting with the 310 domains of the SECCARD research corpus (arXiv 2611.18887). |
+| **Who is contacted (A2A)** | Domains that published a public A2A Agent Card, the 310 domains of the SECCARD research corpus (arXiv 2611.18887) and 580 hosts named in Agent Cards published on GitHub. |
 | **Requests (A2A)** | One `GET` of the public card at `/.well-known/agent-card.json`, and only if that fails, `/.well-known/agent.json`. If the card is signed, one `GET` of the key document it names (`jku`, `did:web` document, or `/.well-known/jwks.json` when it names only a key id). The agent itself is never called. |
 | **What is never done** | No tool or agent is called. No authentication is attempted, no credentials are sent, nothing is written to your server. |
-| **How often** | Fixed panels (1,000 MCP servers, 310 A2A card domains): once a day. Occasional one-off samples (about 3,000 hosts, a few times a year) for measurements described in `docs/data/`. |
+| **How often** | Fixed panels (1,000 MCP servers, 890 A2A hosts): once a day (exceptionally twice, if a pass is re-run). Occasional one-off samples of 2,500 to 3,000 hosts for the published measurements (five in December 2026). |
 | **Rate** | At most 8 MCP requests and 16 card requests in parallel across all hosts; one connection per host at a time; 15 s timeout; cards larger than 2 MB are not read. |
 | **User-Agent** | `factcard-research/0.1 (read-only MCP tools/list; +https://factcard.dev/probing)` for MCP, `factcard-research/0.1 (read-only fetch of public agent cards; +https://factcard.dev/probing)` for A2A cards |
 | **DNS measurements** | Read-only queries through a public DNS-over-HTTPS resolver for agent-related records (`_agents`, `_ans-badge`, `_apertoid`, …). Your servers are not contacted for these. |

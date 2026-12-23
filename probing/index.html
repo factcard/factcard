@@ -28,10 +28,10 @@
 <table>
 <tr><td>Who is contacted (MCP)</td><td>Remote MCP servers listed in the official MCP registry with a public <code>streamable-http</code> endpoint. One endpoint per host.</td></tr>
 <tr><td>Requests (MCP)</td><td><code>initialize</code>, <code>notifications/initialized</code>, <code>tools/list</code>. Nothing else.</td></tr>
-<tr><td>Who is contacted (A2A)</td><td>Domains that published a public A2A Agent Card, starting with the 310 domains of the SECCARD research corpus (arXiv 2611.18887).</td></tr>
+<tr><td>Who is contacted (A2A)</td><td>Domains that published a public A2A Agent Card, the 310 domains of the SECCARD research corpus (arXiv 2611.18887) and 580 hosts named in Agent Cards published on GitHub.</td></tr>
 <tr><td>Requests (A2A)</td><td>One <code>GET</code> of the public card at <code>/.well-known/agent-card.json</code>, and only if that fails, <code>/.well-known/agent.json</code>. If the card is signed, one <code>GET</code> of the key document it names. The agent itself is never called.</td></tr>
 <tr><td>Never done</td><td>No tool or agent is called. No authentication is attempted, no credentials are sent, nothing is written to your server.</td></tr>
-<tr><td>How often</td><td>Fixed panels (1,000 MCP servers, 310 A2A card domains), once a day. Occasional one-off samples (about 3,000 hosts, a few times a year) for the published measurements.</td></tr>
+<tr><td>How often</td><td>Fixed panels (1,000 MCP servers, 890 A2A hosts), once a day (exceptionally twice, if a pass is re-run). Occasional one-off samples of 2,500 to 3,000 hosts for the published measurements (five in December 2026).</td></tr>
 <tr><td>Rate</td><td>At most 8 MCP requests and 16 card requests in parallel across all hosts, one connection per host at a time, 15 s timeout; cards larger than 2 MB are not read.</td></tr>
 <tr><td>User-Agent</td><td><code>factcard-research/0.1 (read-only MCP tools/list; +https://factcard.dev/probing)</code> for MCP; <code>factcard-research/0.1 (read-only fetch of public agent cards; +https://factcard.dev/probing)</code> for A2A cards</td></tr>
 <tr><td>DNS measurements</td><td>Read-only queries through a public DNS-over-HTTPS resolver for agent-related records. Your servers are not contacted for these.</td></tr>

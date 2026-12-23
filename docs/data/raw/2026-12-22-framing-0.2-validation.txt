@@ -1,0 +1,43 @@
+Selection framing, rule set 0.2 · validation on a new held-out sample (22 December 2026)
+
+Rules: research/framing_cues.py, rule set 0.2, frozen (committed) before the new sample was read.
+New sample: 2,500 hosts drawn at random (seed 20261222) from the remote streamable-http servers of
+the official MCP registry (download of 22 Dec), one endpoint per host, panel hosts and opted-out
+hosts excluded. initialize + tools/list only. 1,292 answered with a tool list.
+Labels: made by an AI assistant (Claude) with a rubric written during the review, not yet checked by a person (see the note). Per-match labels are kept privately in the lab.
+Unit: a server counts as correct if at least one of its flagged families is correct.
+
+New sample (held out), 1,292 servers
+  flagged by 0.1                       32 servers
+  flagged by 0.2                       27 servers (2.1 %)
+    correct                             9
+    borderline                          1
+    error                              17
+    precision (server level)           33 % (9/27) to 37 % (10/27)
+  by family (0.2, servers)             correct / borderline / error
+    priority                            5 / 1 / 10
+    promotion                           3 / 0 / 6
+    endorsement                         1 / 0 / 0
+    comparative                         0 / 0 / 2
+    superlative                         0 / 0 / 0
+  dropped by 0.2 (flagged by 0.1 only)  5 servers: 3 errors, 1 borderline, 1 correct (a recall loss)
+  servers with a correct framing       9 to 10 of 1,292 (0.7 % to 0.8 %)
+
+Main error sources left in 0.2
+  priority: steps of the server's own workflow worded as "use this before any <paid / value-moving>
+            call", "first whenever you need a <x>_id", "before other tools to discover valid codes"
+            (6 of the 10 errors); routing among the server's own tools, product or platform (4 of 10).
+  promotion: technical use of "seamless" (audio loops, a backdrop option, a colour scale) and
+            "ultra fast" (an EV charging class); a pricing fact ("free forever with metering").
+  comparative: comparisons between the server's own options ("faster than standard" delivery).
+
+MCP panel, pass of 22 December (design data: both halves were read while writing 0.1 and 0.2)
+  0.1: 19 servers   0.2: 14 servers   correct under the same rubric: 13 of 14 (1.3 % of 971)
+  every match removed by 0.2 was an error under the rubric; nothing was added.
+
+A2A cards, pass of 22 December (no new A2A sample was drawn)
+  SECCARD domains   0.1:  9 cards   0.2:  9 cards   (237 read)
+  GitHub hosts      0.1:  9 cards   0.2:  8 cards   (563 read; an emoji in a product name dropped)
+
+Daily series recomputed from the archive for 16-22 December (summary.jsonl keeps the 0.1 counts under
+"framing_0_1"): MCP panel 19 -> 14 servers on every day.

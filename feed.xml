@@ -4,8 +4,32 @@
 <link href="https://factcard.dev/"/>
 <link rel="self" href="https://factcard.dev/feed.xml"/>
 <id>https://factcard.dev/feed.xml</id>
-<updated>2026-12-22T11:48:41Z</updated>
+<updated>2026-12-23T11:40:02Z</updated>
 <author><name>The Factcard authors</name></author>
+<entry>
+<title>Pass of 2026-12-23: 61 MCP servers changed their tool text</title>
+<link href="https://factcard.dev/#pass-2026-12-23"/>
+<id>https://factcard.dev/#pass-2026-12-23</id>
+<updated>2026-12-23T11:40:02Z</updated>
+<content type="text">MCP registry: 103,584 servers (+1,210 since 2026-12-22); since the previous pass: 1,210 new, 3,820 new versions, 46 status changes
+MCP panel: 974 / 1,000 servers answered
+  tool text changed on 77 servers, 61 substantively
+  tools added 38, removed 1, modified 308
+  went down 1, came back 4; median text read 3,781 characters
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
+A2A, SECCARD domains: 237 / 310 cards served
+  text changed: 5 substantive, 5 numbers only
+  went down 0, came back 0, declared version changed 0
+  selection framing (rule set 0.2): 9 cards
+  signed 0, of which 0 verify
+A2A, hosts found through GitHub (Dec 2026): 561 / 580 cards served
+  text changed: 33 substantive, 9 numbers only
+  went down 2, came back 0, declared version changed 0
+  selection framing (rule set 0.2): 8 cards
+  signed 16, of which 11 verify
+
+Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
+</entry>
 <entry>
 <title>Pass of 2026-12-22: 37 MCP servers changed their tool text</title>
 <link href="https://factcard.dev/#pass-2026-12-22"/>
@@ -16,16 +40,16 @@ MCP panel: 971 / 1,000 servers answered
   tool text changed on 50 servers, 37 substantively
   tools added 104, removed 73, modified 365
   went down 8, came back 3; median text read 3,706 characters
-  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
 A2A, SECCARD domains: 237 / 310 cards served
   text changed: 3 substantive, 5 numbers only
   went down 0, came back 1, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 9 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 563 / 580 cards served
   text changed: 22 substantive, 7 numbers only
   went down 0, came back 2, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 8 cards
   signed 16, of which 11 verify
 
 Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
@@ -40,16 +64,16 @@ MCP panel: 976 / 1,000 servers answered
   tool text changed on 67 servers, 53 substantively
   tools added 45, removed 7, modified 492
   went down 9, came back 2; median text read 3,704 characters
-  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
 A2A, SECCARD domains: 236 / 310 cards served
   text changed: 4 substantive, 6 numbers only
   went down 1, came back 0, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 9 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 561 / 580 cards served
   text changed: 20 substantive, 6 numbers only
   went down 4, came back 3, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 8 cards
   signed 16, of which 11 verify
 
 Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
@@ -67,16 +91,16 @@ MCP panel: 983 / 1,000 servers answered
   tool text changed on 45 servers, 35 substantively
   tools added 16, removed 1, modified 198
   went down 4, came back 2; median text read 3,647 characters
-  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
 A2A, SECCARD domains: 237 / 310 cards served
   text changed: 3 substantive, 4 numbers only
   went down 0, came back 0, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 9 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 562 / 580 cards served
   text changed: 30 substantive, 7 numbers only
   went down 2, came back 10, declared version changed 1
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 8 cards
   signed 16, of which 11 verify
 
 Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
@@ -91,16 +115,16 @@ MCP panel: 985 / 1,000 servers answered
   tool text changed on 71 servers, 56 substantively
   tools added 65, removed 87, modified 253
   went down 5, came back 2; median text read 3,617 characters
-  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
 A2A, SECCARD domains: 237 / 310 cards served
   text changed: 3 substantive, 6 numbers only
   went down 0, came back 0, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 9 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 554 / 580 cards served
   text changed: 28 substantive, 7 numbers only
   went down 22, came back 2, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 8 cards
   signed 16, of which 11 verify
 
 Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
@@ -118,16 +142,16 @@ MCP panel: 988 / 1,000 servers answered
   tool text changed on 58 servers, 44 substantively
   tools added 40, removed 10, modified 141
   went down 2, came back 5; median text read 3,638 characters
-  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
 A2A, SECCARD domains: 237 / 310 cards served
   text changed: 5 substantive, 3 numbers only
   went down 1, came back 1, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 9 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 574 / 580 cards served
   text changed: 31 substantive, 8 numbers only
   went down 3, came back 0, declared version changed 1
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 8 cards
   signed 16, of which 11 verify
 
 Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
@@ -145,16 +169,16 @@ MCP panel: 985 / 1,000 servers answered
   tool text changed on 45 servers, 35 substantively
   tools added 31, removed 0, modified 102
   went down 6, came back 4; median text read 3,658 characters
-  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
 A2A, SECCARD domains: 237 / 310 cards served
   text changed: 2 substantive, 5 numbers only
   went down 0, came back 0, declared version changed 0
-  selection framing (method 0.1): 8 cards
+  selection framing (rule set 0.2): 8 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 577 / 580 cards served
   text changed: 30 substantive, 8 numbers only
   went down 1, came back 1, declared version changed 1
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 8 cards
   signed 16, of which 11 verify
 
 Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>
@@ -169,16 +193,16 @@ MCP panel: 987 / 1,000 servers answered
   tool text changed on 75 servers, 58 substantively
   tools added 57, removed 1, modified 239
   went down 9, came back 1; median text read 3,582 characters
-  selection framing (method 0.1): 19 servers (priority 14, promotion 3, superlative 2, endorsement 2, comparative 0)
+  selection framing (rule set 0.2): 14 servers (priority 11, promotion 1, superlative 1, endorsement 2, comparative 0)
 A2A, SECCARD domains: 237 / 310 cards served
   text changed: 3 substantive, 6 numbers only
   went down 1, came back 0, declared version changed 0
-  selection framing (method 0.1): 8 cards
+  selection framing (rule set 0.2): 8 cards
   signed 0, of which 0 verify
 A2A, hosts found through GitHub (Dec 2026): 577 / 580 cards served
   text changed: 33 substantive, 5 numbers only
   went down 0, came back 1, declared version changed 0
-  selection framing (method 0.1): 9 cards
+  selection framing (rule set 0.2): 8 cards
   signed 16, of which 11 verify
 
 Data: https://factcard.dev/observatory/archive/summary.jsonl (CC BY 4.0). Counts only; no server or publisher is named.</content>

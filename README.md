@@ -2,9 +2,9 @@
 
 **Know what your model reads.**
 
-Before an AI model picks a tool or delegates to another agent, it reads text written by third parties: MCP tool descriptions and server instructions, A2A Agent Cards, Agent Skills. This repository measures that text: how much there is, what it claims, who can prove they wrote it, and what happens when several sources compete for the same task.
+Before an AI model picks a tool or delegates to another agent, it reads text written by third parties: MCP tool descriptions and server instructions, A2A Agent Cards. This repository measures that text: how much there is, what it claims, who can prove they wrote it, and what happens when several sources compete for the same task.
 
-It is an independent, non-commercial observatory. Everything here is reproducible from the scripts in `research/` and `observatory/`.
+It is an independent, non-commercial observatory. The scripts behind every figure are in `research/` and `observatory/`; the third-party text and client configurations they collect are not published.
 
 ## Baseline (December 2026)
 
@@ -13,14 +13,16 @@ It is an independent, non-commercial observatory. Everything here is reproducibl
 | Public A2A Agent Cards found in a 36.1 M-domain crawl | 310 | SECCARD corpus |
 | Of which cryptographically signed | 0 | SECCARD corpus |
 | Hosts serving a card, found through cards published on GitHub | 580 (16 with a signature, 11 of which verify: [signatures](docs/data/2026-12-a2a-signatures.md)) | [A2A cards on GitHub](docs/data/2026-12-a2a-github-cards.md) |
-| Card domains publishing an agent DNS record (DNS-AID, ANS, ApertoID…) | 14 DNS-AID, none pinning the card | [DNS adoption](docs/data/2026-12-dns-adoption.md) |
-| Servers in the official MCP registry | ≈ 90,400 (≈ 800 new per day) | [MCP registry](docs/data/2026-12-mcp-registry.md) |
-| Remote MCP servers answering `tools/list` without authentication | 52 % | three samples of 3,000 hosts |
+| For scale: sites serving a card in HTTP Archive, November 2026 (another method and population) | 4,856 of 14.8 M | [HTTP Archive forum](https://discuss.httparchive.org/t/agentic-commerce-on-14-8m-sites-ucp-is-a-platform-switch-web-bot-auth-barely-exists-yet/3135) |
+| Card domains publishing an agent DNS record (DNS-AID, ANS, ApertoID…) | 15 of 310 DNS-AID (18 Dec), none pinning the card | [DNS adoption](docs/data/2026-12-dns-adoption.md) |
+| Servers in the official MCP registry | 97,608 on 18 Dec (≈ 1,200 more per day) | [MCP registry](docs/data/2026-12-mcp-registry.md) |
+| Remote MCP servers answering `tools/list` without authentication | 52 to 54 % | four samples of 3,000 hosts |
 | Text a model reads per open MCP server (median) | ≈ 3,400 characters | same |
 | Servers sending instructions to the model | ≈ 80 % | same |
-| Servers with explicit, correct selection pressure | ≈ 0.5 % | [calibration](docs/data/2026-12-pressure-calibration.md) |
+| Servers with explicit pressure on the model, confirmed on review | 1 to 5 per 1,000 (five samples; the first four reviewed by an AI assistant, the last by a person) | [calibration](docs/data/2026-12-pressure-calibration.md) |
+| Open MCP servers with both a product tool and a buying tool | 37 of 2,263 | [agent commerce](docs/data/2026-12-agent-commerce.md) |
 | Servers whose tools changed within 24 h | 8 % | 108 servers seen twice |
-| Real MCP configurations (≥ 5 servers) with competing tools | 24 to 47 % | [inventories](docs/data/2026-12-inventory-collisions.md), 11,172 configurations |
+| Real MCP configurations with competing products | 27 % (5–9 servers), 47 % (10 or more) | [inventories](docs/data/2026-12-inventory-collisions.md), 11,172 configurations |
 
 Full indicator definitions: [docs/03-signals.md](docs/03-signals.md).
 
@@ -31,13 +33,13 @@ Full indicator definitions: [docs/03-signals.md](docs/03-signals.md).
 | `docs/data/` | One note per measurement: method, results, limits |
 | `docs/data/raw/` | Aggregated outputs of the scripts (no raw third-party text) |
 | `docs/08-factcard-spec.md`, `spec/` | Draft specification of the Factcard fiche (facts, claims, pressure, diff, inventory) |
-| `research/` | Measurement scripts, Python standard library only |
+| `research/` | Measurement scripts, Python standard library only (except the signature check, which needs `cryptography`) |
 | `observatory/` | Daily archive code, fixed panels (MCP servers, A2A cards), opt-out list, daily indicator series (`archive/summary.jsonl`) |
 
 ## Principles
 
 - **Measure, don't judge.** No scores, no rankings of named publishers. Quotations are verbatim; authors of text addressed to the model are not named.
-- **Publish error rates.** Detection rules are evaluated on samples drawn after the rules were frozen; the held-out figure is the one reported.
+- **Publish error rates.** Detection rules are evaluated on samples they were not tuned on; that is the figure reported.
 - **Neutral on technology.** The same grid for every protocol and every draft standard.
 - **Read-only probing, with an opt-out.** See [PROBING.md](PROBING.md).
 

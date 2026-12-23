@@ -35,7 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "research"))
 import probe_mcp_tools as P      # noqa: E402  (opt-out list)
 import pressure_scope as R       # noqa: E402  (pressure rules, method 0.2.x)
-import framing_cues as FC        # noqa: E402  (selection framings, method 0.1)
+import framing_cues as FC        # noqa: E402  (selection framings, rule set FC.METHOD)
 
 UA = "factcard-research/0.1 (read-only fetch of public agent cards; +https://factcard.dev/probing)"
 PANEL = os.path.join(HERE, "a2a_panel.json")
@@ -255,9 +255,10 @@ def summarize(state, per, changes, paths):
         "auth_declared": sum(f["auth_declared"] for f in per.values()),
         "with_supported_interfaces": sum(f["interfaces_list"] for f in per.values()),
         "with_pressure": sum(bool(f["pressure"]) for f in per.values()),
-        # cards whose text uses a selection framing studied in the lab literature (method 0.1)
+        # cards whose text uses a selection framing studied in the lab literature
         "framing": {fam: sum(fam in f.get("framing", []) for f in per.values()) for fam in FC.FAMILIES}
         | {"any": sum(bool(f.get("framing")) for f in per.values())},
+        "framing_method": FC.METHOD,
         "text_volume_median": int(statistics.median(f["text_volume"] for f in per.values())) if per else None,
         "content_changed": len(content),
         "content_changed_substantive": sum(c["kind"] == "substantive" for c in content),

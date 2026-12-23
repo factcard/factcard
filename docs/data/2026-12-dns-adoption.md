@@ -39,10 +39,10 @@ Context:
 
 ## Takeaways
 
-1. **DNS identity for agents is at zero**: no domain pins its card, none publishes a verifiable key or delegation. The identity drafts (ANS v2, ApertoID, AgIS, DNSid) have no visible deployment in this corpus.
+1. **DNS identity for agents is close to zero**: no domain pins its card, and we found no current-format key or delegation record (one domain each for the old ANS and AID formats). The identity drafts (ANS v2, ApertoID, AgIS, DNSid) have no visible deployment in this corpus.
 2. **DNS discovery has started**, from the bottom: 14 of 310 domains (4.5 %) publish DNS-AID, with DNSSEC. It is the only mechanism in real use.
 3. **Formats already diverge** between deployments and the current draft. A verifier must read several revisions and report it.
-4. Nobody else publishes this kind of measurement: it is a starting point for the historical series and a possible contribution to the DAWN group.
+4. We found no other published measurement of this kind: it is a starting point for the historical series and a possible contribution to the DAWN group.
 
 ## Limits
 

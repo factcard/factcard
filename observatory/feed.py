@@ -41,7 +41,7 @@ def a2a_lines(label, cur, prev, notable):
     lines.append(f"  went down {n(cur.get('went_down'))}, came back {n(cur.get('came_back'))}, "
                  f"declared version changed {n(cur.get('version_changed'))}")
     if cur.get("framing"):
-        lines.append(f"  selection framing (method 0.1): {n(cur['framing'].get('any'))} cards")
+        lines.append(f"  selection framing (rule set {cur.get('framing_method', '0.1')}): {n(cur['framing'].get('any'))} cards")
     sig = f"  signed {n(cur.get('signed'))}"
     if cur.get("signed_valid") is not None:
         sig += f", of which {n(cur['signed_valid'])} verify"
@@ -76,7 +76,7 @@ def entry(row, prev):
                      f"median text read {n(p.get('text_volume_median'))} characters")
         fr = p.get("framing")
         if fr:
-            lines.append(f"  selection framing (method 0.1): {n(fr.get('any'))} servers "
+            lines.append(f"  selection framing (rule set {p.get('framing_method', '0.1')}): {n(fr.get('any'))} servers "
                          f"(priority {n(fr.get('priority'))}, promotion {n(fr.get('promotion'))}, "
                          f"superlative {n(fr.get('superlative'))}, endorsement {n(fr.get('endorsement'))}, "
                          f"comparative {n(fr.get('comparative'))})")

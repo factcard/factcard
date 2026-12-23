@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Factcard · Know what your model reads</title>
-<meta name="description" content="An independent observatory of the text AI models read before they pick a tool: MCP tool descriptions, A2A Agent Cards, Agent Skills. Open data, updated daily.">
+<meta name="description" content="An independent observatory of the text AI models read before they pick a tool: MCP tool descriptions and A2A Agent Cards. Open data, updated daily.">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://factcard.dev/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Factcard">
 <meta property="og:title" content="Factcard · Know what your model reads">
-<meta property="og:description" content="An independent observatory of the text AI models read before they pick a tool: MCP tool descriptions, A2A Agent Cards, Agent Skills. Open data, updated daily.">
+<meta property="og:description" content="An independent observatory of the text AI models read before they pick a tool: MCP tool descriptions and A2A Agent Cards. Open data, updated daily.">
 <meta property="og:url" content="https://factcard.dev/">
 <meta property="og:image" content="https://factcard.dev/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <header><a class="brand" href="/">Factcard</a><nav><a href="#trends">Trends</a><a href="#findings">Findings</a><a href="#who">Who it's for</a><a href="/notes/">Notes</a><a href="#data">Data</a><a href="#mcp">MCP</a><a href="/probing/">Probing</a><a href="https://github.com/factcard/factcard">GitHub</a></nav></header>
 <main>
 <h1>Know what your model reads.</h1>
-<p class="lead">Before an AI assistant picks a tool or hands a task to another agent, it reads text written by third parties: MCP tool descriptions, A2A Agent Cards, Agent Skills. Nobody reviews that text at scale. Factcard measures it every day and publishes the numbers, the method and the data.</p>
+<p class="lead">Before an AI assistant picks a tool or hands a task to another agent, it reads text written by third parties: MCP tool descriptions, A2A Agent Cards. That text can change at any time, without notice. Factcard measures it every day and publishes the numbers, the method and the data.</p>
 <p class="status" id="status">Independent · non-commercial · open data (CC BY 4.0) · updated every day</p>
 <p class="cta"><a class="button" href="#data">Use the data</a><a class="button ghost" href="#mcp">Ask your AI assistant</a></p>
 
@@ -71,43 +71,43 @@
 <div class="findings">
   <article>
     <b class="big">≈ 3,400</b>
-    <p class="claim">characters of third-party text per MCP server, read by the model before it chooses (median). About 80 % of servers include instructions addressed to the model.</p>
+    <p class="claim">characters of third-party text per MCP server, read by the model before it chooses (median of three random samples, 11–18 December; the fixed panel above is followed separately and has grown since). About 80 % of servers include instructions addressed to the model.</p>
     <p class="why"><span>Why it matters</span> Every installed server adds text the model has to weigh. With five servers, that is a short essay written by five vendors.</p>
     <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
   </article>
   <article>
     <b class="big">22–39 %</b>
-    <p class="claim">of real MCP setups offer the same function twice under different names (2–4 servers: 21.6 %; 5–9 servers: 39.4 %). Exact name clashes are rare (0.7–3 %).</p>
+    <p class="claim">of the real MCP setups we could fully read offer the same function twice under different names (2–4 servers: 21.6 % of 273; 5–9 servers: 39.4 % of 33). Exact name clashes are rare (0.7–3 %). Small sample: 306 of 11,172 published configurations.</p>
     <p class="why"><span>Why it matters</span> The model must pick between near-identical tools from different vendors. Checking for duplicate names misses most of it.</p>
     <p class="more"><a href="/notes/2026-12-inventory-collisions/">Inventories note</a></p>
   </article>
   <article>
-    <b class="big">4–5 %</b>
-    <p class="claim">of open MCP servers change their tool text in a given day, beyond version numbers and digits (fixed panel of 1,000).</p>
+    <b class="big">3.5–6 %</b>
+    <p class="claim">of open MCP servers change their tool text in a given day, beyond version numbers and digits (fixed panel of 1,000, daily passes of 13–22 December).</p>
     <p class="why"><span>Why it matters</span> A review at install time goes stale within weeks. Text read by the model needs re-checking when it changes.</p>
     <p class="more"><a href="#today">Live figure above</a></p>
   </article>
   <article>
-    <b class="big">≈ 0.5 %</b>
-    <p class="claim">of servers push the model explicitly to pick them for whole categories of requests (published method, held-out precision 8 out of 10).</p>
+    <b class="big">1–5 / 1,000</b>
+    <p class="claim">open MCP servers carry explicit pressure on the model, such as claiming a whole category of requests. Many flags are wrong: on the latest sample (1,292 servers), a person judged 2 of 9 correct. On four earlier samples an AI assistant judged 7 of 8, 5 of 10, 8 of 10 and 2 of 8 correct.</p>
     <p class="why"><span>Why it matters</span> Crude manipulation exists but is rare. The everyday problem is volume and overlap, not attacks.</p>
     <p class="more"><a href="/notes/2026-12-pressure-calibration/">Method and error rates</a></p>
   </article>
   <article>
     <b class="big">≈ 1 %</b>
-    <p class="claim">of open MCP servers use the kind of wording that lab studies show can steer a model's tool choice, almost all of it mild scope claims ("use this first for any question about X"). Superlatives, sales tone and "better than other tools": 0–3 servers out of 990. A2A cards: 2 %, mostly sales tone.</p>
+    <p class="claim">of open MCP servers use the kind of wording that lab studies show can steer a model's tool choice, almost all of it mild scope claims ("use this first for any question about X"). About one flag in three is correct (AI-assisted review, provisional) on a new sample of 1,292 servers; the figure counts correct flags only. A2A cards: 2 % flagged, mostly sales tone.</p>
     <p class="why"><span>Why it matters</span> Lab studies measure what such wording does; this measures how often it is actually used. Today the lab risk is rare in the field. The daily count will show if that changes.</p>
     <p class="more"><a href="/notes/2026-12-framing-in-the-field/">Method, error rates and the studies</a></p>
   </article>
   <article>
     <b class="big">0 / 310</b>
-    <p class="claim">public A2A Agent Cards found by a web crawl are signed; of 580 hosts found through GitHub, 16 serve a signed card and 11 of those signatures verify. None pins its card in DNS.</p>
+    <p class="claim">public A2A Agent Cards found by a web crawl are signed; of 580 hosts found through GitHub, 16 serve a signed card and 11 of those signatures verify. None of the 310 domains pins its card in DNS.</p>
     <p class="why"><span>Why it matters</span> A model cannot tell who wrote the card it reads. Identity work is still at the draft stage.</p>
-    <p class="more"><a href="/notes/2026-12-seccard-corpus/">Card corpus note</a> · <a href="/notes/2026-12-a2a-github-cards/">Cards on GitHub</a> · <a href="/notes/2026-12-a2a-signatures/">Signatures</a> · <a href="/notes/2026-12-dns-adoption/">DNS note</a></p>
+    <p class="more"><a href="/notes/2026-12-seccard-corpus/">Card corpus note</a> · <a href="/notes/2026-12-a2a-github-cards/">Cards on GitHub</a> · <a href="/notes/2026-12-a2a-signatures/">Signatures</a> · <a href="/notes/2026-12-dns-adoption/">DNS note</a> · <a href="/notes/2026-12-agent-commerce/">Agent commerce</a></p>
   </article>
   <article>
     <b class="big">52 %</b>
-    <p class="claim">of remote MCP servers in the registry answer <code>tools/list</code> without authentication; 39 % require it.</p>
+    <p class="claim">of remote MCP servers in the registry answer <code>tools/list</code> without authentication; 39 % require it (three samples of 3,000 hosts; a fourth gave 54 % and 37 %).</p>
     <p class="why"><span>Why it matters</span> About half of the ecosystem can be measured from outside. The other half is only visible to its users, so it needs the same checks on their side.</p>
     <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
   </article>
@@ -137,12 +137,12 @@
     <h3>Security teams</h3>
     <p class="q">What do the MCP servers our people install tell the model, and when does that change?</p>
     <p>Rules you can run on your own, private sources: instructions addressed to the model, explicit pressure, changes between two versions. Deterministic, documented, with published error rates.</p>
-    <p class="links"><a href="https://github.com/factcard/factcard/tree/main/research">Scripts (Python, standard library only)</a></p>
+    <p class="links"><a href="https://github.com/factcard/factcard/tree/main/research">Scripts (Python)</a></p>
   </section>
   <section>
     <h3>Researchers and journalists</h3>
     <p class="q">What did the ecosystem look like on a given day, and can I check the numbers?</p>
-    <p>A daily series since 12 December 2026, open scripts to reproduce every figure, and measurement notes that state samples and limits. Corrections are published.</p>
+    <p>A daily series since 12 December 2026, open scripts, and measurement notes that state samples and limits. Corrections are published.</p>
     <p class="links"><a href="#data">Datasets and citation</a></p>
   </section>
 </div>
@@ -152,27 +152,27 @@
 <tr><th>Dataset</th><th>Updated</th><th>Format</th></tr>
 <tr><td><a href="#mcp">MCP server</a><span>The same data for AI assistants: <code>https://factcard.dev/mcp</code> (read-only, no account). Daily indicators, their history, the change feed and the measurement notes</span></td><td>daily</td><td>MCP</td></tr>
 <tr><td><a href="/feed.xml">Change feed</a><span>What changed in the last pass, one entry per day, with notable changes first (signatures that stop verifying, new pressure on the model, version changes). Also as <a href="/feed.json">JSON Feed</a>. Counts only</span></td><td>daily</td><td>Atom, JSON</td></tr>
-<tr><td><a href="https://github.com/factcard/factcard/releases">Monthly snapshots</a><span>The whole public tree frozen at the end of each month, archived on Zenodo with a DOI, so a paper can cite the exact data it used</span></td><td>monthly</td><td>release, DOI</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/releases">Monthly snapshots</a><span>The whole public tree frozen at the end of each month, archived on Zenodo with a DOI, so a paper can cite the exact data it used. First one: 1 January 2027</span></td><td>monthly</td><td>release, DOI</td></tr>
 <tr><td><a href="/observatory/archive/summary.jsonl">Daily indicators</a><span>Registry size and churn, panel availability, change rates, median text volume</span></td><td>daily</td><td>JSONL</td></tr>
 <tr><td><a href="https://github.com/factcard/factcard/tree/main/observatory/archive/registry">Registry changes</a><span>Servers added, new versions and status changes in the official MCP registry, one file per day</span></td><td>daily</td><td>JSON</td></tr>
 <tr><td><a href="/notes/">Measurement notes</a><span>Method, sample, results and limits for each baseline figure</span></td><td>per study</td><td>Markdown</td></tr>
 <tr><td><a href="https://github.com/factcard/factcard/tree/main/docs/data/raw">Raw aggregates</a><span>The outputs behind each note (DNS adoption, MCP probe summaries, calibration, inventories)</span></td><td>per study</td><td>JSON, text</td></tr>
-<tr><td><a href="https://github.com/factcard/factcard/tree/main/research">Scripts</a><span>Every figure can be recomputed; no dependencies beyond the Python standard library</span></td><td>with each method change</td><td>Python</td></tr>
+<tr><td><a href="https://github.com/factcard/factcard/tree/main/research">Scripts</a><span>The code behind every figure. Python standard library only, except the signature check (<code>cryptography</code>). Recomputing means collecting again: the third-party text and configurations are not published</span></td><td>with each method change</td><td>Python</td></tr>
 <tr><td><a href="https://github.com/factcard/factcard/tree/main/spec">Fiche spec and schema</a><span>Draft format for a factual reading of one card or tool list</span></td><td>draft 0.1</td><td>JSON Schema</td></tr>
 </table></div>
-<p><b>Licence.</b> Data CC BY 4.0, code MIT. <b>How to cite:</b> the monthly snapshot you used, with its DOI (see <a href="https://github.com/factcard/factcard/blob/main/CITATION.cff">CITATION.cff</a>); otherwise <i>The Factcard authors, Factcard observatory, https://factcard.dev, accessed [date].</i></p>
+<p><b>Licence.</b> Data CC BY 4.0, code MIT. <b>How to cite:</b> the monthly snapshot you used, with its DOI (first one in January 2027, see <a href="https://github.com/factcard/factcard/blob/main/CITATION.cff">CITATION.cff</a>); otherwise <i>The Factcard authors, Factcard observatory, https://factcard.dev, accessed [date].</i></p>
 <p class="note">Not published, on purpose: the archived third-party text itself (only counts and changes are public) and individual client configurations (aggregates only).</p>
 
 <h2 id="method">Method</h2>
 <p><b>Measure, don't judge.</b> No scores and no rankings of named publishers. Quotations are verbatim; authors of text addressed to the model are not named.</p>
-<p><b>Publish error rates.</b> Detection rules are evaluated on samples drawn after the rules were frozen, and the held-out figure is the one reported.</p>
+<p><b>Publish error rates.</b> Detection rules are evaluated on samples they were not tuned on, and that is the figure reported.</p>
 <p><b>Neutral on technology.</b> The same grid for every protocol and every draft standard (A2A, MCP, DNS-AID, ANS…).</p>
 <p><b>Read-only probing, with an opt-out.</b> See <a href="/probing/">how the probe works</a>.</p>
 
 <h2 id="about">About</h2>
-<p>Factcard is run by one independent person. It has no funding, no customers and no affiliation with any company that builds AI models, agents, MCP servers or registries. It started in December 2026 and publishes a report every month.</p>
-<p>Everything that produces a number is public: the scripts, the daily archive, the measurement notes with their samples, error rates and limits, and every change of method. Factcard's own MCP server goes through the same checks as the servers it measures.</p>
-<p><b>Conflicts of interest.</b> None known. Factcard receives no funding and has no customers. Its author has no employment, consulting or financial relationship with companies that build AI models, agents, MCP servers or registries. The scripts, analyses and site were written with the help of Claude (Anthropic), used on its standard terms; Anthropic has no role in, access to or say over what is measured or published. Hosting and tools (Cloudflare, GitHub, Zenodo, Resend) are used on their standard terms. Factcard's own MCP server is listed in the registry it measures and is not part of the daily panel.</p>
+<p>Factcard is run by one independent person. It has no funding, no customers and no affiliation with any company that builds AI models, agents, MCP servers or registries. It started in December 2026 and will publish a report every month from January 2027.</p>
+<p>What produces a number is public: the scripts, the daily counts, the measurement notes with their samples, error rates and limits, and every change of method. Factcard's own MCP server goes through the same checks as the servers it measures.</p>
+<p><b>Conflicts of interest.</b> None known. Factcard receives no funding and has no customers. Its author has no employment, consulting or financial relationship with companies that build AI models, agents, MCP servers or registries. The scripts, analyses and site were written with the help of Claude (Anthropic), used on its standard terms. Claude also judged which flagged texts are correct; a person has checked only one sample so far, as the notes state. Anthropic has no role in, access to or say over what is measured or published. Hosting and tools (Cloudflare, GitHub, Zenodo, Resend) are used on their standard terms. Factcard's own MCP server is listed in the registry it measures and is not part of the daily panel.</p>
 
 <h2 id="contact">Using these figures?</h2>
 <p>Tell us what you need measured, or what looks wrong: <a href="mailto:contact@factcard.dev">contact@factcard.dev</a>. Corrections are published with the data.</p>
@@ -236,9 +236,9 @@ fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
   const charts = [
     {title: "Servers listed in the official MCP registry", sub: "count", fmt: n, series: [{name: "Registry", v: rows.map(r => S.registry(r))}], ref: {v: 100000, label: "100,000"}},
     {title: "Panel servers whose tool text changed", sub: "% of answering servers, since the previous pass (version numbers and digits excluded)", fmt: f1, zero: true, series: [{name: "Changed", v: rows.map(r => S.changed(r))}]},
-    {title: "Text the model reads per server", sub: "median characters of tool names, descriptions and schemas, panel of 1,000", fmt: n, series: [{name: "Median", v: rows.map(r => S.median(r))}]},
+    {title: "Text the model reads per server", sub: "median characters of server instructions, tool and parameter descriptions, panel of 1,000", fmt: n, series: [{name: "Median", v: rows.map(r => S.median(r))}]},
     {title: "Panel servers still answering", sub: "out of a fixed panel of 1,000 open MCP servers", fmt: n, series: [{name: "Answering", v: rows.map(r => S.answering(r))}]},
-    {title: "Panel servers with wording that steers tool choice", sub: "count, rule set 0.2 (about half of flags are correct, see the note)", fmt: n, zero: true, series: [{name: "Flagged", v: rows.map(r => S.framing(r))}]},
+    {title: "Panel servers with wording that steers tool choice", sub: "count, rule set 0.2 (about a third of flags are correct, see the note)", fmt: n, zero: true, series: [{name: "Flagged", v: rows.map(r => S.framing(r))}]},
     {title: "Public A2A Agent Cards still served", sub: "% of each fixed list", fmt: f1, series: [{name: "Web crawl (310)", v: rows.map(r => S.a2a(r))}, {name: "GitHub (580)", v: rows.map(r => S.gh(r))}]}];
   const box = document.getElementById("charts");
   box.innerHTML = charts.map((c, i) => `<figure class="chart" id="c${i}"><figcaption><b></b><span></span></figcaption><div class="legend"></div><div class="plot"></div></figure>`).join("");

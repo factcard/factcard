@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent commerce: what sellers tell agents (22 December 2026) · Factcard</title>
+<meta name="description" content="Question: AI agents are said to be about to shop and pay for people. In what the observatory already reads, who offers agents something to buy, and who completes the payment?">
+<link rel="canonical" href="https://factcard.dev/notes/2026-12-agent-commerce/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Factcard">
+<meta property="og:title" content="Agent commerce: what sellers tell agents (22 December 2026)">
+<meta property="og:description" content="Question: AI agents are said to be about to shop and pay for people. In what the observatory already reads, who offers agents something to buy, and who completes the payment?">
+<meta property="og:url" content="https://factcard.dev/notes/2026-12-agent-commerce/">
+<meta property="og:image" content="https://factcard.dev/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header><a class="brand" href="/">Factcard</a><nav><a href="/#trends">Trends</a><a href="/#findings">Findings</a><a href="/notes/">Notes</a><a href="/#data">Data</a><a href="/#mcp">MCP</a><a href="/probing/">Probing</a></nav></header>
+<main class="note-page">
+<p class="crumb"><a href="/notes/">Measurement notes</a></p>
+<h1 id="agent-commerce-what-sellers-tell-agents-22-december-2026">Agent commerce: what sellers tell agents (22 December 2026)</h1>
+<p>Question: AI agents are said to be about to shop and pay for people. <strong>In what the observatory already reads, who offers agents something to buy, and who completes the payment?</strong></p>
+<p>No server or site was contacted for this note. It uses the daily archive of 22 December (971 open MCP servers, 800 A2A Agent Cards), the 1,292 open MCP servers of the registry sample read the same day, and the official MCP registry (100,894 active servers). Script: <code>research/measure_commerce.py</code>. Output: <code>raw/2026-12-22-commerce-summary.txt</code>.</p>
+<p><strong>What this cannot show.</strong> These are declarations. The observatory sees what sellers and agents publish, never their conversations, orders or sales.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Payment is mentioned far more than commerce protocols.</strong> 3,575 registry servers (3.5 %) mention x402, a protocol for machine payments; 35 mention UCP, the Universal Commerce Protocol.</li><li><strong>Few open MCP servers go from product to purchase</strong>: 37 of 2,263 have both a product tool and a buying tool, and six of those sell nothing through them.</li><li><strong>A person usually pays.</strong> Of the 31 others, 19 only return a cart or a payment link. 9 describe a way for the agent itself to pay; three of these are shops for physical goods.</li><li><strong>On A2A, shops describe themselves more than they sell</strong>: about 20 of 800 cards belong to a company selling goods, and 4 of them let an agent place an order.</li></ul>
+<h2 id="payment-protocols-in-the-registry">Payment protocols in the registry</h2>
+<p>Words in the name, title or description of active servers:</p>
+<div class="scroll"><table><tr><th>Mention</th><th>Servers</th><th>Publisher namespaces</th></tr><tr><td>x402</td><td>3,575 (3.5 %)</td><td>2,447</td></tr><tr><td>UCP</td><td>35</td><td>35</td></tr><tr><td>AP2</td><td>14</td><td>12</td></tr><tr><td>ACP (Agentic Commerce Protocol)</td><td>2</td><td>2</td></tr></table></div>
+<p>The number of x402 servers grows with the registry, not faster: they are 3.0 to 4.6 % of the servers first published in each month from October to December (2.7 to 9.2 % between May and September, on smaller numbers). Only servers still active today are counted, and December is incomplete.</p>
+<p>A mention is not a sale: many of these servers charge for API calls, and some only describe the protocol. The low UCP count does not measure UCP either. Shops publish it on their own site, without registering an MCP server (<a href="#what-others-measure">see below</a>).</p>
+<h2 id="mcp-who-completes-the-purchase">MCP: who completes the purchase</h2>
+<p>Tool names select the candidates: 163 of 2,263 open servers have a cart, checkout, order or purchase tool, 118 have a product tool, <strong>37 have both</strong>. The tool texts of these 37 were then read by an AI assistant (Claude); no person has checked the classes yet.</p>
+<div class="scroll"><table><tr><th>What the text says</th><th>Servers</th></tr><tr><td>Returns a cart, checkout or payment link; payment happens on a page outside the conversation</td><td><strong>19</strong></td></tr><tr><td>Describes a way for the agent to pay: payment token, stablecoin (x402), saved card or prepaid credits</td><td><strong>9</strong></td></tr><tr><td>Creates an order or a quote request; payment not described, or settled offline</td><td>3</td></tr><tr><td>Sells nothing through these tools (price data, comparison, free service, payment infrastructure)</td><td>6</td></tr></table></div>
+<ul><li>Many of the 19 are explicit about the limit: "It moves no money, and an agent never pays"; "Nothing is ordered, reserved or paid here".</li><li>Of the 9 where the agent can pay, three sell physical goods. The others sell software, digital files, advertising or their own credits. Several also offer a payment link.</li><li><strong>Consent is written unevenly.</strong> Two of the 9 state in the buying step that the buyer must approve the order or the total. The others rely on a confirmation flag, a spending limit or the payment token, or say nothing in the text the model reads. Controls may exist elsewhere: in the client, the wallet or the payment provider.</li></ul>
+<p>Servers with product tools named otherwise, or behind a sign-in, are missed: 37 is a floor.</p>
+<h2 id="a2a-cards-that-describe-a-shop">A2A: cards that describe a shop</h2>
+<p>Of 800 cards read on 22 December:</p>
+<div class="scroll"><table><tr><th>Cards</th><th>Count</th></tr><tr><td>Mention x402</td><td>104 (13 %)</td></tr><tr><td>Declare an x402 extension</td><td>20</td></tr><tr><td>Declare an AP2 extension</td><td>11</td></tr><tr><td>Mention UCP</td><td>5</td></tr><tr><td>Belong to a company selling goods</td><td>about 20 (21 by our reading)</td></tr><tr><td>… with a skill to place an order</td><td>4</td></tr></table></div>
+<p>The shops were found with a word list, then a looser search in the other cards, and read by the same AI assistant. Three belong to one group, two to another.</p>
+<p>Most of the 21 let an agent search a catalogue or ask for a quote. Of the 4 that take orders, one describes payment by the agent, in stablecoin. <strong>None of the 21 declares a JSON-RPC interface</strong>, which 205 of the 800 cards do: they point to their website, their own HTTP API or an MCP server. Here the Agent Card works as a signpost to a shop, not as a conversation between two agents. We did not send messages to check.</p>
+<h2 id="do-sellers-push-the-model-more">Do sellers push the model more?</h2>
+<p>Not shown. The <a href="/notes/2026-12-framing-in-the-field/">selection-framing rules</a> flag 9 of the 163 servers with a buying tool (5.5 %), against 1.8 % of all open servers. Read one by one by the AI assistant, 4 are correct, 2 borderline and 3 errors. That is about 2.5 %, against about 1 % in general, on four servers: too few to conclude. Worth measuring again on a larger sample of shops.</p>
+<h2 id="what-others-measure">What others measure</h2>
+<p>Adoption of UCP on the web is already counted, on samples we could not match:</p>
+<ul><li><strong>HTTP Archive</strong>, November 2026 crawl, 14.8 million sites (<a href="https://discuss.httparchive.org/t/agentic-commerce-on-14-8m-sites-ucp-is-a-platform-switch-web-bot-auth-barely-exists-yet/3135">analysis of 1 December</a>): 1,163,360 sites (7.9 %) serve a UCP profile. Platforms decide: 94.5 % of Shopify stores have one, 0.02 % of WooCommerce stores. Half of the profiles advertise payment handlers.</li><li>The same crawl finds <strong>4,856 A2A Agent Cards</strong>, about 1 site in 3,000. The SECCARD crawl we use found 310 in 36.1 million domains, 1 in 116,000. The two are not comparable: different months (November against March and April), different populations (sites people visit against every domain of a web crawl) and a looser test (a JSON file with a <code>name</code>). Both agree that cards are rare; neither gives the size of A2A alone.</li></ul>
+<p>These figures are the author's; we have not run the queries again.</p>
+<h2 id="next">Next</h2>
+<ul><li>Follow what shops tell agents over time: a small fixed panel of UCP profiles, read daily. That means contacting new sites, so the <a href="https://factcard.dev/probing/">probing page</a> would be updated first.</li><li>Have a person check the classes above.</li></ul>
+<p class="note source">Source of this page: <a href="https://github.com/factcard/factcard/blob/main/docs/data/2026-12-agent-commerce.md">docs/data/2026-12-agent-commerce.md</a> (Markdown, with its history). Corrections are published there.</p>
+</main>
+<footer>Factcard · independent, non-commercial · code MIT, data CC BY 4.0 · <a href="/notes/">all notes</a> · <a href="/probing/">probing &amp; opt-out</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
+</body>
+</html>

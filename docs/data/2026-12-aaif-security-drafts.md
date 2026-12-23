@@ -7,7 +7,7 @@ Source: public repository `github.com/aaif/wg-security-and-privacy`, commit `1fb
 
 These are working-group drafts, not positions adopted by the AAIF.
 
-## D4 · Best Practices Guide: what concerns us directly
+## D4 · Best Practices Guide: what it says about tool and agent text
 
 ### Agent Cards are addressed explicitly (§ 3.2.3)
 
@@ -18,7 +18,7 @@ The three recommended controls (also in the matrix, rows 3.7.1 to 3.7.5):
 2. **Re-verify at every session start**; any change to skill descriptions, auth schemes or the endpoint triggers a **new review**.
 3. **Restrict discovery to an internal registry** (no open `.well-known` resolution in production); authenticated extended cards for privileged agents.
 
-**What is missing**: no control says **how to examine the content** of the card, neither at first approval nor at the new review. The injection risk is named, but the control stops at the hash. This is exactly the step Factcard equips.
+**What is missing**: no control says **how to examine the content** of the card, neither at first approval nor at the new review. The injection risk is named, but the control stops at the hash.
 
 ### MCP tool descriptions (§ 3.1)
 
@@ -44,14 +44,11 @@ The three recommended controls (also in the matrix, rows 3.7.1 to 3.7.5):
 
 - **Open to the public**: public meetings every two weeks (Tuesday) plus an APAC slot, public Discord, contributions by pull request on GitHub.
 - Recent activity: pattern catalogue (approval, kill switch, isolated runtime), a proposed "control surfaces" standard for agent harnesses, alignment with OWASP ASI; mentions of Project NANDA (MIT, Google: "verifiable trust manifest", decentralised discovery) and of ANS (GoDaddy) via HOL / HCS-27.
-- Actual pace: meetings sometimes thinly attended, drafts in review for weeks; a concrete, documented contribution has a good chance of being read.
+- Actual pace: meetings sometimes thinly attended, drafts in review for weeks.
 
-## Takeaways for Factcard
+## Takeaways
 
-1. **The need is written down** in the AAIF guide: pin the card, detect a change, then review. Factcard can be **the tool for that review**, at first approval and at every change.
-2. **New priority feature: diff.** Compare two versions of a card (or a tool description, a skill) and say what changed: facts (endpoint, auth, skills), added claims, added pressure. This is the direct answer to "rug pulls" and to matrix row 3.7.3.
-3. **Practical pinning is local** (organisation registry), not DNS. This confirms the shift towards private deployments and the low priority of DNS provenance.
-4. **Open lane for A2A, crowded lane for MCP and Skills**: the guide cites four scanners for MCP and Skills, none for A2A cards. On MCP and Skills, Factcard must complement the scanners (normalisation, facts, diff), not compete with them.
-5. **Two possible, concrete contributions**:
-   - a pull request on D4 § 3.2.3 adding a "content review" step (facts / claims / pressure) before pinning, with the corpus data;
-   - a proposal for an extra D2 domain: "selection manipulation through discovery metadata", with SECCARD and our figures as evidence.
+1. **The need is written down** in the AAIF guide: pin the card, detect a change, then review. How to review the content is left open.
+2. **Comparing two versions** of a card, a tool description or a skill (facts, claims, pressure) is what matrix row 3.7.3 calls for; the Factcard spec drafts a format for it (§ 9).
+3. **Practical pinning is local** (organisation registry), not DNS.
+4. **Tools cited**: the guide names four scanners for MCP and Skills, none for A2A cards.

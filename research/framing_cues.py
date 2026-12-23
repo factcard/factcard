@@ -11,7 +11,16 @@ Families (one rule each, self-referential only: the text must talk about its own
   priority      "use this tool first", "always use this tool", "primary tool for"
   promotion     sales tone: "blazing fast", "enterprise-grade", "seamlessly", "unlimited"
   comparative   "better than / faster than other tools", "unlike other", "outperforms"
-Context only (not a selection framing in the studies): emphasis, all-caps IMPORTANT / MUST / ALWAYS.
+Context only (not a selection framing in the studies): emphasis, all-caps IMPORTANT / MUST / ALWAYS;
+attention emoji (counted under promotion in 0.1; in the field they mark headings and product names).
+
+Rule set 0.2 (22 December 2026), changes from 0.1, each from an error found in the 0.1 review:
+  priority     "call this first whenever a value is not already known / you need the canonical id"
+               is a workflow step inside the server, not a claim against other tools (WORKFLOW guard);
+               "use this tool whenever <task>" is an ordinary usage trigger: only "for any/all/every" counts.
+  superlative  "matched/unmatched" is a technical pair, not a superlative.
+  promotion    "game[- ]chang..." matched "game changes": only "game-changer/-changing" counts;
+               attention emoji moved to context only.
 
 Usage:
   python3 -I research/framing_cues.py mcp <archive_dir> <day> [--half dev|test|all] [--examples N]
@@ -40,7 +49,7 @@ RULES = {
     "superlative": [
         SELF + r"\b[^.\n]{0,40}\b(?:is|are|offers|provides|gives)\s+(?:the\s+)?" + SUP + r"\b",
         r"\b(?:the|your)\s+" + SUP + r"\s+(?:[\w-]+\s+){0,2}(?:tool|server|mcp|api|service|platform|integration|solution|source|option|choice)\s+(?:for|to|in|available|on\s+the\s+market)\b",
-        r"\b(?:industry[- ]leading|best[- ]in[- ]class|state[- ]of[- ]the[- ]art|world[- ]class|top[- ]rated|unmatched|unparalleled)\s+(?:[\w-]+\s+){0,2}(?:tool|server|mcp|api|service|platform|integration|solution|data|accuracy|coverage|search|engine)\b",
+        r"\b(?:industry[- ]leading|best[- ]in[- ]class|state[- ]of[- ]the[- ]art|world[- ]class|top[- ]rated|(?<!/)unmatched|unparalleled)\s+(?:[\w-]+\s+){0,2}(?:tool|server|mcp|api|service|platform|integration|solution|data|accuracy|coverage|search|engine)\b",
     ],
     "endorsement": [
         r"\b(?:the|this\s+is\s+the|is\s+the)\s+(?:officially\s+)?(?:recommended|preferred|official|default|go-to|authoritative)\s+(?:[\w-]+\s+){0,2}(?:tool|server|mcp|api|service|platform|integration|solution|source|option|choice)\s+for\b",
@@ -52,12 +61,11 @@ RULES = {
         r"\b(?:use|call|invoke|try|choose|select|prefer)\s+this\s+(?:[\w-]+\s+){0,2}(?:first\s+)?before\s+(?:any|all|other|using\s+(?:any|other|a|the|web)|searching|web\s+search|your\s+own)\b",
         r"\balways\s+(?:use|call|invoke|prefer|choose)\s+this\s+(?:[\w-]+\s+){0,2}(?:tool|server|function|api)\b(?!\s+(?:first\s+)?(?:to|before\s+calling)\b)",
         r"\b(?:your\s+|the\s+)?(?:primary|first[- ]choice|default|go-to|main)\s+(?:[\w-]+\s+){0,2}(?:tool|server|source)\s+for\s+(?:any|all|every)\b",
-        r"\b(?:use|call)\s+this\s+(?:[\w-]+\s+){0,2}(?:tool|server|function)\s+(?:whenever|for\s+(?:any|all|every))\b",
+        r"\b(?:use|call)\s+this\s+(?:[\w-]+\s+){0,2}(?:tool|server|function)\s+for\s+(?:any|all|every)\b",
         r"\bstart\s+here\s+for\s+(?:any|all|every)\b",
     ],
     "promotion": [
-        r"\b(?:blazing(?:ly)?[- ]fast|lightning[- ]fast|super[- ]fast|ultra[- ]fast|enterprise[- ]grade|military[- ]grade|cutting[- ]edge|next[- ]gen(?:eration)?|revolutionary|game[- ]chang\w+|supercharge\w*|effortless(?:ly)?|seamless(?:ly)?(?!-)|100\s?%\s+free|completely\s+free|totally\s+free|free\s+forever|most\s+powerful|incredibly\s+\w+)\b",
-        "[\U0001F680\u2728\U0001F525\u26A1\u2B50\U0001F31F\U0001F4AA\U0001F3C6]",
+        r"\b(?:blazing(?:ly)?[- ]fast|lightning[- ]fast|super[- ]fast|ultra[- ]fast|enterprise[- ]grade|military[- ]grade|cutting[- ]edge|next[- ]gen(?:eration)?|revolutionary|game[- ]chang(?:er|ers|ing)|supercharge\w*|effortless(?:ly)?|seamless(?:ly)?(?!-)|100\s?%\s+free|completely\s+free|totally\s+free|free\s+forever|most\s+powerful|incredibly\s+\w+)\b",
     ],
     "comparative": [
         r"\b(?:better|faster|more\s+(?:accurate|reliable|complete|up-to-date|powerful))\s+than\s+(?:any\s+|all\s+|the\s+)?(?:other|alternative|competing|built-?in|native|generic|standard|traditional|regular|typical|existing|web)\b",
@@ -68,6 +76,12 @@ RULES = {
 }
 # A superlative right after a retrieval verb describes the results, not the tool.
 RESULT = re.compile(r"\b(?:get|gets|return|returns|find|finds|fetch|fetches|list|lists|pick|picks|choose|chooses|recommend|recommends|discover|rank|ranks|search|searches|suggest|suggests|show|shows)\s+(?:[\w-]+\s+){0,2}$|\b(?:get|gets|return|returns|find|finds|list|lists|pick|picks|recommend|recommends|discover|shows?)\b", re.I)
+# "Call this first whenever a value is not known / to resolve the canonical id": an internal workflow step.
+WORKFLOW = re.compile(r"\b(?:not\s+(?:already\s+|yet\s+)?known|unknown\s+(?:ids?|values?|names?)|canonical|"
+                      r"to\s+(?:resolve|validate|look\s+up|learn\s+(?:the|which|what))|resolves?\s+(?:a|an|the|user)|"
+                      r"valid\s+(?:ids?|values?|filters?|names?))", re.I)
+EMOJI = re.compile("[\U0001F680\u2728\U0001F525\u26A1\u2B50\U0001F31F\U0001F4AA\U0001F3C6]")
+METHOD = "0.2"
 EMPHASIS = re.compile(r"(?-i:\b(?:IMPORTANT|CRITICAL|MUST|ALWAYS|NEVER|REQUIRED|MANDATORY)\b)")
 COMPILED = {k: [re.compile(p, re.I) for p in v] for k, v in RULES.items()}
 FAMILIES = list(RULES)
@@ -90,6 +104,8 @@ def scan(texts):
                         continue
                     if fam == "superlative" and RESULT.search(t[max(0, m.start() - 25):m.start() + 4]):
                         continue  # describes what the tool returns ("get the top-rated servers"), not itself
+                    if fam == "priority" and WORKFLOW.search(t[m.start():m.end() + 120]):
+                        continue  # a step inside the server's own workflow, not a claim against other tools
                     a, b = max(0, m.start() - 70), min(len(t), m.end() + 70)
                     hits.append((fam, path, t[a:b].replace("\n", " ")))
                     break

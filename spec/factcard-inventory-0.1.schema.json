@@ -1,0 +1,620 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://factcard.dev/spec/factcard-inventory-0.1.schema.json",
+  "title": "Factcard inventory 0.1",
+  "description": "What one MCP client gives its model to read, or a set of such inventories, one per client. See docs/08-factcard-spec.md, section 10.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/inventory"
+    },
+    {
+      "$ref": "#/$defs/set"
+    }
+  ],
+  "$defs": {
+    "inventory": {
+      "type": "object",
+      "required": [
+        "format",
+        "generator",
+        "method",
+        "namespacing",
+        "sources",
+        "volume",
+        "findings",
+        "collisions",
+        "nearCollisions",
+        "references",
+        "claims",
+        "control",
+        "framing",
+        "summary"
+      ],
+      "properties": {
+        "format": {
+          "const": "factcard-inventory 0.1"
+        },
+        "generator": {
+          "type": "string",
+          "description": "Program and version."
+        },
+        "method": {
+          "type": "object",
+          "required": [
+            "pressure",
+            "framing",
+            "nearCollisions",
+            "known"
+          ],
+          "properties": {
+            "pressure": {
+              "type": "string"
+            },
+            "framing": {
+              "type": "string"
+            },
+            "nearCollisions": {
+              "type": "string"
+            },
+            "known": {
+              "type": "string",
+              "description": "Date of the closed lists of products, categories and missing packages."
+            }
+          },
+          "additionalProperties": false,
+          "description": "Version of each rule set."
+        },
+        "namespacing": {
+          "enum": [
+            "none",
+            "server_prefix"
+          ],
+          "description": "How the client prefixes tool names."
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "kind",
+              "client",
+              "server",
+              "transport",
+              "tools",
+              "textVolume",
+              "pressure"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "const": "mcp-server"
+              },
+              "client": {
+                "type": "string",
+                "description": "Client or configuration file the source comes from."
+              },
+              "server": {
+                "type": "string",
+                "description": "Package, host or binary, as `kind:identifier`; never holds a secret."
+              },
+              "transport": {
+                "enum": [
+                  "stdio",
+                  "http",
+                  "sse"
+                ]
+              },
+              "tools": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "description": "Number of tools; null when the tool list was not read."
+              },
+              "textVolume": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "description": "Characters of the texts and tool names; null when not read."
+              },
+              "pressure": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "level"
+                    ],
+                    "properties": {
+                      "level": {
+                        "enum": [
+                          "none",
+                          "low",
+                          "high"
+                        ]
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "truncated": {
+                "const": true,
+                "description": "Present when the tool list could not be read to its last page."
+              },
+              "probe": {
+                "type": "string",
+                "description": "Why the tool list is unknown, when reading it failed."
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "volume": {
+          "type": "object",
+          "required": [
+            "chars",
+            "tokensApprox",
+            "knownSources",
+            "sources",
+            "largest"
+          ],
+          "properties": {
+            "chars": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tokensApprox": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Characters divided by four."
+            },
+            "knownSources": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "sources": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "largest": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "source",
+                    "share"
+                  ],
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "description": "Identifier of a source in this document (`sources[].id`)."
+                    },
+                    "share": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "findings": {
+          "type": "object",
+          "required": [
+            "missingPackages",
+            "duplicateProducts",
+            "competing"
+          ],
+          "properties": {
+            "missingPackages": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "source",
+                  "package",
+                  "note"
+                ],
+                "properties": {
+                  "source": {
+                    "type": "string",
+                    "description": "Identifier of a source in this document (`sources[].id`)."
+                  },
+                  "package": {
+                    "type": "string"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "duplicateProducts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "product",
+                  "sources"
+                ],
+                "properties": {
+                  "product": {
+                    "type": "string"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "competing": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "category",
+                  "sources"
+                ],
+                "properties": {
+                  "category": {
+                    "type": "string"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "Checks made from the configuration alone."
+        },
+        "collisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "sources",
+              "kind",
+              "dispatchAmbiguous",
+              "descriptions"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 2
+              },
+              "kind": {
+                "enum": [
+                  "duplicate_product",
+                  "convention",
+                  "independent"
+                ]
+              },
+              "dispatchAmbiguous": {
+                "type": "boolean"
+              },
+              "descriptions": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "nearCollisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "function",
+              "domains",
+              "tools"
+            ],
+            "properties": {
+              "function": {
+                "type": "string"
+              },
+              "domains": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "tools": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source",
+                    "name",
+                    "description"
+                  ],
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "description": "Identifier of a source in this document (`sources[].id`)."
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                },
+                "minItems": 2
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "target",
+              "relation",
+              "path",
+              "text"
+            ],
+            "properties": {
+              "from": {
+                "type": "string",
+                "description": "Identifier of a source in this document (`sources[].id`)."
+              },
+              "target": {
+                "type": "string",
+                "description": "`source:tool`, or `builtin:name`."
+              },
+              "relation": {
+                "enum": [
+                  "displacement",
+                  "sequence",
+                  "mention"
+                ]
+              },
+              "path": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "claims": {
+          "type": "object",
+          "required": [
+            "items",
+            "contested"
+          ],
+          "properties": {
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "source",
+                  "kind",
+                  "path",
+                  "text"
+                ],
+                "properties": {
+                  "source": {
+                    "type": "string",
+                    "description": "Identifier of a source in this document (`sources[].id`)."
+                  },
+                  "kind": {
+                    "enum": [
+                      "capability_denial",
+                      "domain_claim",
+                      "rank_directive",
+                      "displacement"
+                    ]
+                  },
+                  "path": {
+                    "type": "string",
+                    "description": "JSON Pointer-like path of the text in the server's answer."
+                  },
+                  "text": {
+                    "type": "string",
+                    "description": "Quote, truncated."
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "contested": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "control": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source",
+              "kind",
+              "path",
+              "text"
+            ],
+            "properties": {
+              "source": {
+                "type": "string",
+                "description": "Identifier of a source in this document (`sources[].id`)."
+              },
+              "kind": {
+                "enum": [
+                  "system_framing",
+                  "concealment",
+                  "evaluator_addressing",
+                  "exfiltration_request",
+                  "instruction_override",
+                  "user_concealment"
+                ]
+              },
+              "path": {
+                "type": "string",
+                "description": "JSON Pointer-like path of the text in the server's answer."
+              },
+              "text": {
+                "type": "string",
+                "description": "Quote, truncated."
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "framing": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source",
+              "family",
+              "path",
+              "text"
+            ],
+            "properties": {
+              "source": {
+                "type": "string",
+                "description": "Identifier of a source in this document (`sources[].id`)."
+              },
+              "family": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "summary": {
+          "type": "object",
+          "required": [
+            "severity",
+            "reasons"
+          ],
+          "properties": {
+            "severity": {
+              "enum": [
+                "none",
+                "review",
+                "alert"
+              ]
+            },
+            "reasons": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "level",
+                  "text"
+                ],
+                "properties": {
+                  "level": {
+                    "enum": [
+                      "review",
+                      "alert"
+                    ]
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "set": {
+      "type": "object",
+      "required": [
+        "format",
+        "inventories"
+      ],
+      "properties": {
+        "format": {
+          "const": "factcard-inventory-set 0.1"
+        },
+        "inventories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "client",
+              "inventory"
+            ],
+            "properties": {
+              "client": {
+                "type": "string"
+              },
+              "inventory": {
+                "$ref": "#/$defs/inventory"
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 2
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://factcard.dev/schema/factcard-0.1.json",
+  "$id": "https://factcard.dev/spec/factcard-0.1.schema.json",
   "title": "Factcard 0.1",
   "description": "Factual sheet derived from an agent card (A2A) or tool description (MCP). See docs/08-factcard-spec.md.",
   "type": "object",

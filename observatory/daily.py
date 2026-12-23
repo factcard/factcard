@@ -44,7 +44,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "research"))
 import probe_mcp_tools as P      # noqa: E402  (read-only probe)
 import pressure_scope as R       # noqa: E402  (pressure rules, method 0.2.x)
-import framing_cues as FC        # noqa: E402  (selection framings, method 0.1)
+import framing_cues as FC        # noqa: E402  (selection framings, rule set FC.METHOD)
 sys.path.insert(0, HERE)
 import a2a as A2A                # noqa: E402  (A2A card panel, step 3)
 
@@ -342,8 +342,9 @@ def panel_step(day):
         "tools_changed": sum(len(c["diff"]["changed"]) for c in content_changes),
         "servers_gaining_pressure": sum(1 for c in content_changes if c["pressure_added"]),
         "text_volume_median": int(statistics.median(vols)) if vols else None,
-        # servers whose text uses a selection framing studied in the lab literature (method 0.1)
+        # servers whose text uses a selection framing studied in the lab literature
         "framing": {f: framing[f] for f in FC.FAMILIES + ["any"]},
+        "framing_method": FC.METHOD,
     }
     wjson(os.path.join(ARCH, "panel", "changes", day + ".json"), {"summary": summary, "changes": changes})
     return summary

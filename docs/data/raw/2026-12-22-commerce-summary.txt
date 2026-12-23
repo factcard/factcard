@@ -1,0 +1,31 @@
+registry: 100894 active servers
+  mention x402: 3575 servers, 2447 namespaces
+  mention UCP: 35 servers, 35 namespaces
+  mention ACP: 2 servers, 2 namespaces
+  mention AP2: 14 servers, 12 namespaces
+  x402 share of the servers first published each month (still active today):
+    2026-05    167 of   1820  9.2 %
+    2026-06     67 of   2102  3.2 %
+    2026-07    198 of   3186  6.2 %
+    2026-08    218 of   5197  4.2 %
+    2026-09    235 of   8860  2.7 %
+    2026-10    662 of  14481  4.6 %
+    2026-11    903 of  26650  3.4 %
+    2026-12   1027 of  34028  3.0 %
+
+open MCP servers read: 2263 (971 panel, 1292 registry sample)
+  all             2263 servers | framing flags  41 (1.8 %) | pressure flags  14 (0.6 %)
+  mention x402     230 servers | framing flags   5 (2.2 %) | pressure flags   1 (0.4 %)
+  buying tool      163 servers | framing flags   9 (5.5 %) | pressure flags   2 (1.2 %)
+  product tool     118 servers | framing flags   3 (2.5 %) | pressure flags   1 (0.8 %)
+  both              37 servers | framing flags   2 (5.4 %) | pressure flags   1 (2.7 %)
+  mention UCP       15 servers | framing flags   0 (0.0 %) | pressure flags   0 (0.0 %)
+
+A2A cards read: 800
+  mention x402: 104
+  mention UCP: 5
+  mention ACP: 0
+  mention AP2: 18
+  declare an x402 extension: 20
+  declare an AP2 extension: 11
+  shopping words in the name, description or skills (candidates to read): 39

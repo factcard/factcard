@@ -74,13 +74,15 @@ Collected with `research/collect_mcp_configs.py` (only server identity is kept; 
 1. **The same product installed twice** (for example GitHub as an npm package **and** via its remote endpoint, or Playwright under two names). The model then receives two identical tool sets: guaranteed exact collision.
 2. **Two competing products on the same task** (category recognised from the server's identity).
 
-| Inventory size | Inventories | Same product ×2 | Competitors on the same task |
+| Inventory size | Inventories | Same product reached twice | Competitors on the same task |
 |---|---|---|---|
-| 2 to 4 servers | 4,552 | 4.2 % | 6.3 % |
-| 5 to 9 servers | 2,151 | 8.1 % | **24.0 %** |
-| 10 servers or more | 641 | **16.5 %** | **46.8 %** |
+| 2 to 4 servers | 4,552 | 0.8 % | 8.7 % |
+| 5 to 9 servers | 2,151 | 1.5 % | **27.2 %** |
+| 10 servers or more | 641 | 4.1 % | **47.1 %** |
 
-Products most often installed twice: GitHub (160 inventories), Playwright (85), Memory (57), Supabase (44), Filesystem (31), Figma (26).
+Products most often reached twice: GitHub (26 inventories), Supabase (15), then Notion, Microsoft Learn, Linear and Context7 (2 or 3 each); plus 49 inventories with the very same remote endpoint listed twice.
+
+**Correction (22 December 2026).** The first version of this table (11 December) gave 4.2 %, 8.1 % and **16.5 %** for "same product ×2", with GitHub (160), Playwright (85), Memory (57), Supabase (44), Filesystem (31) and Figma (26) on top. That count, made from server names, also counted the same package installed twice, which is usually two instances on purpose (two folders, two databases, two GitHub accounts), and two different products sharing a word in their name. The figures above apply the stricter rule of the configuration checker: the same product through two routes (package and remote endpoint, or two packages of a known product), or the very same remote endpoint twice. The competitor column is recounted with the same tool (distinct products per category, closed category list): 8.7 / 27.2 / 47.1 % instead of 6.3 / 24.0 / 46.8 %.
 
 Most frequent competing pairs: **Chrome DevTools + Playwright** (206 inventories), GitHub + `git` server (110), Playwright + Puppeteer (58), Context7 + Microsoft Learn (48), Context7 + DeepWiki (45), Postgres + Supabase (28), Exa + Tavily (11), Brave + Tavily (9). A few pairs are category errors (name-based recognition): the order of magnitude is right, the detail within ±10 %.
 
@@ -88,7 +90,7 @@ Most frequent competing pairs: **Chrome DevTools + Playwright** (206 inventories
 
 - **The popularity simulation overestimated** (78 % with competitors among 10 popular servers, versus 47 % in real inventories of 10 servers or more): it was driven by web search, rare among developers who version their configuration (1.3 % of inventories).
 - **The real ground for competition among developers**: browsers (Playwright, Chrome DevTools, Puppeteer), documentation (Context7, Microsoft Learn, DeepWiki), forges and Git, databases.
-- **Real inventories are small** (median 2): inventory mode matters mostly for the quarter of configurations with more than 5 servers, and there, one in four to one in two has competitors, one in ten to one in six a duplicate.
+- **Real inventories are small** (median 2): inventory mode matters mostly for the quarter of configurations with more than 5 servers, and there, one in four to one in two has competitors, about one in seventy to one in twenty-five the same product twice (corrected 22 Dec 2026).
 - **The product duplicate is a simple, deterministic signal**: it can be detected from the configuration alone, without running the servers. It goes into v0.1 (`collisions[].kind = duplicate_product`).
 
 ### The tools in these inventories (isolated execution on 2026-12-12)

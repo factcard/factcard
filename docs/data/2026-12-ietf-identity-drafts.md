@@ -84,4 +84,4 @@ About thirty other drafts are attached to DAWN (terminology, use cases, requirem
 ## What no draft covers
 
 - **Reading** the card: facts, claims, instructions addressed to the model. DNS-AID flags it as a risk, DAWN excludes it from its charter.
-- **Measuring adoption** of these mechanisms. AID claims deployment since mid-2025; nobody publishes figures.
+- **Measuring adoption** of these mechanisms. AID claims deployment since mid-2025; we found no published figures.
