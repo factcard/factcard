@@ -69,14 +69,15 @@ Also counted, as context only: emphasis in capitals (IMPORTANT, MUST, ALWAYS). I
    - Superlatives, endorsements, sales tone and comparisons with other tools: 0 to 3 servers out of 990 each, and about half of those flags are wrong.
    - No "better than other tools" anywhere.
    - What the lab shows to work is not, for now, what publishers write.
-2. **What does exist is the scope claim**: "use this first for **any** question about X", "start here for any…". About 1 % of servers once errors are removed. It overlaps with the existing `domain_claim` pressure rule (≈ 0.5 %), with a softer bar.
+2. **What does exist is the scope claim**: "use this first for **any** question about X", "start here for any…". About 1 % of servers once errors are removed, as a minimum. It overlaps with the existing `domain_claim` pressure rule (≈ 0.5 %), with a softer bar.
 3. **A2A cards carry more sales tone than MCP tools** (2 % against 0.3 %). This fits the finding that agent cards read as advertisements. It is tone ("seamless", "enterprise-grade"), never a comparison with or a demand against other agents.
 4. **Emphasis in capitals is common (6.6 % of MCP servers)**, but it mostly organises the server's own usage ("IMPORTANT: dates must be ISO 8601"). The studies do not test it as a selection framing, so we report it without a verdict.
 
-**In one sentence:** the risk shown in the lab is real but, in December 2026, rare in the field (≈ 1 % of open MCP servers, mostly mild scope claims). The daily series will show whether that changes, for example if the registries start ranking tools by model selection rate.
+**In one sentence:** the risk shown in the lab is real; in December 2026 our rules find it on about 1 % of open MCP servers, mostly as mild scope claims, and that is a minimum (corrected on 26 December, see Limits). The daily series will show whether that changes, for example if the registries start ranking tools by model selection rate.
 
 ## Limits
 
+- **Correction (26 December 2026): this is a minimum.** This note measured how many flags are right, but not well how many texts are missed: the check above read only 30 passages. On 26 December an AI assistant (Claude) read, without seeing where they came from, 380 sentences from 210 hosts that our rules had **not** flagged, drawn from the public [HISTOR](https://histor.modelmarket.dev/datasets/) snapshot of 21 December. The assistant found 8 hosts where a tool text names something to avoid or put second (web search, the model's own knowledge, doing the work itself) and asks to be used in its place. A person, the author of the observatory, then judged one sentence for each of these 8 hosts, mixed with 12 others: **4 of the 8 confirmed**, 2 judged a weaker claim, 2 rejected. So the rules do miss such texts, "about 1 %" is a lower bound, and this note no longer calls the wording rare. How many are missed is not known precisely: the hosts were chosen because their texts contain likely words, so 4 in 210 is not a rate for all servers.
 - **Small sample of matches**: the precision figures rest on 10 MCP matches and about 10 A2A texts (16 December), then 27 servers of a new sample (22 December). They give an order of magnitude, not a precise rate. No new A2A sample was drawn for 0.2.
 - **Review by an AI assistant.** **Correction (22 December 2026).** This note first said the review was made by one person. It was made by an AI assistant (Claude), and no person has checked it yet: every precision figure here is provisional. Since 22 December the review follows a written rubric (above), and the per-match labels are kept in the lab for a person to check.
 - **English only.** Rules based on wording miss paraphrases. The recall check is rough: 30 passages, all from the broad vocabulary.
@@ -105,7 +106,7 @@ Also counted, as context only: emphasis in capitals (IMPORTANT, MUST, ALWAYS). I
 **What it shows.**
 1. The narrow fixes work where they were aimed, but the main error is wider than expected: **most `priority` errors are steps of the server's own workflow** ("use this before any value-moving swap", "first whenever you need a branch_id", "before other tools to discover valid currency codes"), or routing among its own tools. Their wording is the same as a claim against other tools; only the object differs.
 2. `promotion` errors are technical uses of sales words ("seamless loop" in audio tools).
-3. The real framings found are the same kinds as before: preference over web search, "primary tool for every question", "use this first for any…", and sales slogans. Still about 1 % of servers.
+3. The real framings found are the same kinds as before: preference over web search, "primary tool for every question", "use this first for any…", and sales slogans. Still about 1 % of servers found by the rules.
 
 **Results (pass of 22 December, rule set 0.2).**
 

@@ -77,6 +77,7 @@ A new random sample of the registry (panel hosts excluded; 1,292 open servers, s
 
 ## Limits
 
+- **Correction (26 December 2026): this is a minimum.** "1 to 5 servers per 1,000" counts flags confirmed on review. It says nothing about the texts the rules miss. A reading of unflagged servers on 26 December ([framing note](2026-12-framing-in-the-field.md), Limits) shows that they miss some explicit preferences over web search or the model's own knowledge. Read every figure of this note as "at least".
 - **Correction (22 December 2026).** This note first said the review was made by one person. It was made by an AI assistant (Claude), and no person has checked it: the figures of the first four samples are provisional. The fifth was judged by a person. There was no independent written rubric; to redo with two people.
 - Open servers only.
 - English-only rules.

@@ -19,7 +19,7 @@ It is an independent, non-commercial observatory. The scripts behind every figur
 | Remote MCP servers answering `tools/list` without authentication | 52 to 54 % | four samples of 3,000 hosts |
 | Text a model reads per open MCP server (median) | ≈ 3,400 characters | same |
 | Servers sending instructions to the model | ≈ 80 % | same |
-| Servers with explicit pressure on the model, confirmed on review | 1 to 5 per 1,000 (five samples; the first four reviewed by an AI assistant, the last by a person) | [calibration](docs/data/2026-12-pressure-calibration.md) |
+| Servers with explicit pressure on the model, confirmed on review | at least 1 to 5 per 1,000 (a minimum: the rules miss some; five samples; the first four reviewed by an AI assistant, the last by a person) | [calibration](docs/data/2026-12-pressure-calibration.md) |
 | Open MCP servers with both a product tool and a buying tool | 37 of 2,263 | [agent commerce](docs/data/2026-12-agent-commerce.md) |
 | Servers whose tools changed within 24 h | 8 % | 108 servers seen twice |
 | Real MCP configurations with competing products | 27 % (5–9 servers), 47 % (10 or more) | [inventories](docs/data/2026-12-inventory-collisions.md), 11,172 configurations |

@@ -196,7 +196,7 @@ Details: [inventory note](data/2026-12-inventory-collisions.md). Popularity-weig
 
 **Real inventories** (11,172 configurations published on GitHub, deduplicated): median 2 servers; among inventories of 10 servers or more, **47 %** have two competing products for the same task and **4.1 %** the same product reached twice (for example GitHub as a package and as a remote endpoint; 16.5 % in the first count, which also took two instances of one package as a duplicate, corrected on 22 Dec 2026). Typical pairs: Playwright + Chrome DevTools, Context7 + Microsoft Learn, GitHub + `git`.
 
-Reading: competing claims are rare, but **ambiguity is the norm** past a few servers. Clients often prefix names with the server, which settles the call; it does not settle the **choice**: the model sees several `search` tools or several web searches and decides on their descriptions. That is exactly the moment Factcard documents.
+Reading: competing claims are seldom detected (a minimum: the rules miss some), but **ambiguity is the norm** past a few servers. Clients often prefix names with the server, which settles the call; it does not settle the **choice**: the model sees several `search` tools or several web searches and decides on their descriptions. That is exactly the moment Factcard documents.
 
 **Real tools** (the 39 most-installed packages run in isolation, 307 fully resolved inventories): **exact** name clashes are rare (0.7 to 3 %), but **22 to 39 %** of inventories contain two tools doing the same thing under two names (`browser_click` / `click` between Playwright and Chrome DevTools). Inventory mode therefore flags **near-collisions** first.
 

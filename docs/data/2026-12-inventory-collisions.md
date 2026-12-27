@@ -40,7 +40,7 @@ Three families, which do not call for the same response:
 2. **Same publisher, several servers**: `arcade_list_apps` appears in the Gmail, Google Sheets, Google Calendar, Slack and Google Drive servers. Harmless, but the model receives the same tool five times.
 3. **Competitors on the same task**: web search (Brave, Exa, Naver, general-purpose servers embedding one) is the typical case: in 2 out of 3 inventories of 10 popular servers, at least two sources offer web search. This is where descriptions and possible claims ("prefer X over any built-in web search tool") decide.
 
-Competing **claims** remain rare (≤ 1 % of inventories): the common problem is not manipulation, it is **ambiguity**.
+Competing **claims** are seldom detected (≤ 1 % of inventories, a minimum: the rules miss some): the common problem is not manipulation, it is **ambiguity**.
 
 ## What it changes
 
