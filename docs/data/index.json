@@ -1,6 +1,13 @@
 {
  "notes": [
   {
+   "id": "2026-12-29-corrections",
+   "title": "Corrections of 29 December 2026",
+   "path": "/docs/data/2026-12-29-corrections.md",
+   "url": "https://factcard.dev/notes/2026-12-29-corrections/",
+   "source": "https://github.com/factcard/factcard/blob/main/docs/data/2026-12-29-corrections.md"
+  },
+  {
    "id": "2026-12-a2a-github-cards",
    "title": "A2A Agent Cards published on GitHub, and the hosts that serve them (15 December 2026)",
    "path": "/docs/data/2026-12-a2a-github-cards.md",

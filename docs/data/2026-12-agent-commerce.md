@@ -64,7 +64,7 @@ Most of the 21 let an agent search a catalogue or ask for a quote. Of the 4 that
 
 ## Do sellers push the model more?
 
-Not shown. The [selection-framing rules](2026-12-framing-in-the-field.md) flag 9 of the 163 servers with a buying tool (5.5 %), against 1.8 % of all open servers. Read one by one by the AI assistant, 4 are correct, 2 borderline and 3 errors. That is about 2.5 %, against at least about 1 % in general, on four servers: too few to conclude. Worth measuring again on a larger sample of shops.
+Not shown. The [selection-framing rules](2026-12-framing-in-the-field.md) flag 9 of the 163 servers with a buying tool (5.5 %), against 1.8 % of all open servers. Read one by one by the AI assistant, 4 are correct, 2 borderline and 3 errors. That is about 2.5 %, against about 0.7 % in general, on four servers: too few to conclude. Worth measuring again on a larger sample of shops.
 
 ## What others measure
 

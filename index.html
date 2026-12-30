@@ -42,14 +42,14 @@
 <p class="note">One point per daily pass since 12 December 2026. Hover or tap a chart to read the values; the table below lists them all. Gaps mean the series did not exist yet.</p>
 <div class="charts" id="charts"></div>
 <details class="recent"><summary>All passes as a table</summary>
-<div class="scroll"><table id="recent"><tr><th>Day</th><th class="r">Registry</th><th class="r">Net change</th><th class="r">Panel answering</th><th class="r">Panel changed</th><th class="r">Median text</th><th class="r">Steering wording</th><th class="r">A2A cards (310)</th><th class="r">A2A cards (580)</th></tr></table></div>
+<div class="scroll"><table id="recent"><tr><th>Day</th><th class="r">Registry</th><th class="r">Net change</th><th class="r">Panel answering</th><th class="r">Panel contacted</th><th class="r">Panel changed</th><th class="r">Median text</th><th class="r">Steering wording</th><th class="r">A2A cards, web crawl</th><th class="r">of hosts contacted</th><th class="r">A2A cards, GitHub</th><th class="r">of hosts contacted</th></tr></table></div>
 </details>
 <p class="note">Download the series: <a href="#" id="csv">CSV</a> (the columns above) · <a href="/observatory/archive/summary.jsonl">summary.jsonl</a> (every field, one JSON line per day) · <a href="/feed.xml">change feed</a>.</p>
 
 <h2 id="mcp">Ask your AI assistant</h2>
 <p>The same data is available as a remote MCP server, listed in the official MCP registry as <code>dev.factcard/observatory</code>. Add it to your assistant and ask questions in plain language; answers come from the published figures and their measurement notes.</p>
 <div class="mcp-url"><code id="mcp-url">https://factcard.dev/mcp</code><button type="button" class="copy" data-copy="https://factcard.dev/mcp">Copy</button></div>
-<p class="note">Read-only, no account, nothing stored. Streamable HTTP. Tools: daily indicators, their history, the change feed, the measurement notes. <a href="/mcp/server-card">Server Card</a> · <a href="https://github.com/factcard/factcard#mcp-server">documentation</a></p>
+<p class="note">Read-only, no account; calls are counted <a href="#about">without personal data</a>. Streamable HTTP. Tools: daily indicators, their history, the change feed, the measurement notes. <a href="/mcp/server-card">Server Card</a> · <a href="https://github.com/factcard/factcard#mcp-server">documentation</a></p>
 <p><b>Questions to try</b></p>
 <ul class="ask">
 <li>How many servers are in the MCP registry today, and how did that change this week?</li>
@@ -67,7 +67,7 @@
 </details>
 
 <h2 id="findings">What we found</h2>
-<p class="note">Baseline of December 2026. Each finding links to its measurement note: sample, method, limits.</p>
+<p class="note">Baseline of December 2026. Each finding links to its measurement note: sample, method, limits. <a href="/notes/2026-12-29-corrections/">Corrections of 29 December 2026</a>: several figures below were changed, and one was withdrawn.</p>
 <div class="findings">
   <article>
     <b class="big">≈ 3,400</b>
@@ -76,27 +76,21 @@
     <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
   </article>
   <article>
-    <b class="big">22–39 %</b>
-    <p class="claim">of the real MCP setups we could fully read offer the same function twice under different names (2–4 servers: 21.6 % of 273; 5–9 servers: 39.4 % of 33). Exact name clashes are rare (0.7–3 %). Small sample: 306 of 11,172 published configurations.</p>
-    <p class="why"><span>Why it matters</span> The model must pick between near-identical tools from different vendors. Checking for duplicate names misses most of it.</p>
-    <p class="more"><a href="/notes/2026-12-inventory-collisions/">Inventories note</a></p>
-  </article>
-  <article>
     <b class="big">3.5–6 %</b>
-    <p class="claim">of open MCP servers change their tool text in a given day, beyond version numbers and digits (fixed panel of 1,000, daily passes of 13–22 December).</p>
-    <p class="why"><span>Why it matters</span> A review at install time goes stale within weeks. Text read by the model needs re-checking when it changes.</p>
+    <p class="claim">of open MCP servers change their tool definitions from one daily pass to the next, beyond version numbers and digits (fixed panel of 1,000, passes of 13–22 December). In about nine cases out of ten the text the model reads changes; in the others only the schema does.</p>
+    <p class="why"><span>Why it matters</span> In two weeks (15–29 December), 29 % of panel servers changed their tool definitions at least once (280 of 951; 95 % interval 27–32 %). Most did not change, but a review at install time was out of date for about three in ten. <a href="/docs/data/raw/2026-12-29-panel-distinct-changes.txt">Calculation</a>.</p>
     <p class="more"><a href="#today">Live figure above</a></p>
   </article>
   <article>
-    <b class="big">at least 1–5 / 1,000</b>
-    <p class="claim">open MCP servers carry explicit pressure on the model, such as claiming a whole category of requests. Many flags are wrong: on the latest sample (1,292 servers), a person judged 2 of 9 correct. On four earlier samples an AI assistant judged 7 of 8, 5 of 10, 8 of 10 and 2 of 8 correct.</p>
-    <p class="why"><span>Why it matters</span> What our rules find is mostly honest servers competing for attention, not attacks. This is a minimum: the rules miss texts worded in ways they do not know.</p>
+    <b class="big">≈ 1–5 / 1,000</b>
+    <p class="claim">open MCP servers carry explicit pressure on the model, such as claiming a whole category of requests: this is what reviewed flags amount to in five samples. Labels are provisional. On the latest sample (1,292 servers), a person first judged 0 of 9 flags correct, then 2 of 9 after the AI assistant pointed out similar passages; this review was not independent. On four earlier samples the assistant alone judged 7 of 8, 5 of 10, 8 of 10 and 2 of 8 correct.</p>
+    <p class="why"><span>Why it matters</span> What our rules find is mostly honest servers competing for attention, not attacks. Our rules miss some texts, and small samples leave a wide margin: 2 of 1,292 is 0.15 %, with a 95 % interval of 0.04–0.6 % (sampling error only, not labelling errors).</p>
     <p class="more"><a href="/notes/2026-12-pressure-calibration/">Method and error rates</a></p>
   </article>
   <article>
-    <b class="big">at least ≈ 1 %</b>
-    <p class="claim">of open MCP servers use the kind of wording that lab studies show can steer a model's tool choice, almost all of it mild scope claims ("use this first for any question about X"). About one flag in three is correct (AI-assisted review, provisional) on a new sample of 1,292 servers; the figure counts correct flags only. A2A cards: 2 % flagged, mostly sales tone.</p>
-    <p class="why"><span>Why it matters</span> Lab studies measure what such wording does; this measures how often it is actually used. This is a minimum: a check on 26 December found texts of this kind that the rules miss, so the real share is higher. The daily count follows the trend, not the total.</p>
+    <b class="big">≈ 0.7 %</b>
+    <p class="claim">of open MCP servers in a new random sample (9 of 1,292; 95 % interval 0.4–1.3 %) were found to use the kind of wording that lab studies show can steer a model's tool choice, almost all of it mild scope claims ("use this first for any question about X"). 27 were flagged and an AI assistant judged 9 correct: labels are provisional. A2A cards: 2 % flagged, mostly sales tone.</p>
+    <p class="why"><span>Why it matters</span> Lab studies measure what such wording does; this measures how often it is actually used. Our rules miss some texts: a check on 26 December found some. The interval covers sampling error only, not labelling errors or missed texts. The daily count follows the trend, not the total.</p>
     <p class="more"><a href="/notes/2026-12-framing-in-the-field/">Method, error rates and the studies</a></p>
   </article>
   <article>
@@ -107,8 +101,8 @@
   </article>
   <article>
     <b class="big">52 %</b>
-    <p class="claim">of remote MCP servers in the registry answer <code>tools/list</code> without authentication; 39 % require it (three samples of 3,000 hosts; a fourth gave 54 % and 37 %).</p>
-    <p class="why"><span>Why it matters</span> About half of the ecosystem can be measured from outside. The other half is only visible to its users, so it needs the same checks on their side.</p>
+    <p class="claim">of sampled hosts with a remote MCP endpoint in the registry answered <code>tools/list</code> without authentication; 39 % require it (one endpoint tested per host; three samples of 3,000 hosts; a fourth gave 54 % and 37 %).</p>
+    <p class="why"><span>Why it matters</span> About half of these hosts can be measured from outside. The other half is only visible to its users, so it needs the same checks on their side.</p>
     <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
   </article>
 </div>
@@ -173,6 +167,7 @@
 <p>Factcard is run by one independent person. It has no funding, no customers and no affiliation with any company that builds AI models, agents, MCP servers or registries. It started in December 2026 and will publish a report every month from January 2027.</p>
 <p>What produces a number is public: the scripts, the daily counts, the measurement notes with their samples, error rates and limits, and every change of method. Factcard's own MCP server goes through the same checks as the servers it measures.</p>
 <p><b>Conflicts of interest.</b> None known. Factcard receives no funding and has no customers. Its author has no employment, consulting or financial relationship with companies that build AI models, agents, MCP servers or registries. The scripts, analyses and site were written with the help of Claude (Anthropic), used on its standard terms. Claude also judged which flagged texts are correct; a person has checked only one sample of flags and a few dozen sentences so far, as the notes state. Anthropic has no role in, access to or say over what is measured or published. Hosting and tools (Cloudflare, GitHub, Zenodo, Resend) are used on their standard terms. Factcard's own MCP server is listed in the registry it measures and is not part of the daily panel.</p>
+<p><b>What we count about you.</b> Page views and visits, through Cloudflare Web Analytics (no cookies, no personal data collected, according to Cloudflare). For the MCP server: the kind of call, the tool called and the name of the client software, kept for three months. We do not record IP addresses, the content of requests or who made them.</p>
 
 <h2 id="contact">Using these figures?</h2>
 <p>Tell us what you need measured, or what looks wrong: <a href="mailto:contact@factcard.dev">contact@factcard.dev</a>. Corrections are published with the data.</p>
@@ -186,6 +181,12 @@ fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
   const rows = t.trim().split("\n").map(JSON.parse), d = rows[rows.length - 1];
   const n = x => x == null ? "–" : Number(x).toLocaleString("en-US");
   const signed = x => x == null || isNaN(x) ? "–" : (x >= 0 ? "+" : "−") + Math.abs(x).toLocaleString("en-US");
+  // Hosts actually contacted. Excluded hosts are never counted as down (see PROBING.md).
+  const contacted = p => !p || p.panel_size == null ? null : p.panel_size - (p.opted_out || 0);
+  const excluded = p => {
+    const k = (p && p.opted_out) || 0, auto = (p && p.opted_out_auto_403) || 0;
+    return [auto ? `${n(auto)} excluded after repeated 403 responses` : "", k > auto ? `${n(k - auto)} opted out` : ""].filter(Boolean).join(", ");
+  };
   const changed = p => {
     if (!p || p.ok == null) return "–";
     const s = p.content_changed_substantive != null ? p.content_changed_substantive : p.content_changed;
@@ -196,23 +197,23 @@ fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
   const tiles = [
     [n(g.servers_after), "servers in the MCP registry"],
     [prev ? signed(g.servers_after - prev.registry.servers_after) : "–", `net change in the registry since ${prev ? prev.day : "the previous day"}`],
-    [changed(p), "panel servers whose tool text changed"],
+    [changed(p), "panel servers whose tool definitions changed"],
     [n(p.text_volume_median), "characters read per server (median)"]];
   document.getElementById("tiles").innerHTML = tiles.map(([v, l]) => `<div class="tile"><b>${v}</b><span>${l}</span></div>`).join("");
-  document.getElementById("daily-note").textContent = `Pass of ${d.day}. Official MCP registry and a fixed panel of ${n(p.panel_size)} open MCP servers (read-only tools/list). ${rows.length} days archived.`;
+  document.getElementById("daily-note").textContent = `Pass of ${d.day}. Official MCP registry and a fixed panel of ${n(p.panel_size)} open MCP servers (read-only tools/list): ${n(p.ok)} of ${n(contacted(p))} contacted answered${excluded(p) ? "; " + excluded(p) : ""}. ${rows.length} days archived.`;
   const a = d.a2a;
   if (a && a.ok != null) {
     const pv = a.previous_day ? (100 * a.content_changed_substantive / Math.max(a.ok, 1)).toFixed(1) + " %" : "–";
     const at = [
-      [`${n(a.ok)} / ${n(a.panel_size)}`, "public Agent Cards still served"],
+      [`${n(a.ok)} / ${n(contacted(a))}`, "public Agent Cards still served"],
       [n((a.versions || {})["1.0"] || 0), "cards declaring A2A 1.0"],
       [n(a.signed), "cards signed"],
-      [pv, "cards whose text changed since the previous pass"]];
+      [pv, "cards whose content changed since the previous pass"]];
     document.getElementById("a2a-tiles").innerHTML = at.map(([v, l]) => `<div class="tile"><b>${v}</b><span>${l}</span></div>`).join("");
-    document.getElementById("a2a-note").textContent = `Fixed panel of the ${n(a.panel_size)} domains of the SECCARD corpus (arXiv 2611.18887): one read of each public card per day. ${n(a.with_pressure)} card(s) with explicit pressure on the model; median text ${n(a.text_volume_median)} characters.`;
+    document.getElementById("a2a-note").textContent = `Fixed panel of the ${n(a.panel_size)} domains of the SECCARD corpus (arXiv 2611.18887): one read of each public card per day${excluded(a) ? "; " + excluded(a) : ""}. ${n(a.with_pressure)} card(s) with explicit pressure on the model; median text ${n(a.text_volume_median)} characters.`;
     const g = (a.lists || {})["github-2026-12"];
     if (g && g.ok != null) {
-      document.getElementById("a2a-lists").textContent = `Second list, tracked apart: ${n(g.panel_size)} hosts found through cards published on GitHub (December 2026). Today ${n(g.ok)} still serve a card; ${n((g.versions || {})["1.0"] || 0)} declare A2A 1.0; ${n(g.signed)} carry a signature, ${g.signed_valid != null && a.signature_check === "ok" ? n(g.signed_valid) + " of which verify" : "not verified today"}.`;
+      document.getElementById("a2a-lists").textContent = `Second list, tracked apart: ${n(g.panel_size)} hosts found through cards published on GitHub (December 2026). Today ${n(g.ok)} of ${n(contacted(g))} contacted still serve a card${excluded(g) ? " (" + excluded(g) + ")" : ""}; ${n((g.versions || {})["1.0"] || 0)} declare A2A 1.0; ${n(g.signed)} carry a signature, ${g.signed_valid != null && a.signature_check === "ok" ? n(g.signed_valid) + " of which verify" : "not verified today"}.`;
     }
     document.getElementById("a2a").hidden = false;
   }
@@ -222,12 +223,13 @@ fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
     registry: r => (r.registry || {}).servers_after,
     net: (r, q) => q && r.registry && q.registry ? r.registry.servers_after - q.registry.servers_after : null,
     answering: r => (r.panel || {}).ok,
+    answeringPct: r => r.panel ? pct(r.panel.ok, contacted(r.panel)) : null,
     changed: r => r.panel && r.panel.previous_day ? pct(r.panel.content_changed_substantive != null ? r.panel.content_changed_substantive : r.panel.content_changed, r.panel.ok) : null,
     median: r => (r.panel || {}).text_volume_median,
     framing: r => ((r.panel || {}).framing || {}).any,
-    a2a: r => r.a2a && r.a2a.ok != null ? pct(r.a2a.ok, r.a2a.panel_size) : null,
+    a2a: r => r.a2a && r.a2a.ok != null ? pct(r.a2a.ok, contacted(r.a2a)) : null,
     a2aN: r => r.a2a && r.a2a.ok != null ? r.a2a.ok : null,
-    gh: r => gh(r).ok != null ? pct(gh(r).ok, gh(r).panel_size) : null,
+    gh: r => gh(r).ok != null ? pct(gh(r).ok, contacted(gh(r))) : null,
     ghN: r => gh(r).ok != null ? gh(r).ok : null};
   const f1 = x => x == null ? "–" : x.toFixed(1) + " %";
   const last = new Date(d.run_finished || d.day);
@@ -235,11 +237,11 @@ fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
   const days = rows.map(r => r.day);
   const charts = [
     {title: "Servers listed in the official MCP registry", sub: "count", fmt: n, series: [{name: "Registry", v: rows.map(r => S.registry(r))}], ref: {v: 100000, label: "100,000"}},
-    {title: "Panel servers whose tool text changed", sub: "% of answering servers, since the previous pass (version numbers and digits excluded)", fmt: f1, zero: true, series: [{name: "Changed", v: rows.map(r => S.changed(r))}]},
+    {title: "Panel servers whose tool definitions changed", sub: "% of answering servers, since the previous pass (version numbers and digits excluded)", fmt: f1, zero: true, series: [{name: "Changed", v: rows.map(r => S.changed(r))}]},
     {title: "Text the model reads per server", sub: "median characters of server instructions, tool and parameter descriptions, panel of 1,000", fmt: n, series: [{name: "Median", v: rows.map(r => S.median(r))}]},
-    {title: "Panel servers still answering", sub: "out of a fixed panel of 1,000 open MCP servers", fmt: n, series: [{name: "Answering", v: rows.map(r => S.answering(r))}]},
+    {title: "Panel servers still answering", sub: "% of servers contacted, fixed panel of 1,000 (one excluded after repeated 403 since 20 December)", fmt: f1, series: [{name: "Answering", v: rows.map(r => S.answeringPct(r))}]},
     {title: "Panel servers with wording that steers tool choice", sub: "count, rule set 0.2 (about a third of flags are correct, see the note)", fmt: n, zero: true, series: [{name: "Flagged", v: rows.map(r => S.framing(r))}]},
-    {title: "Public A2A Agent Cards still served", sub: "% of each fixed list", fmt: f1, series: [{name: "Web crawl (310)", v: rows.map(r => S.a2a(r))}, {name: "GitHub (580)", v: rows.map(r => S.gh(r))}]}];
+    {title: "Public A2A Agent Cards still served", sub: "% of hosts contacted; since 16 December, hosts answering 403 three times in a row are excluded and leave the denominator", fmt: f1, series: [{name: "Web crawl (310)", v: rows.map(r => S.a2a(r))}, {name: "GitHub (580)", v: rows.map(r => S.gh(r))}]}];
   const box = document.getElementById("charts");
   box.innerHTML = charts.map((c, i) => `<figure class="chart" id="c${i}"><figcaption><b></b><span></span></figcaption><div class="legend"></div><div class="plot"></div></figure>`).join("");
   charts.forEach((c, i) => {
@@ -304,11 +306,11 @@ fetch("/observatory/archive/summary.jsonl").then(r => r.text()).then(t => {
   const drawAll = () => charts.forEach(draw);
   drawAll();
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(drawAll, 150); });
-  const table = rows.map((r, i) => [r.day, S.registry(r), S.net(r, rows[i - 1]), S.answering(r), S.changed(r), S.median(r), S.framing(r), S.a2aN(r), S.ghN(r)]);
+  const table = rows.map((r, i) => [r.day, S.registry(r), S.net(r, rows[i - 1]), S.answering(r), contacted(r.panel), S.changed(r), S.median(r), S.framing(r), S.a2aN(r), S.a2aN(r) == null ? null : contacted(r.a2a), S.ghN(r), S.ghN(r) == null ? null : contacted(gh(r))]);
   document.getElementById("recent").insertAdjacentHTML("beforeend", table.slice().reverse().map(t =>
-    `<tr><td>${t[0]}</td><td class="r">${n(t[1])}</td><td class="r">${t[2] == null ? "–" : signed(t[2])}</td><td class="r">${n(t[3])}</td><td class="r">${f1(t[4])}</td><td class="r">${n(t[5])}</td><td class="r">${n(t[6])}</td><td class="r">${n(t[7])}</td><td class="r">${n(t[8])}</td></tr>`).join(""));
-  const csv = ["day,registry_servers,registry_net_change,panel_answering,panel_changed_pct,median_text_chars,steering_wording_servers,a2a_cards_web_crawl_310,a2a_cards_github_580"]
-    .concat(table.map(t => t.map((x, j) => x == null ? "" : j === 4 ? x.toFixed(2) : x).join(","))).join("\n") + "\n";
+    `<tr><td>${t[0]}</td><td class="r">${n(t[1])}</td><td class="r">${t[2] == null ? "–" : signed(t[2])}</td><td class="r">${n(t[3])}</td><td class="r">${n(t[4])}</td><td class="r">${f1(t[5])}</td>${t.slice(6).map(x => `<td class="r">${n(x)}</td>`).join("")}</tr>`).join(""));
+  const csv = ["day,registry_servers,registry_net_change,panel_answering,panel_contacted,panel_definitions_changed_pct,median_text_chars,steering_wording_servers,a2a_cards_web_crawl,a2a_web_crawl_contacted,a2a_cards_github,a2a_github_contacted"]
+    .concat(table.map(t => t.map((x, j) => x == null ? "" : j === 5 ? x.toFixed(2) : x).join(","))).join("\n") + "\n";
   const csvLink = document.getElementById("csv");
   csvLink.href = URL.createObjectURL(new Blob([csv], {type: "text/csv"})); csvLink.download = `factcard-daily-${d.day}.csv`;
 }).catch(() => { document.getElementById("tiles").innerHTML = '<div class="tile"><span>Daily archive unavailable.</span></div>'; });

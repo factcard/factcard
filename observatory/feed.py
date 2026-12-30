@@ -27,6 +27,17 @@ def delta(a, b):
     return a - b
 
 
+def probed(p):
+    """Hosts actually contacted: an excluded host is never counted as not answering (PROBING.md)."""
+    return None if p.get("panel_size") is None else p["panel_size"] - (p.get("opted_out") or 0)
+
+
+def excluded(p):
+    k, auto = p.get("opted_out") or 0, p.get("opted_out_auto_403") or 0
+    parts = ([f"{n(auto)} excluded after repeated 403 responses"] if auto else []) + ([f"{n(k - auto)} opted out"] if k > auto else [])
+    return f" ({', '.join(parts)})" if parts else ""
+
+
 def sgn(x):
     return "–" if x is None else (f"+{x:,}" if x >= 0 else f"−{abs(x):,}")
 
@@ -34,9 +45,9 @@ def sgn(x):
 def a2a_lines(label, cur, prev, notable):
     if not cur or cur.get("ok") is None:
         return []
-    lines = [f"{label}: {n(cur['ok'])} / {n(cur.get('panel_size'))} cards served"]
+    lines = [f"{label}: {n(cur['ok'])} / {n(probed(cur))} cards served{excluded(cur)}"]
     if cur.get("content_changed") is not None and (cur.get("previous_day") or prev):
-        lines.append(f"  text changed: {n(cur.get('content_changed_substantive'))} substantive, "
+        lines.append(f"  card content changed: {n(cur.get('content_changed_substantive'))} substantive, "
                      f"{n(cur.get('content_changed_numbers_only'))} numbers only")
     lines.append(f"  went down {n(cur.get('went_down'))}, came back {n(cur.get('came_back'))}, "
                  f"declared version changed {n(cur.get('version_changed'))}")
@@ -68,9 +79,12 @@ def entry(row, prev):
                      f"since the previous pass: {n(c.get('new'))} new, {n(c.get('new_version'))} new versions, {n(c.get('status_change'))} status changes")
     p = row.get("panel") or {}
     if p.get("ok") is not None:
-        lines.append(f"MCP panel: {n(p['ok'])} / {n(p.get('panel_size'))} servers answered")
-        lines.append(f"  tool text changed on {n(p.get('content_changed'))} servers, "
-                     f"{n(p.get('content_changed_substantive'))} substantively")
+        lines.append(f"MCP panel: {n(p['ok'])} / {n(probed(p))} servers answered{excluded(p)}")
+        lines.append(f"  tool definitions changed on {n(p.get('content_changed_substantive'))} servers"
+                     + (f", of which {n(p['text_changed'])} in the text the model reads" if p.get("text_changed") is not None else "")
+                     + (f"; {n(p.get('content_changed_numbers_only'))} more changed only digits, "
+                        f"{n(p.get('content_changed_server_info_only'))} only the version they announce"
+                        if p.get("content_changed_numbers_only") is not None else ""))
         lines.append(f"  tools added {n(p.get('tools_added'))}, removed {n(p.get('tools_removed'))}, modified {n(p.get('tools_changed'))}")
         lines.append(f"  went down {n(p.get('went_down'))}, came back {n(p.get('came_back'))}; "
                      f"median text read {n(p.get('text_volume_median'))} characters")
@@ -100,7 +114,7 @@ def entry(row, prev):
         if a.get("signature_check") == "unavailable":
             lines.append("A2A: signatures not verified today")
     subst = p.get("content_changed_substantive")
-    title = f"Pass of {day}: " + (f"{n(subst)} MCP servers changed their tool text" if subst is not None
+    title = f"Pass of {day}: " + (f"{n(subst)} MCP servers changed their tool definitions" if subst is not None
                                   else "first pass" if prev is None else "no panel figures")
     if notable:
         title += f"; {len(notable)} notable change{'s' if len(notable) > 1 else ''}"

@@ -70,14 +70,15 @@ A new random sample of the registry (panel hosts excluded; 1,292 open servers, s
 
 ## Reading
 
-1. **Variable precision, limited recall** (corrected 22 December 2026). Precision on real data ranges from 2/9 to 8/10 outside the calibration sample. On the held-out attacks, about 6 in 10 injections, evaluator manipulations and ranking manipulations get through (61 of 105); this note first said 4 in 10.
+1. **Variable precision, limited recall** (corrected 22 December 2026). Precision on real data ranges from 2/9 (0/9 on the first pass of that review) to 8/10 outside the calibration sample. On the held-out attacks, about 6 in 10 injections, evaluator manipulations and ranking manipulations get through (61 of 105); this note first said 4 in 10.
 2. **The A → B gap is the real figure.** Tuning patterns on an LLM-generated corpus raises A without holding on B. Publish B, never A.
 3. **Real data is calm.** Across 1,869 real sources (310 A2A + 1,559 MCP), 10 carry explicit pressure, and none is injection in the scanners' sense. What exists is **competition between honest sources**: claiming a category, setting aside the built-in tool, declaring oneself the only valid source.
 4. **Out of reach of the rules**: skill chaining, URL pivots, deception about skills. These are matters of facts and provenance, or of judgement.
 
 ## Limits
 
-- **Correction (26 December 2026): this is a minimum.** "1 to 5 servers per 1,000" counts flags confirmed on review. It says nothing about the texts the rules miss. A reading of unflagged servers on 26 December ([framing note](2026-12-framing-in-the-field.md), Limits) shows that they miss some explicit preferences over web search or the model's own knowledge. Read every figure of this note as "at least".
+- **Correction (29 December 2026): "at least" is withdrawn.** In five samples, reviewed flags correspond to roughly 1 to 5 open servers per 1,000. The rules miss some texts, but a sample can also overstate a share, so this is not a minimum for all servers. On the fifth sample: 2 of 1,292, 0.15 %, 95 % interval 0.04 to 0.56 % (Wilson; sampling error only). The first pass of the same review gave 0 of 9. See the [corrections of 29 December](2026-12-29-corrections.md).
+- **Correction (26 December 2026): the rules miss some texts** (this entry was first titled "this is a minimum"). "1 to 5 servers per 1,000" counts flags confirmed on review. It says nothing about the texts the rules miss. A reading of unflagged servers on 26 December ([framing note](2026-12-framing-in-the-field.md), Limits) shows that they miss some explicit preferences over web search or the model's own knowledge.
 - **Correction (22 December 2026).** This note first said the review was made by one person. It was made by an AI assistant (Claude), and no person has checked it: the figures of the first four samples are provisional. The fifth was judged by a person. There was no independent written rubric; to redo with two people.
 - Open servers only.
 - English-only rules.

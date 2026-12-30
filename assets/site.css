@@ -108,3 +108,6 @@ header a.brand::before{content:"";width:18px;height:18px;background:url(/assets/
 td code{overflow-wrap:anywhere}
 @media (max-width:560px){main,p,li,h1,h2{overflow-wrap:anywhere}}
 @media (max-width:560px){nav{display:flex;flex-wrap:wrap}}
+figure.fig{margin:22px 0;border:1px solid var(--line);border-radius:10px;padding:16px}
+figure.fig img{display:block;width:100%;max-width:600px;height:auto;margin:0 auto}
+figure.fig figcaption{color:var(--muted);font-size:14px;margin-top:10px}

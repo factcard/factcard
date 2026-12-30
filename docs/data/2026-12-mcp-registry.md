@@ -29,7 +29,7 @@ Scripts: `research/download_mcp_registry.py`, `research/probe_mcp_tools.py`, `re
 
 | Probe result | Hosts |
 |---|---|
-| `tools/list` answers without authentication | **1,559 (52 %)** |
+| `tools/list` answers without authentication | **1,559 (52 % of hosts)** |
 | Authentication required (401) | 1,174 (39 %) |
 | Other errors (404, 5xx, timeout…) | 267 (9 %) |
 
@@ -127,6 +127,7 @@ Review of the 8 signals of 12/18 (AI assistant):
 ## Limits
 
 - Four samples of 3,000 hosts over one week, one endpoint per host: gateways are under-represented.
-- Only servers open without authentication (52 %) are visible; enterprise servers are not.
+- Every share of this note is a share of **hosts**, one endpoint tested per host (the first in alphabetical order), not of all the servers listed in the registry (clarified on 29 December 2026).
+- Only hosts open without authentication (52 %) are visible; enterprise servers are not.
 - **Correction (22 December 2026).** This note first said the review was made by one person. It was made by an AI assistant (Claude), and no person has checked it yet: the counts of correct signals are provisional. They also need confirmation with a written rubric.
 - Local packages (npm, PyPI…) are not measured: their descriptions can only be read by installing the package.

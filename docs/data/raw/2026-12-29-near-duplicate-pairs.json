@@ -1,0 +1,635 @@
+{
+ "about": "Pairs of tools from two different servers that the first matching rule (0.1) put under the same function key, among 31 of the most-installed MCP packages (tool lists read on 2026-12-21). same_function: true if a model could reasonably use either tool for the same request. Judged by an AI assistant (Claude); no person has checked these labels yet.",
+ "pairs": [
+  {
+   "a": "npm:@angular/cli",
+   "tool_a": "search_documentation",
+   "b": "npm:@sentry/mcp-server",
+   "tool_b": "search_docs",
+   "same_function": false
+  },
+  {
+   "a": "npm:@azure/mcp",
+   "tool_a": "search",
+   "b": "npm:tavily-mcp",
+   "tool_b": "tavily_search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-brave-search",
+   "tool_a": "brave_web_search",
+   "b": "npm:@azure/mcp",
+   "tool_b": "search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-brave-search",
+   "tool_a": "brave_web_search",
+   "b": "npm:firecrawl-mcp",
+   "tool_b": "firecrawl_search",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-brave-search",
+   "tool_a": "brave_web_search",
+   "b": "npm:tavily-mcp",
+   "tool_b": "tavily_search",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-github",
+   "tool_a": "get_issue",
+   "b": "npm:@supabase/mcp-server-supabase",
+   "tool_b": "get_issues",
+   "same_function": false
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-postgres",
+   "tool_a": "query",
+   "b": "npm:@azure/mcp",
+   "tool_b": "search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-postgres",
+   "tool_a": "query",
+   "b": "npm:@modelcontextprotocol/server-brave-search",
+   "tool_b": "brave_web_search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-postgres",
+   "tool_a": "query",
+   "b": "npm:firecrawl-mcp",
+   "tool_b": "firecrawl_search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-postgres",
+   "tool_a": "query",
+   "b": "npm:tavily-mcp",
+   "tool_b": "tavily_search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_click",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_click",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_evaluate",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_evaluate",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_evaluate",
+   "b": "npm:next-devtools-mcp",
+   "tool_b": "browser_eval",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_fill",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_fill",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_hover",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_hover",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_navigate",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_navigate",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_screenshot",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_screenshot",
+   "same_function": true
+  },
+  {
+   "a": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_a": "puppeteer_select",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_select",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_click",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_click",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_click",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_click",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_click",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "click",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_close",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_close",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_close",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "close_page",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_drag",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_drag",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_drag",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "drag",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_evaluate",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_evaluate",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_evaluate",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_evaluate",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_evaluate",
+   "b": "npm:next-devtools-mcp",
+   "tool_b": "browser_eval",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_file_upload",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_upload_file",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_file_upload",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "upload_file",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_fill_form",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "fill_form",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_find",
+   "b": "npm:@azure/mcp",
+   "tool_b": "search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_find",
+   "b": "npm:@modelcontextprotocol/server-brave-search",
+   "tool_b": "brave_web_search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_find",
+   "b": "npm:@modelcontextprotocol/server-postgres",
+   "tool_b": "query",
+   "same_function": false
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_find",
+   "b": "npm:firecrawl-mcp",
+   "tool_b": "firecrawl_search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_find",
+   "b": "npm:tavily-mcp",
+   "tool_b": "tavily_search",
+   "same_function": false
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_handle_dialog",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "handle_dialog",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_hover",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_hover",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_hover",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_hover",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_hover",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "hover",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_navigate",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_navigate",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_navigate",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_navigate",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_navigate",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "navigate_page",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_navigate",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "open_devtools",
+   "same_function": false
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_press_key",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_press_key",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_press_key",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "press_key",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_resize",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_resize",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_resize",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "resize_page",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_snapshot",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "take_snapshot",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_take_screenshot",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_screenshot",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_take_screenshot",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_screenshot",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_take_screenshot",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "take_screenshot",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_type",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_fill",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_type",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_fill",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_type",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "fill",
+   "same_function": true
+  },
+  {
+   "a": "npm:@playwright/mcp",
+   "tool_a": "browser_wait_for",
+   "b": "npm:chrome-devtools-mcp",
+   "tool_b": "wait_for",
+   "same_function": true
+  },
+  {
+   "a": "npm:@supabase/mcp-server-supabase",
+   "tool_a": "query_logs",
+   "b": "npm:@sentry/mcp-server",
+   "tool_b": "search_logs",
+   "same_function": false
+  },
+  {
+   "a": "npm:@supabase/mcp-server-supabase",
+   "tool_a": "search_docs",
+   "b": "npm:@angular/cli",
+   "tool_b": "search_documentation",
+   "same_function": false
+  },
+  {
+   "a": "npm:@supabase/mcp-server-supabase",
+   "tool_a": "search_docs",
+   "b": "pypi:awslabs.aws-documentation-mcp-server",
+   "tool_b": "search_documentation",
+   "same_function": false
+  },
+  {
+   "a": "npm:@upstash/context7-mcp",
+   "tool_a": "query-docs",
+   "b": "npm:@angular/cli",
+   "tool_b": "search_documentation",
+   "same_function": true
+  },
+  {
+   "a": "npm:@upstash/context7-mcp",
+   "tool_a": "query-docs",
+   "b": "npm:@sentry/mcp-server",
+   "tool_b": "search_docs",
+   "same_function": true
+  },
+  {
+   "a": "npm:@upstash/context7-mcp",
+   "tool_a": "query-docs",
+   "b": "npm:@supabase/mcp-server-supabase",
+   "tool_b": "search_docs",
+   "same_function": true
+  },
+  {
+   "a": "npm:@upstash/context7-mcp",
+   "tool_a": "query-docs",
+   "b": "pypi:awslabs.aws-documentation-mcp-server",
+   "tool_b": "search_documentation",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "click",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_click",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "click",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_click",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "close_page",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_close",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "drag",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_drag",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "fill",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_fill",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "fill",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_fill",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "hover",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_hover",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "hover",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_hover",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "navigate_page",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_navigate",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "navigate_page",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_navigate",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "open_devtools",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_navigate",
+   "same_function": false
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "open_devtools",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_navigate",
+   "same_function": false
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "press_key",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_press_key",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "resize_page",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_resize",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "select_page",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_select",
+   "same_function": false
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "select_page",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_select",
+   "same_function": false
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "take_screenshot",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_screenshot",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "take_screenshot",
+   "b": "npm:@modelcontextprotocol/server-puppeteer",
+   "tool_b": "puppeteer_screenshot",
+   "same_function": true
+  },
+  {
+   "a": "npm:chrome-devtools-mcp",
+   "tool_a": "upload_file",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_upload_file",
+   "same_function": true
+  },
+  {
+   "a": "npm:firecrawl-mcp",
+   "tool_a": "firecrawl_crawl",
+   "b": "npm:tavily-mcp",
+   "tool_b": "tavily_crawl",
+   "same_function": true
+  },
+  {
+   "a": "npm:firecrawl-mcp",
+   "tool_a": "firecrawl_map",
+   "b": "npm:tavily-mcp",
+   "tool_b": "tavily_map",
+   "same_function": true
+  },
+  {
+   "a": "npm:firecrawl-mcp",
+   "tool_a": "firecrawl_monitor_create",
+   "b": "npm:@sentry/mcp-server",
+   "tool_b": "create_monitor",
+   "same_function": false
+  },
+  {
+   "a": "npm:firecrawl-mcp",
+   "tool_a": "firecrawl_search",
+   "b": "npm:@azure/mcp",
+   "tool_b": "search",
+   "same_function": false
+  },
+  {
+   "a": "npm:firecrawl-mcp",
+   "tool_a": "firecrawl_search",
+   "b": "npm:tavily-mcp",
+   "tool_b": "tavily_search",
+   "same_function": true
+  },
+  {
+   "a": "npm:next-devtools-mcp",
+   "tool_a": "browser_eval",
+   "b": "npm:@executeautomation/playwright-mcp-server",
+   "tool_b": "playwright_evaluate",
+   "same_function": true
+  },
+  {
+   "a": "pypi:awslabs.aws-documentation-mcp-server",
+   "tool_a": "search_documentation",
+   "b": "npm:@sentry/mcp-server",
+   "tool_b": "search_docs",
+   "same_function": false
+  },
+  {
+   "a": "pypi:mcp-server-fetch",
+   "tool_a": "fetch",
+   "b": "npm:firecrawl-mcp",
+   "tool_b": "firecrawl_scrape",
+   "same_function": true
+  }
+ ]
+}

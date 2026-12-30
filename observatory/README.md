@@ -21,12 +21,12 @@ The A2A panel (`a2a_panel.json`, started on 2026-12-14) holds every domain of th
 | `panel.json` | List of tracked servers and draw method |
 | `a2a_panel.json` | List of tracked A2A card domains (SECCARD) and the id, date, method and size of each list added later |
 | `a2a_lists/<id>.json` | Domains of the lists added later (private: not exported) |
-| `optout.txt` | Hosts that asked not to be probed |
+| `optout.txt` | Hosts never contacted, on request or after three HTTP 403 in a row (names are private; the public copy only has totals) |
 | `state/registry-index.tsv` | Current registry index (name, version, status, date, kind) |
 | `state/last-run.json` | Resume point |
 | `archive/summary.jsonl` | **One line of indicators per day**: basis for charts and the weekly note |
 | `archive/registry/YYYY-MM-DD.json` | New servers, new versions, status changes, most active publishers |
-| `archive/panel/changes/YYYY-MM-DD.json` | Servers whose tools changed (added, removed, modified, instructions), change in text read, pressure appearing (method 0.2.x), and the kind of change: `substantive`, `numbers_only` (only digits differ: counters, dates) or `server_info_only` (only the version the server announces; not read as tool text) |
+| `archive/panel/changes/YYYY-MM-DD.json` | Servers whose tools changed (added, removed, modified, instructions), change in text read, pressure appearing (method 0.2.x), and the kind of change: `substantive`, `text_changed` and `definition_changed` tell whether the text the model reads or the rest of the definition differs; `numbers_only` (only digits differ: counters, dates) or `server_info_only` (only the version the server announces; not read as tool text) |
 | `archive/panel/days/YYYY-MM-DD.json` | State of each panel server that day (content digest or error status) |
 | `archive/panel/blobs/` | Content read by the model, once per version (addressed by SHA-256 digest) |
 | `archive/a2a/days/`, `archive/a2a/changes/`, `archive/a2a/blobs/` | Same for A2A cards. `numbers_only` there also covers generated identifiers (runs of 8+ hex characters, such as per-request references) |

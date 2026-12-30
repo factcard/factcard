@@ -49,7 +49,7 @@
 <li>Write to <a href="mailto:contact@factcard.dev">contact@factcard.dev</a> with the host name.</li>
 <li>Answer <b>HTTP 403</b> to requests carrying the <code>factcard-research</code> User-Agent: a host that answers 403 on three consecutive daily passes is added to the opt-out list automatically.</li>
 </ol>
-<p>The host is added to the <a href="https://github.com/factcard/factcard/blob/main/observatory/optout.txt">opt-out list</a> within 7 days and is never contacted again. On request, content already archived for it is deleted. It keeps counting in aggregates only as "opted out", never as "down".</p>
+<p>The host is added to our exclusion list within 7 days and is never contacted again. On request, content already archived for it is deleted. The list of names is private; <a href="https://github.com/factcard/factcard/blob/main/observatory/optout.txt">only totals are published</a>, with requests and automatic exclusions (three HTTP 403 in a row) counted apart. An excluded host is never counted as "down".</p>
 </main>
 <footer>Factcard · <a href="/">home</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
 </body>

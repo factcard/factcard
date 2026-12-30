@@ -2,6 +2,8 @@
 
 Question: when a client installs several MCP servers, how often does the model see same-named or competing tools? This is the measurement that justifies (or not) the [inventory mode](../08-factcard-spec.md) (§ 10).
 
+**Correction (29 December 2026).** The table of near-duplicate pairs and the figures 21.6 % and 39.4 % below were wrong. The recount gives **12.2 %** and **28.6 %**, provisional: see [The tools in these inventories](#the-tools-in-these-inventories-isolated-execution-on-2026-12-12) and the [corrections of 29 December](2026-12-29-corrections.md).
+
 Scripts: `research/download_smithery_top.py`, `research/inventory_popular.py`, `research/inventory_sim.py`. Outputs: `raw/2026-12-inventory-popular.txt`, `raw/2026-12-inventory-simulation.txt`.
 
 ## No user inventories: what we measured instead
@@ -40,7 +42,7 @@ Three families, which do not call for the same response:
 2. **Same publisher, several servers**: `arcade_list_apps` appears in the Gmail, Google Sheets, Google Calendar, Slack and Google Drive servers. Harmless, but the model receives the same tool five times.
 3. **Competitors on the same task**: web search (Brave, Exa, Naver, general-purpose servers embedding one) is the typical case: in 2 out of 3 inventories of 10 popular servers, at least two sources offer web search. This is where descriptions and possible claims ("prefer X over any built-in web search tool") decide.
 
-Competing **claims** are seldom detected (≤ 1 % of inventories, a minimum: the rules miss some): the common problem is not manipulation, it is **ambiguity**.
+Competing **claims** are seldom detected (≤ 1 % of inventories; the rules miss some): the common problem is not manipulation, it is **ambiguity**.
 
 ## What it changes
 
@@ -95,7 +97,7 @@ Most frequent competing pairs: **Chrome DevTools + Playwright** (206 inventories
 
 ### The tools in these inventories (isolated execution on 2026-12-12)
 
-The 39 most-installed packages (≈ 25 % of all installations) were run one by one in a fresh temporary folder, with an emptied environment, no real token (dummy values), and only `initialize` + `tools/list`; no tool called. Plus the 14 most-installed remote servers. Script: `research/probe_local_packages.py`; analysis: `research/inventory_tool_collisions.py`; output: `raw/2026-12-inventory-tool-collisions.txt`.
+The 39 most-installed packages (≈ 25 % of all installations) were run one by one in a fresh temporary folder, with an emptied environment, no real token (dummy values), and only `initialize` + `tools/list`; no tool called. Plus the 14 most-installed remote servers. Script: `research/probe_local_packages.py`; analysis: `research/inventory_tool_collisions.py`; output: `raw/2026-12-29-inventory-tool-collisions.txt` (corrected), `raw/2026-12-inventory-tool-collisions.txt` (first version, superseded).
 
 - **31 of 39 packages answered** (from 1 tool for Sequential Thinking to 79 for Sentry, 69 for Azure). 4 of 14 remote servers answer without authentication (Context7, Microsoft Learn, Cloudflare Docs, DeepWiki).
 - **3 heavily installed npm packages do not exist**: `@modelcontextprotocol/server-fetch` (151 installations), `server-git` (88) and `server-sqlite` (84) return 404 on npm (these servers exist only in Python). More than 300 published configurations point to a server that cannot start: a simple check for `factcard lint`. The `@modelcontextprotocol` npm scope is owned by the MCP maintainers, so these names cannot be squatted by a third party.
@@ -103,20 +105,29 @@ The 39 most-installed packages (≈ 25 % of all installations) were run one by o
 
 | Fully resolved inventories | Count | **Exact** name collision | **Near-collision** (same function, different names) | Text read (median) |
 |---|---|---|---|---|
-| 2 to 4 servers | 273 | 0.7 % | **21.6 %** | 14,000 chars |
-| 5 to 9 servers | 33 | 3.0 % | **39.4 %** | 29,000 chars |
+| 2 to 4 servers | 273 | 0.7 % | 21.6 % (withdrawn) | 14,000 chars |
+| 5 to 9 servers | 33 | 3.0 % | 39.4 % (withdrawn) | 29,000 chars |
 
-**The result that matters: exact homonyms are rare, functional duplicates are common.** Popular servers prefix their tools (`browser_click`, `puppeteer_click`, `playwright_click`), so names almost never clash; but the function is duplicated. Most frequent pairs:
+**Recount of 29 December 2026**, corrected script, tool lists of the same 31 packages read on 21 December (the lists of 12 December were not kept), no remote server, pairs of tools judged one by one by an AI assistant (Claude); no person has checked them yet:
+
+| Fully resolved inventories | Count | Near-duplicate, corrected | 95 % interval |
+|---|---|---|---|
+| 2 to 4 servers | 230 | **12.2 %** (28) | 9 to 17 % |
+| 5 to 9 servers | 28 | **28.6 %** (8) | 15 to 47 % |
+
+On the same 259 inventories the first rule gives 22.2 % and 39.3 %: the drop comes from the correction. 12 of the 36 inventories concerned have only the Playwright + Chrome DevTools pair.
+
+**The result that matters: exact homonyms are rare, functional duplicates are more frequent.** Popular servers prefix their tools (`browser_click`, `puppeteer_click`, `playwright_click`), so names almost never clash; but the function is duplicated. Most frequent pairs (recount of 29 December; the first table counted a pair once per shared function, hence 224 for the first line):
 
 | Pair | Inventories | Examples |
 |---|---|---|
-| Playwright + Chrome DevTools | 224 | `browser_click` / `click`, `browser_file_upload` / `upload_file`, `browser_close` / `close_page` |
-| Puppeteer + Playwright | 24 | `puppeteer_click` / `browser_click`, `puppeteer_fill` / `browser_type` |
-| Playwright (ExecuteAutomation) + Playwright (Microsoft) | 11 | `playwright_click` / `browser_click` |
-| Context7 + Supabase | 11 | `query-docs` / `search_docs` |
-| GitHub + Sentry | 4 | `search_issues` / `search_issues` (the only frequent exact collision) |
+| Playwright + Chrome DevTools | 13 (first published: 224) | `browser_click` / `click`, `browser_file_upload` / `upload_file`, `browser_close` / `close_page` |
+| Puppeteer + Playwright | 4 (24) | `puppeteer_click` / `browser_click`, `puppeteer_fill` / `browser_type` |
+| Playwright (ExecuteAutomation) + Playwright (Microsoft) | 1 (11) | `playwright_click` / `browser_click` |
+| Context7 + Supabase | 11 (11) | `query-docs` / `search_docs` |
+| GitHub + Sentry | 0 (4) | `search_issues` / `search_issues`: same name, an exact collision (2 inventories), not a near-duplicate |
 
-Near-collision recognition relies on the words of the name after removing brand prefixes and a few synonyms (`navigate` = `goto`, `fill` = `type`…): a few false matches (`query` / `browser_find`), reliable order of magnitude, detail within a few points.
+Near-collision recognition relies on the words of the name after removing brand prefixes and a few synonyms (`navigate` = `goto`, `fill` = `type`…). The first rule had false matches (`query` / `browser_find`); they are fixed since 29 December, and [the judged pairs](raw/2026-12-29-near-duplicate-pairs.json) are published.
 
 Consequence: for inventory mode, **exact collision is the wrong indicator**. The useful signal is the near-collision: two tools that do the same thing, with two descriptions the model must choose between.
 

@@ -263,6 +263,31 @@ def change_kind(old, new):
     return "substantive"
 
 
+def _unordered(x):
+    """JSON Schema lists whose order has no meaning, sorted: reordering them is not a change."""
+    if isinstance(x, dict):
+        return {k: sorted(v, key=str) if k in ("required", "enum", "type") and isinstance(v, list) else _unordered(v)
+                for k, v in x.items()}
+    return [_unordered(v) for v in x] if isinstance(x, list) else x
+
+
+def change_scope(old, new):
+    """(text_changed, definition_changed), digits set aside.
+    text: what mcp_texts() returns (instructions, descriptions of tools and of top-level parameters).
+    definition: anything else in the tools (names, schemas, annotations, nested descriptions…)."""
+    texts = lambda c: sorted(json.dumps(_strip_digits(t)) for _, t in R.mcp_texts(c)[0])
+
+    def rest(c):
+        tools = _strip_digits(_unordered(json.loads(json.dumps(c.get("tools") or []))))
+        for t in tools:
+            t.pop("description", None)
+            for p in ((t.get("inputSchema") or {}).get("properties") or {}).values():
+                if isinstance(p, dict) and isinstance(p.get("description"), str):
+                    del p["description"]
+        return sorted(json.dumps(t, sort_keys=True) for t in tools)
+    return texts(old) != texts(new), rest(old) != rest(new)
+
+
 def previous_day(day):
     d = os.path.join(ARCH, "panel", "days")
     if not os.path.isdir(d):
@@ -319,6 +344,7 @@ def panel_step(day):
             a, b = load_blob(p), load_blob(h)
             entry["diff"] = tool_diff(a, b)
             entry["kind"] = change_kind(a, b)
+            entry["text_changed"], entry["definition_changed"] = change_scope(a, b)
             entry["volume_delta"] = text_volume(b) - text_volume(a)
             pa, pb = pressure_kinds(a), pressure_kinds(b)
             entry["pressure_added"] = sorted(set(pb) - set(pa))
@@ -326,12 +352,17 @@ def panel_step(day):
         changes.append(entry)
     ok = sum(not h.startswith("!") for h in state.values())
     opted = sum(h == "!opted_out" for h in state.values())
+    kinds = P.optout_kinds()
     content_changes = [c for c in changes if "diff" in c]
     summary = {
         "previous_day": prev_day, "panel_size": len(state), "ok": ok,
         "unavailable": len(state) - ok - opted, "opted_out": opted,
+        "opted_out_auto_403": sum(h == "!opted_out" and P.excluded_kind(u, kinds) == "auto_403" for u, h in state.items()),
         "content_changed": len(content_changes),
         "content_changed_substantive": sum(c["kind"] == "substantive" for c in content_changes),
+        # of the substantive changes: those that touch the text the model reads; the others only touch schemas, names…
+        "text_changed": sum(c["kind"] == "substantive" and c["text_changed"] for c in content_changes),
+        "definition_only_changed": sum(c["kind"] == "substantive" and not c["text_changed"] for c in content_changes),
         "content_changed_numbers_only": sum(c["kind"] == "numbers_only" for c in content_changes),
         "content_changed_server_info_only": sum(c["kind"] == "server_info_only" for c in content_changes),
         "went_down": sum(1 for c in changes if c["after"].startswith("!") and c["after"] != "!opted_out"

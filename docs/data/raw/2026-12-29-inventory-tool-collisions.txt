@@ -1,0 +1,51 @@
+servers with known tools: 31 | share of installations covered: 21.0 %
+
+FULLY resolved inventories (tools of all servers known):
+  2-4   exact tool-name collision: 1 / 230 (0.4 %, 95 % interval 0–2 %) | median text read 6851 chars
+  5-9   exact tool-name collision: 1 / 28 (3.6 %, 95 % interval 1–18 %) | median text read 12981 chars
+  10+   exact tool-name collision: 0 / 1 (0.0 %, 95 % interval 0–79 %) | median text read 25224 chars
+PARTIALLY resolved inventories (collisions between known servers, lower bound):
+  2-4   collision: 2 / 879 (0.2 %, 95 % interval 0–1 %)
+  5-9   collision: 10 / 1098 (0.9 %, 95 % interval 0–2 %)
+  10+   collision: 9 / 334 (2.7 %, 95 % interval 1–5 %)
+
+colliding names, inventories: [('updateissue', 2), ('searchissues', 2)]
+colliding server pairs, inventories: [(('npm:@modelcontextprotocol/server-github', 'npm:@sentry/mcp-server'), 2)]
+
+pairs of tools with the same key in these inventories: 54, judged same function: 51, judged different: 3, not judged (not counted): 0
+
+near-duplicates (same function, different names), fully resolved inventories, rule alone:
+  2-4   at least one: 34 / 230 (14.8 %, 95 % interval 11–20 %)
+  5-9   at least one: 9 / 28 (32.1 %, 95 % interval 18–51 %)
+  10+   at least one: 0 / 1 (0.0 %, 95 % interval 0–79 %)
+  all   at least one: 43 / 259 (16.6 %, 95 % interval 13–22 %)
+  inventories whose only near-duplicate is npm:@playwright/mcp + npm:chrome-devtools-mcp: 12
+  most frequent pairs (inventories):
+    13  ('npm:@playwright/mcp', 'npm:chrome-devtools-mcp')  ex. ['browser_click / click', 'browser_close / close_page', 'browser_drag / drag', 'browser_file_upload / upload_file']
+    11  ('npm:@supabase/mcp-server-supabase', 'npm:@upstash/context7-mcp')  ex. ['search_docs / query-docs']
+     9  ('npm:@modelcontextprotocol/server-github', 'npm:@supabase/mcp-server-supabase')  ex. ['get_issue / get_issues']
+     4  ('npm:@modelcontextprotocol/server-puppeteer', 'npm:@playwright/mcp')  ex. ['puppeteer_click / browser_click', 'puppeteer_evaluate / browser_evaluate', 'puppeteer_fill / browser_type', 'puppeteer_hover / browser_hover']
+     2  ('npm:@upstash/context7-mcp', 'pypi:awslabs.aws-documentation-mcp-server')  ex. ['query-docs / search_documentation']
+     2  ('npm:@playwright/mcp', 'npm:next-devtools-mcp')  ex. ['browser_evaluate / browser_eval']
+     2  ('npm:@angular/cli', 'npm:@upstash/context7-mcp')  ex. ['search_documentation / query-docs']
+     1  ('npm:@executeautomation/playwright-mcp-server', 'npm:@playwright/mcp')  ex. ['playwright_click / browser_click', 'playwright_close / browser_close', 'playwright_drag / browser_drag', 'playwright_evaluate / browser_evaluate']
+     1  ('npm:@executeautomation/playwright-mcp-server', 'npm:chrome-devtools-mcp')  ex. ['playwright_click / click', 'playwright_close / close_page', 'playwright_drag / drag', 'playwright_fill / fill']
+     1  ('npm:@sentry/mcp-server', 'npm:@upstash/context7-mcp')  ex. ['search_docs / query-docs']
+
+near-duplicates (same function, different names), fully resolved inventories, rule + judged pairs:
+  2-4   at least one: 28 / 230 (12.2 %, 95 % interval 9–17 %)
+  5-9   at least one: 8 / 28 (28.6 %, 95 % interval 15–47 %)
+  10+   at least one: 0 / 1 (0.0 %, 95 % interval 0–79 %)
+  all   at least one: 36 / 259 (13.9 %, 95 % interval 10–19 %)
+  inventories whose only near-duplicate is npm:@playwright/mcp + npm:chrome-devtools-mcp: 12
+  most frequent pairs (inventories):
+    13  ('npm:@playwright/mcp', 'npm:chrome-devtools-mcp')  ex. ['browser_click / click', 'browser_close / close_page', 'browser_drag / drag', 'browser_file_upload / upload_file']
+    11  ('npm:@supabase/mcp-server-supabase', 'npm:@upstash/context7-mcp')  ex. ['search_docs / query-docs']
+     4  ('npm:@modelcontextprotocol/server-puppeteer', 'npm:@playwright/mcp')  ex. ['puppeteer_click / browser_click', 'puppeteer_evaluate / browser_evaluate', 'puppeteer_fill / browser_type', 'puppeteer_hover / browser_hover']
+     2  ('npm:@upstash/context7-mcp', 'pypi:awslabs.aws-documentation-mcp-server')  ex. ['query-docs / search_documentation']
+     2  ('npm:@playwright/mcp', 'npm:next-devtools-mcp')  ex. ['browser_evaluate / browser_eval']
+     2  ('npm:@angular/cli', 'npm:@upstash/context7-mcp')  ex. ['search_documentation / query-docs']
+     1  ('npm:@executeautomation/playwright-mcp-server', 'npm:@playwright/mcp')  ex. ['playwright_click / browser_click', 'playwright_close / browser_close', 'playwright_drag / browser_drag', 'playwright_evaluate / browser_evaluate']
+     1  ('npm:@executeautomation/playwright-mcp-server', 'npm:chrome-devtools-mcp')  ex. ['playwright_click / click', 'playwright_close / close_page', 'playwright_drag / drag', 'playwright_fill / fill']
+     1  ('npm:@sentry/mcp-server', 'npm:@upstash/context7-mcp')  ex. ['search_docs / query-docs']
+     1  ('npm:@modelcontextprotocol/server-puppeteer', 'npm:chrome-devtools-mcp')  ex. ['puppeteer_click / click', 'puppeteer_fill / fill', 'puppeteer_hover / hover', 'puppeteer_navigate / navigate_page']

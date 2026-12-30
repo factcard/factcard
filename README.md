@@ -16,13 +16,15 @@ It is an independent, non-commercial observatory. The scripts behind every figur
 | For scale: sites serving a card in HTTP Archive, November 2026 (another method and population) | 4,856 of 14.8 M | [HTTP Archive forum](https://discuss.httparchive.org/t/agentic-commerce-on-14-8m-sites-ucp-is-a-platform-switch-web-bot-auth-barely-exists-yet/3135) |
 | Card domains publishing an agent DNS record (DNS-AID, ANS, ApertoID…) | 15 of 310 DNS-AID (18 Dec), none pinning the card | [DNS adoption](docs/data/2026-12-dns-adoption.md) |
 | Servers in the official MCP registry | 97,608 on 18 Dec (≈ 1,200 more per day) | [MCP registry](docs/data/2026-12-mcp-registry.md) |
-| Remote MCP servers answering `tools/list` without authentication | 52 to 54 % | four samples of 3,000 hosts |
+| Sampled hosts with a remote MCP endpoint answering `tools/list` without authentication | 52 to 54 % | four samples of 3,000 hosts, one endpoint per host |
 | Text a model reads per open MCP server (median) | ≈ 3,400 characters | same |
 | Servers sending instructions to the model | ≈ 80 % | same |
-| Servers with explicit pressure on the model, confirmed on review | at least 1 to 5 per 1,000 (a minimum: the rules miss some; five samples; the first four reviewed by an AI assistant, the last by a person) | [calibration](docs/data/2026-12-pressure-calibration.md) |
+| Servers with explicit pressure on the model, confirmed on review | roughly 1 to 5 per 1,000 (provisional; the rules miss some; five samples; the first four reviewed by an AI assistant; on the last a person judged 0 of 9 flags correct, then 2 of 9 after a remark of the assistant) | [calibration](docs/data/2026-12-pressure-calibration.md) |
 | Open MCP servers with both a product tool and a buying tool | 37 of 2,263 | [agent commerce](docs/data/2026-12-agent-commerce.md) |
 | Servers whose tools changed within 24 h | 8 % | 108 servers seen twice |
 | Real MCP configurations with competing products | 27 % (5–9 servers), 47 % (10 or more) | [inventories](docs/data/2026-12-inventory-collisions.md), 11,172 configurations |
+
+Corrected figures: [corrections of 29 December 2026](docs/data/2026-12-29-corrections.md).
 
 Full indicator definitions: [docs/03-signals.md](docs/03-signals.md).
 
@@ -34,7 +36,7 @@ Full indicator definitions: [docs/03-signals.md](docs/03-signals.md).
 | `docs/data/raw/` | Aggregated outputs of the scripts (no raw third-party text) |
 | `docs/08-factcard-spec.md`, `spec/` | Draft specification of the Factcard fiche (facts, claims, pressure, diff, inventory) |
 | `research/` | Measurement scripts, Python standard library only (except the signature check, which needs `cryptography`) |
-| `observatory/` | Daily archive code, fixed panels (MCP servers, A2A cards), opt-out list, daily indicator series (`archive/summary.jsonl`) |
+| `observatory/` | Daily archive code, fixed panels (MCP servers, A2A cards), opt-out totals, daily indicator series (`archive/summary.jsonl`) |
 
 ## Principles
 
@@ -58,7 +60,7 @@ The observatory's data is also available to AI assistants as a remote MCP server
 | `get_recent_changes` | The latest entries of the change feed |
 | `list_measurement_notes`, `get_measurement_note` | The measurement notes: method, sample, results, error rates, limits |
 
-It serves the same public files as the site (code: [worker.js](worker.js)) and calls no other host. Its own tool descriptions pass the observatory's pressure and selection-framing rules with no flag.
+It serves the same public files as the site (code: [worker.js](worker.js)) and calls no other host. Usage is counted without personal data: kind of call, tool name and client software name, kept for three months; no IP address and no request content. Its own tool descriptions pass the observatory's pressure and selection-framing rules with no flag.
 
 ## Follow and cite
 

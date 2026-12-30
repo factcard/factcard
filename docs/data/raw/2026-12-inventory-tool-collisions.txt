@@ -1,3 +1,6 @@
+SUPERSEDED on 29 December 2026: pairs are counted per shared function, not per inventory, and some near-collisions are false.
+See docs/data/2026-12-29-corrections.md and 2026-12-29-inventory-tool-collisions.txt. Kept as first published.
+
 servers with known tools: 1594 | share of installations covered: 23.1 %
 
 FULLY resolved inventories (tools of all servers known):

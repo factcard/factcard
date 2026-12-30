@@ -5,6 +5,8 @@
   "name": "factcard-public",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
+  // Anonymous usage counts of the MCP server (see `count` in worker.js), kept three months by Cloudflare.
+  "analytics_engine_datasets": [{ "binding": "USAGE", "dataset": "factcard_mcp_usage" }],
   "assets": {
     "directory": "./",
     "binding": "ASSETS",

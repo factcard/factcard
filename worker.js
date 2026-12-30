@@ -6,7 +6,8 @@
 //   GET  /mcp/server-card             MCP Server Card (SEP-2127)
 //   GET  /.well-known/mcp-registry-auth  public key proving the factcard.dev namespace to the
 //                                     official MCP registry
-// No state, no logging of requests, no calls to other hosts.
+// No state and no calls to other hosts. Usage is counted (see `count`): the kind of call, the tool
+// name and the name of the client software. No IP address, no arguments, no answer, no identifier.
 
 const VERSION = "0.1.0";
 const NAME = "dev.factcard/observatory";
@@ -33,7 +34,7 @@ const TOOLS = [
     title: "Daily indicators",
     description:
       "Returns the observatory's indicators for one day (default: the latest pass): MCP registry size and " +
-      "churn, availability and text changes in the panel of 1,000 open MCP servers, and A2A Agent Card " +
+      "churn, availability and changes of tool definitions in the panel of 1,000 open MCP servers, and A2A Agent Card " +
       "availability, declared versions, signatures and text changes. Counts only.",
     inputSchema: {
       type: "object",
@@ -46,8 +47,8 @@ const TOOLS = [
     name: "get_indicator_history",
     title: "Indicator history",
     description:
-      "Returns one row per archived day with the main indicators (registry size, panel servers answering, " +
-      "substantive text changes, median text volume, A2A cards served, signed cards and valid signatures).",
+      "Returns one row per archived day with the main indicators (registry size, panel servers answering out of " +
+      "those contacted, substantive changes of tool definitions and, among them, of the text the model reads, median text volume, A2A cards served, signed cards and valid signatures).",
     inputSchema: {
       type: "object",
       properties: { days: { type: "integer", minimum: 1, maximum: 366, description: "Number of most recent days. Default 14." } },
@@ -122,6 +123,11 @@ async function summaryRows(env, request) {
   return t.split("\n").filter((l) => l.trim()).map((l) => JSON.parse(l));
 }
 
+// Hosts actually contacted. Excluded hosts (opt-out, or three 403 in a row) are never counted as down.
+function contacted(p) {
+  return p.panel_size == null ? null : p.panel_size - (p.opted_out ?? 0);
+}
+
 function historyRow(r) {
   const p = r.panel || {}, g = r.registry || {}, a = r.a2a || {};
   const gh = (a.lists || {})["github-2026-12"] || {};
@@ -129,11 +135,15 @@ function historyRow(r) {
     day: r.day,
     mcp_registry_servers: g.servers_after ?? null,
     mcp_panel_answered: p.ok ?? null,
+    mcp_panel_contacted: contacted(p),
     mcp_panel_substantive_changes: p.content_changed_substantive ?? null,
+    mcp_panel_text_changes: p.text_changed ?? null,
     mcp_median_text_chars: p.text_volume_median ?? null,
     mcp_selection_framing: (p.framing || {}).any ?? null,
     a2a_seccard_cards_served: a.ok ?? null,
+    a2a_seccard_hosts_contacted: contacted(a),
     a2a_github_cards_served: gh.ok ?? null,
+    a2a_github_hosts_contacted: contacted(gh),
     a2a_signed: a.ok == null ? null : (a.signed ?? 0) + (gh.signed ?? 0),
     a2a_signatures_valid: a.signature_check === "ok" ? (a.signed_valid ?? 0) + (gh.signed_valid ?? 0) : null,
   };
@@ -203,6 +213,26 @@ async function handleRpc(env, request, msg) {
   }
 }
 
+// First word of a software name ("claude-ai", "python-httpx"), without version or comment.
+function software(s) {
+  const m = /^[A-Za-z][A-Za-z0-9._-]{0,39}/.exec(typeof s === "string" ? s.trim() : "");
+  return m ? m[0].toLowerCase() : "unknown";
+}
+
+// One anonymous line per useful call. Columns: blob1 method, blob2 tool, blob3 client name (declared at
+// initialize, else the first word of User-Agent), blob4 "self" for the observatory's own checks, which
+// send the header "X-Factcard-Check". Counting must never break an answer.
+function count(env, request, msg) {
+  try {
+    if (!env.USAGE || !msg || !["initialize", "tools/list", "tools/call"].includes(msg.method)) return;
+    const p = msg.params || {};
+    const tool = msg.method !== "tools/call" ? "" : TOOLS.some((t) => t.name === p.name) ? p.name : "unknown";
+    const client = software((p.clientInfo || {}).name || request.headers.get("User-Agent"));
+    const who = request.headers.has("X-Factcard-Check") ? "self" : "other";
+    env.USAGE.writeDataPoint({ blobs: [msg.method, tool, client, who], doubles: [1], indexes: [msg.method] });
+  } catch { /* not counted */ }
+}
+
 function json(body, status = 200, extra = {}) {
   return new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", ...CORS, ...extra } });
 }
@@ -216,6 +246,7 @@ async function mcp(request, env) {
   } catch {
     return json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "parse error" } }, 400);
   }
+  for (const m of Array.isArray(body) ? body.slice(0, 20) : [body]) count(env, request, m);
   if (Array.isArray(body)) {
     const out = (await Promise.all(body.map((m) => handleRpc(env, request, m)))).filter(Boolean);
     return out.length ? json(out) : new Response(null, { status: 202, headers: CORS });

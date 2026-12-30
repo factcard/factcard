@@ -1,0 +1,40 @@
+passes: 2026-12-12 to 2026-12-29 (18)
+
+== 7 days, 11 window(s) (they overlap)
+  changed at least once                          18.4 to 20.7 %, mean 19.2 %
+    text read by the model changed at least once 16.9 to 19.1 %, mean 17.7 %
+  different at the end                           18.3 to 20.5 %, mean 19.1 %
+    text different at the end                    16.9 to 18.9 %, mean 17.7 %
+  latest window 2026-12-22 to 2026-12-29: 971 answered at the start, 949 also at the end (22 lost)
+    changed at least once: 183 / 949 (19.3 %, 95 % interval 17–22 %)
+    text changed at least once: 167 / 949 (17.6 %, 95 % interval 15–20 %)
+    different at the end: 181 / 949 (19.1 %, 95 % interval 17–22 %)
+    text different at the end: 166 / 949 (17.5 %, 95 % interval 15–20 %)
+    changes per server: 0: 766, 1: 106, 2: 42, 3: 16, 4: 11, 5+: 8
+    327 changes; most active 1 % of servers (9): 15 %, most active 10 % (95): 73 %
+
+== 14 days, 4 window(s) (they overlap)
+  changed at least once                          29.2 to 30.1 %, mean 29.5 %
+    text read by the model changed at least once 27.1 to 28.0 %, mean 27.6 %
+  different at the end                           29.1 to 29.9 %, mean 29.3 %
+    text different at the end                    27.0 to 27.8 %, mean 27.5 %
+  latest window 2026-12-15 to 2026-12-29: 995 answered at the start, 951 also at the end (44 lost)
+    changed at least once: 280 / 951 (29.4 %, 95 % interval 27–32 %)
+    text changed at least once: 258 / 951 (27.1 %, 95 % interval 24–30 %)
+    different at the end: 278 / 951 (29.2 %, 95 % interval 26–32 %)
+    text different at the end: 257 / 951 (27.0 %, 95 % interval 24–30 %)
+    changes per server: 0: 671, 1: 142, 2: 64, 3: 26, 4: 15, 5+: 33
+    649 changes; most active 1 % of servers (10): 16 %, most active 10 % (95): 65 %
+
+== 17 days, 1 window(s) (they overlap)
+  changed at least once                          33.3 to 33.3 %, mean 33.3 %
+    text read by the model changed at least once 31.1 to 31.1 %, mean 31.1 %
+  different at the end                           33.0 to 33.0 %, mean 33.0 %
+    text different at the end                    30.8 to 30.8 %, mean 30.8 %
+  latest window 2026-12-12 to 2026-12-29: 996 answered at the start, 949 also at the end (47 lost)
+    changed at least once: 316 / 949 (33.3 %, 95 % interval 30–36 %)
+    text changed at least once: 295 / 949 (31.1 %, 95 % interval 28–34 %)
+    different at the end: 313 / 949 (33.0 %, 95 % interval 30–36 %)
+    text different at the end: 292 / 949 (30.8 %, 95 % interval 28–34 %)
+    changes per server: 0: 633, 1: 154, 2: 77, 3: 26, 4: 13, 5+: 46
+    788 changes; most active 1 % of servers (9): 14 %, most active 10 % (95): 63 %

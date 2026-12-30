@@ -239,11 +239,14 @@ def summarize(state, per, changes, paths):
     changes = [c for c in changes if c["domain"] in state]
     ok = len(per)
     opted = sum(h == "!opted_out" for h in state.values())
+    kinds = P.optout_kinds()
     content = [c for c in changes if "kind" in c]
     statuses = collections.Counter(h[1:] for h in state.values() if h.startswith("!") and h != "!opted_out")
     return {
         "panel_size": len(state), "ok": ok,
         "unavailable": len(state) - ok - opted, "opted_out": opted,
+        "opted_out_auto_403": sum(h == "!opted_out" and P.excluded_kind("https://" + d + "/", kinds) == "auto_403"
+                                  for d, h in state.items()),
         "unavailable_by_status": dict(sorted(statuses.items())),
         "served_at_legacy_path": sum(1 for d in state if paths.get(d) == "/.well-known/agent.json"),
         "versions": dict(sorted(collections.Counter(f["version"] for f in per.values()).items())),

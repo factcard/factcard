@@ -32,13 +32,14 @@ Any of these works (also at https://factcard.dev/probing):
 
 1. **Open an issue** in this repository using the "Opt out of probing" template, with the host name (for example `mcp.example.com`, or `*.example.com` for all subdomains). You do not need to give a reason.
 2. **Write to contact@factcard.dev** with the host name.
-3. **Answer with HTTP 403** to requests carrying the `factcard-research` User-Agent. A host that answers 403 three days in a row is added to the opt-out list automatically.
+3. **Answer with HTTP 403** to requests carrying the `factcard-research` User-Agent. A host that answers 403 on three passes in a row is excluded automatically. We count it apart from requests: a 403 can also come from a firewall.
 
 What happens next:
 
-- the host is added to [`observatory/optout.txt`](observatory/optout.txt) within 7 days and is never contacted again, by the daily panel or by future samples;
+- the host is added to our exclusion list within 7 days and is never contacted again, by the daily panel or by future samples;
 - on request, content already archived for that host is deleted from the private archive;
-- the host keeps counting in aggregates only as "opted out", never as "down".
+- the list of names is private; only totals are published ([`observatory/optout.txt`](observatory/optout.txt)), requests and automatic exclusions apart;
+- the host is counted only as "opted out" or "excluded after repeated 403", never as "down", and leaves the denominator of availability figures (until 29 December 2026 the home page wrongly kept it there).
 
 ## Contact
 

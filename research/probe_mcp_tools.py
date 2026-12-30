@@ -11,11 +11,29 @@ OPTOUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ob
 
 
 def optout_hosts(path=None):
-    """Hosts that asked not to be probed (one per line; a leading "*." also covers subdomains)."""
+    """Hosts never to contact, on request or after repeated 403 (a leading "*." also covers subdomains)."""
     path = path or OPTOUT_FILE
     if not os.path.exists(path):
         return set()
     return {l.split("#")[0].strip().lower() for l in open(path) if l.split("#")[0].strip()}
+
+
+def optout_kinds(path=None):
+    """{host: "auto_403" | "requested"}: lines added by the program after three HTTP 403 start their
+    comment with "auto"; every other line is a request made by a person."""
+    path = path or OPTOUT_FILE
+    out = {}
+    for l in open(path) if os.path.exists(path) else []:
+        host, _, note = l.partition("#")
+        if host.strip():
+            out[host.strip().lower()] = "auto_403" if note.strip().startswith("auto") else "requested"
+    return out
+
+
+def excluded_kind(url, kinds):
+    """Why a host is not contacted. A request wins over an automatic exclusion. None: not excluded."""
+    found = {k for o, k in kinds.items() if opted_out(url, {o})}
+    return "requested" if "requested" in found else "auto_403" if found else None
 
 
 def opted_out(url, hosts):
