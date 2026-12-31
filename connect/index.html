@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factcard · Ask your AI assistant</title>
+<meta name="description" content="Add Factcard's read-only MCP server to an AI assistant and ask questions about the data.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://factcard.dev/connect/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Factcard">
+<meta property="og:title" content="Factcard · Ask your AI assistant">
+<meta property="og:description" content="Add Factcard's read-only MCP server to an AI assistant and ask questions about the data.">
+<meta property="og:url" content="https://factcard.dev/connect/">
+<meta property="og:image" content="https://factcard.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="alternate" type="application/atom+xml" title="Factcard: daily changes" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Factcard: daily changes" href="/feed.json">
+</head>
+<body>
+<header><a class="brand" href="/">Factcard</a><nav><a href="/findings/">Findings</a><a href="/data/">Data</a><a href="/notes/">Notes</a><a href="/connect/">Connect</a><a href="/about/">About</a></nav></header>
+<main>
+<h1 id="mcp">Ask your AI assistant</h1>
+<p>The same data is available as a remote MCP server, listed in the official MCP registry as <code>dev.factcard/observatory</code>. Add it to your assistant and ask questions in plain language; answers come from the published figures and their measurement notes.</p>
+<div class="mcp-url"><code id="mcp-url">https://factcard.dev/mcp</code><button type="button" class="copy" data-copy="https://factcard.dev/mcp">Copy</button></div>
+<p class="note">Read-only, no account; calls are counted <a href="/about/#about">without personal data</a>. Streamable HTTP. Tools: daily indicators, their history, the change feed, the measurement notes. <a href="/mcp/server-card">Server Card</a> · <a href="https://github.com/factcard/factcard#mcp-server">documentation</a></p>
+<p><b>Questions to try</b></p>
+<ul class="ask">
+<li>How many servers are in the MCP registry today, and how did that change this week?</li>
+<li>How many public A2A Agent Cards are signed, and how many of those signatures verify?</li>
+<li>How often do MCP servers use wording that steers the model's tool choice, and how reliable is that figure?</li>
+</ul>
+<details class="clients"><summary>Add it to your client</summary>
+<dl>
+<dt>Claude (desktop and web)</dt><dd>Settings → Connectors → Add custom connector, then paste the URL above.</dd>
+<dt>Claude Code</dt><dd><pre>claude mcp add --transport http factcard https://factcard.dev/mcp</pre></dd>
+<dt>Cursor</dt><dd><code>.cursor/mcp.json</code><pre>{ "mcpServers": { "factcard": { "url": "https://factcard.dev/mcp" } } }</pre></dd>
+<dt>VS Code</dt><dd><code>.vscode/mcp.json</code><pre>{ "servers": { "factcard": { "type": "http", "url": "https://factcard.dev/mcp" } } }</pre></dd>
+<dt>Other clients</dt><dd>Add a remote server of type Streamable HTTP with the URL above. No authentication.</dd>
+</dl>
+</details>
+</main>
+<footer>Factcard · independent, non-commercial · <a href="/about/">about</a> · code MIT, data CC BY 4.0 · card corpus: SECCARD (arXiv 2611.18887) · <a href="https://github.com/factcard/factcard">GitHub</a> · <a href="/probing/">probing &amp; opt-out</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
+<script>
+document.querySelectorAll("button.copy").forEach(b => b.addEventListener("click", () => {
+  navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1500); });
+}));
+</script>
+</body>
+</html>

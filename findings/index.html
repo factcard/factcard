@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factcard · Findings</title>
+<meta name="description" content="What Factcard measured in December 2026 on MCP servers and A2A Agent Cards, with samples and limits.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://factcard.dev/findings/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Factcard">
+<meta property="og:title" content="Factcard · Findings">
+<meta property="og:description" content="What Factcard measured in December 2026 on MCP servers and A2A Agent Cards, with samples and limits.">
+<meta property="og:url" content="https://factcard.dev/findings/">
+<meta property="og:image" content="https://factcard.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="alternate" type="application/atom+xml" title="Factcard: daily changes" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Factcard: daily changes" href="/feed.json">
+</head>
+<body>
+<header><a class="brand" href="/">Factcard</a><nav><a href="/findings/">Findings</a><a href="/data/">Data</a><a href="/notes/">Notes</a><a href="/connect/">Connect</a><a href="/about/">About</a></nav></header>
+<main>
+<h1>Findings</h1>
+<p class="note">Baseline of December 2026. Each finding links to its measurement note: sample, method, limits. <a href="/notes/2026-12-29-corrections/">Corrections of 29 December 2026</a>: several figures below were changed, and one was withdrawn.</p>
+<div class="findings">
+  <article>
+    <b class="big">23 %</b>
+    <p class="claim">of the 641 public MCP setups with ten servers or more hold two products for the same job, such as two browsers or two web searches (9 % with five to nine servers). Measured on 11,172 configurations collected on GitHub on 12 December, with a closed list of interchangeable products, written by an AI assistant and read by the person behind Factcard. We first published 47 %, which also counted tools that complete each other.</p>
+    <p class="why"><span>Why it matters</span> The configuration does not say which one to use, so the model goes by the descriptions. Published setups over-represent developers.</p>
+    <p class="more"><a href="/notes/2026-12-inventory-collisions/">Overlaps in real setups</a></p>
+  </article>
+  <article>
+    <b class="big">≈ 3,400</b>
+    <p class="claim">characters of third-party text per MCP server, read by the model before it chooses (median of three random samples, 11–18 December; the fixed panel, on the <a href="/data/#today">data page</a>, is followed separately and has grown since). About 80 % of servers include instructions addressed to the model.</p>
+    <p class="why"><span>Why it matters</span> Every installed server adds text the model has to weigh. With five servers, that is a short essay written by five vendors.</p>
+    <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
+  </article>
+  <article>
+    <b class="big">3.5–6 %</b>
+    <p class="claim">of open MCP servers change their tool definitions from one daily pass to the next, beyond version numbers and digits (fixed panel of 1,000, passes of 13–22 December). In about nine cases out of ten the text the model reads changes; in the others only the schema does.</p>
+    <p class="why"><span>Why it matters</span> In two weeks (15–29 December), 29 % of panel servers changed their tool definitions at least once (280 of 951; 95 % interval 27–32 %). Most did not change, but a review at install time was out of date for about three in ten. <a href="/docs/data/raw/2026-12-29-panel-distinct-changes.txt">Calculation</a>.</p>
+    <p class="more"><a href="/data/#today">Today's figure</a></p>
+  </article>
+  <article>
+    <b class="big">≈ 1–5 / 1,000</b>
+    <p class="claim">open MCP servers carry explicit pressure on the model, such as claiming a whole category of requests: this is what reviewed flags amount to in five samples. Labels are provisional. On the latest sample (1,292 servers), a person first judged 0 of 9 flags correct, then 2 of 9 after the AI assistant pointed out similar passages; this review was not independent. On four earlier samples the assistant alone judged 7 of 8, 5 of 10, 8 of 10 and 2 of 8 correct.</p>
+    <p class="why"><span>Why it matters</span> What our rules find is mostly honest servers competing for attention, not attacks. Our rules miss some texts, and small samples leave a wide margin: 2 of 1,292 is 0.15 %, with a 95 % interval of 0.04–0.6 % (sampling error only, not labelling errors).</p>
+    <p class="more"><a href="/notes/2026-12-pressure-calibration/">Method and error rates</a></p>
+  </article>
+  <article>
+    <b class="big">≈ 0.7 %</b>
+    <p class="claim">of open MCP servers in a new random sample (9 of 1,292; 95 % interval 0.4–1.3 %) were found to use the kind of wording that lab studies show can steer a model's tool choice, almost all of it mild scope claims ("use this first for any question about X"). 27 were flagged and an AI assistant judged 9 correct: labels are provisional. A2A cards: 2 % flagged, mostly sales tone.</p>
+    <p class="why"><span>Why it matters</span> Lab studies measure what such wording does; this measures how often it is actually used. Our rules miss some texts: a check on 26 December found some. The interval covers sampling error only, not labelling errors or missed texts. The daily count follows the trend, not the total.</p>
+    <p class="more"><a href="/notes/2026-12-framing-in-the-field/">Method, error rates and the studies</a></p>
+  </article>
+  <article>
+    <b class="big">0 / 310</b>
+    <p class="claim">public A2A Agent Cards found by a web crawl are signed; of 580 hosts found through GitHub, 16 serve a signed card and 11 of those signatures verify. None of the 310 domains pins its card in DNS.</p>
+    <p class="why"><span>Why it matters</span> A model cannot tell who wrote the card it reads. Identity work is still at the draft stage.</p>
+    <p class="more"><a href="/notes/2026-12-seccard-corpus/">Card corpus note</a> · <a href="/notes/2026-12-a2a-github-cards/">Cards on GitHub</a> · <a href="/notes/2026-12-a2a-signatures/">Signatures</a> · <a href="/notes/2026-12-dns-adoption/">DNS note</a> · <a href="/notes/2026-12-agent-commerce/">Agent commerce</a></p>
+  </article>
+  <article>
+    <b class="big">52 %</b>
+    <p class="claim">of sampled hosts with a remote MCP endpoint in the registry answered <code>tools/list</code> without authentication; 39 % require it (one endpoint tested per host; three samples of 3,000 hosts; a fourth gave 54 % and 37 %).</p>
+    <p class="why"><span>Why it matters</span> About half of these hosts can be measured from outside. The other half is only visible to its users, so it needs the same checks on their side.</p>
+    <p class="more"><a href="/notes/2026-12-mcp-registry/">MCP registry note</a></p>
+  </article>
+</div>
+</main>
+<footer>Factcard · independent, non-commercial · <a href="/about/">about</a> · code MIT, data CC BY 4.0 · card corpus: SECCARD (arXiv 2611.18887) · <a href="https://github.com/factcard/factcard">GitHub</a> · <a href="/probing/">probing &amp; opt-out</a> · <a href="mailto:contact@factcard.dev">contact@factcard.dev</a></footer>
+</body>
+</html>

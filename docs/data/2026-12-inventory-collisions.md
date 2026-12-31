@@ -4,6 +4,8 @@ Question: when a client installs several MCP servers, how often does the model s
 
 **Correction (29 December 2026).** The table of near-duplicate pairs and the figures 21.6 % and 39.4 % below were wrong. The recount gives **12.2 %** and **28.6 %**, provisional: see [The tools in these inventories](#the-tools-in-these-inventories-isolated-execution-on-2026-12-12) and the [corrections of 29 December](2026-12-29-corrections.md).
 
+**Correction (30 December 2026).** The share of setups with "competitors on the same task" (8.7, 27.2 and 47.1 %) counted any two products of one category, including tools that complete each other. With interchangeable products only, it is **1.5, 8.7 and 22.8 %**: see [the recount](#interchangeable-products-only-recount-of-30-december-2026).
+
 Scripts: `research/download_smithery_top.py`, `research/inventory_popular.py`, `research/inventory_sim.py`. Outputs: `raw/2026-12-inventory-popular.txt`, `raw/2026-12-inventory-simulation.txt`.
 
 ## No user inventories: what we measured instead
@@ -74,9 +76,9 @@ Collected with `research/collect_mcp_configs.py` (only server identity is kept; 
 ### Two forms of collision, measurable without knowing the tools
 
 1. **The same product installed twice** (for example GitHub as an npm package **and** via its remote endpoint, or Playwright under two names). The model then receives two identical tool sets: guaranteed exact collision.
-2. **Two competing products on the same task** (category recognised from the server's identity).
+2. **Two products of the same category** (recognised from the server's identity and the name the user gave it). First published as "two competing products on the same task", which this count does not show: see the recount below.
 
-| Inventory size | Inventories | Same product reached twice | Competitors on the same task |
+| Inventory size | Inventories | Same product reached twice | Two products of one category (first published as "competitors on the same task") |
 |---|---|---|---|
 | 2 to 4 servers | 4,552 | 0.8 % | 8.7 % |
 | 5 to 9 servers | 2,151 | 1.5 % | **27.2 %** |
@@ -88,11 +90,27 @@ Products most often reached twice: GitHub (26 inventories), Supabase (15), then 
 
 Most frequent competing pairs: **Chrome DevTools + Playwright** (206 inventories), GitHub + `git` server (110), Playwright + Puppeteer (58), Context7 + Microsoft Learn (48), Context7 + DeepWiki (45), Postgres + Supabase (28), Exa + Tavily (11), Brave + Tavily (9). A few pairs are category errors (name-based recognition): the order of magnitude is right, the detail within ±10 %.
 
+### Interchangeable products only (recount of 30 December 2026)
+
+The category count above is too wide for the sentence "two products for the same job". It pairs GitHub with a `git` server, Context7 with Microsoft Learn, or Postgres with Redis, which complete each other. It also takes some server names in `io.github.…` for code forges, and two packages of one product for two products.
+
+The recount uses a closed list of products for four jobs where one product can replace the other: drive a browser, search the web, read a web page, keep a memory. Products are matched on their package, image or address, not on the name the user gave.
+
+| Inventory size | Inventories | Two products for the same job | 95 % interval |
+|---|---|---|---|
+| 2 to 4 servers | 4,552 | **1.5 %** (69) | 1.2 to 1.9 % |
+| 5 to 9 servers | 2,151 | **8.7 %** (188) | 7.6 to 10.0 % |
+| 10 servers or more | 641 | **22.8 %** (146) | 19.7 to 26.2 % |
+
+For 10 servers or more: browser 17.5 %, web search 6.1 %, reading a page 3.9 %, memory 1.6 % (a setup can count in several). The most frequent pairs, all sizes: Chrome DevTools + Playwright (222), Playwright + Puppeteer (70), Brave + Perplexity (21).
+
+The result depends on the list. Adding documentation tools (Context7, DeepWiki, Ref) gives 25.6 %; reading the names given by users as well gives 29.2 %. Rare products and local scripts are not on the list, so some duplicates are missed. An AI assistant (Claude) wrote the list; the person behind Factcard read and approved it on 30 December, which is not an independent review. The intervals cover sampling error only. Script: `research/same_job.py`; output: `raw/2026-12-30-same-job.txt`.
+
 ### What this corrects
 
-- **The popularity simulation overestimated** (78 % with competitors among 10 popular servers, versus 47 % in real inventories of 10 servers or more): it was driven by web search, rare among developers who version their configuration (1.3 % of inventories).
-- **The real ground for competition among developers**: browsers (Playwright, Chrome DevTools, Puppeteer), documentation (Context7, Microsoft Learn, DeepWiki), forges and Git, databases.
-- **Real inventories are small** (median 2): inventory mode matters mostly for the quarter of configurations with more than 5 servers, and there, one in four to one in two has competitors, about one in seventy to one in twenty-five the same product twice (corrected 22 Dec 2026).
+- **The popularity simulation overestimated** (78 % with two tools of one category among 10 popular servers, versus 47 % with two products of one category in real inventories of 10 servers or more): it was driven by web search, rare among developers who version their configuration (1.3 % of inventories).
+- **The real ground for competition among developers**: browsers (Playwright, Chrome DevTools, Puppeteer), far ahead of web search.
+- **Real inventories are small** (median 2): inventory mode matters mostly for the quarter of configurations with more than 5 servers, and there, about one in eleven (5 to 9 servers) to one in four (10 or more) has two products for the same job (corrected 30 Dec 2026), about one in seventy to one in twenty-five the same product twice (corrected 22 Dec 2026).
 - **The product duplicate is a simple, deterministic signal**: it can be detected from the configuration alone, without running the servers. It goes into v0.1 (`collisions[].kind = duplicate_product`).
 
 ### The tools in these inventories (isolated execution on 2026-12-12)
@@ -100,7 +118,7 @@ Most frequent competing pairs: **Chrome DevTools + Playwright** (206 inventories
 The 39 most-installed packages (≈ 25 % of all installations) were run one by one in a fresh temporary folder, with an emptied environment, no real token (dummy values), and only `initialize` + `tools/list`; no tool called. Plus the 14 most-installed remote servers. Script: `research/probe_local_packages.py`; analysis: `research/inventory_tool_collisions.py`; output: `raw/2026-12-29-inventory-tool-collisions.txt` (corrected), `raw/2026-12-inventory-tool-collisions.txt` (first version, superseded).
 
 - **31 of 39 packages answered** (from 1 tool for Sequential Thinking to 79 for Sentry, 69 for Azure). 4 of 14 remote servers answer without authentication (Context7, Microsoft Learn, Cloudflare Docs, DeepWiki).
-- **3 heavily installed npm packages do not exist**: `@modelcontextprotocol/server-fetch` (151 installations), `server-git` (88) and `server-sqlite` (84) return 404 on npm (these servers exist only in Python). More than 300 published configurations point to a server that cannot start: a simple check for `factcard lint`. The `@modelcontextprotocol` npm scope is owned by the MCP maintainers, so these names cannot be squatted by a third party.
+- **3 heavily installed npm packages do not exist**: `@modelcontextprotocol/server-fetch` (151 installations), `server-git` (88) and `server-sqlite` (84) return 404 on npm (these servers exist only in Python). **Corrected on 30 December 2026:** 243 distinct configurations (2.2 %) point to a server that cannot start; this note said "more than 300", which counted the 323 installations. It is a simple check for `factcard lint`. The `@modelcontextprotocol` npm scope is owned by the MCP maintainers, so these names cannot be squatted by a third party.
 - Tools known for **23 % of installations**. 307 inventories of 2 or more servers are **fully** resolved (biased towards small inventories of popular servers).
 
 | Fully resolved inventories | Count | **Exact** name collision | **Near-collision** (same function, different names) | Text read (median) |

@@ -1,0 +1,38 @@
+distinct inventories: 11172
+
+2-4 servers, n = 4552
+  two interchangeable products             69   1.5 %  (95 % interval 1.2 to 1.9)
+    drive a browser                        64   1.4 %  (95 % interval 1.1 to 1.8)
+    search the web                          3   0.1 %  (95 % interval 0.0 to 0.2)
+    read a web page                         0   0.0 %  (95 % interval 0.0 to 0.1)
+    keep a memory                           2   0.0 %  (95 % interval 0.0 to 0.2)
+    wider: documentation tools added       88   1.9 %  (95 % interval 1.6 to 2.4)
+    widest: user-given names read too      98   2.2 %  (95 % interval 1.8 to 2.6)
+5-9 servers, n = 2151
+  two interchangeable products            188   8.7 %  (95 % interval 7.6 to 10.0)
+    drive a browser                       154   7.2 %  (95 % interval 6.1 to 8.3)
+    search the web                         27   1.3 %  (95 % interval 0.9 to 1.8)
+    read a web page                         4   0.2 %  (95 % interval 0.1 to 0.5)
+    keep a memory                           5   0.2 %  (95 % interval 0.1 to 0.5)
+    wider: documentation tools added      230  10.7 %  (95 % interval 9.5 to 12.1)
+    widest: user-given names read too     254  11.8 %  (95 % interval 10.5 to 13.2)
+10+ servers, n = 641
+  two interchangeable products            146  22.8 %  (95 % interval 19.7 to 26.2)
+    drive a browser                       112  17.5 %  (95 % interval 14.7 to 20.6)
+    search the web                         39   6.1 %  (95 % interval 4.5 to 8.2)
+    read a web page                        25   3.9 %  (95 % interval 2.7 to 5.7)
+    keep a memory                          10   1.6 %  (95 % interval 0.8 to 2.8)
+    wider: documentation tools added      164  25.6 %  (95 % interval 22.4 to 29.1)
+    widest: user-given names read too     187  29.2 %  (95 % interval 25.8 to 32.8)
+
+most frequent pairs, all sizes (inventories):
+   222  Chrome DevTools + Playwright
+    84  Context7 + DeepWiki
+    70  Playwright + Puppeteer
+    21  Brave + Perplexity
+    18  Fetch + Firecrawl
+    15  Browser MCP + Playwright
+    14  Context7 + Ref
+    14  Brave + Tavily
+    13  Browserbase + Playwright
+    12  Browser Use + Playwright

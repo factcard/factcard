@@ -194,7 +194,7 @@ Details: [inventory note](data/2026-12-inventory-collisions.md). Popularity-weig
 | At least two tools **in the same category** (web search, page reading…) | **37 %** | **78 %** |
 | At least two sources making claims | 0.3 % | 0.9 % |
 
-**Real inventories** (11,172 configurations published on GitHub, deduplicated): median 2 servers; among inventories of 10 servers or more, **47 %** have two competing products for the same task and **4.1 %** the same product reached twice (for example GitHub as a package and as a remote endpoint; 16.5 % in the first count, which also took two instances of one package as a duplicate, corrected on 22 Dec 2026). Typical pairs: Playwright + Chrome DevTools, Context7 + Microsoft Learn, GitHub + `git`.
+**Real inventories** (11,172 configurations published on GitHub, deduplicated): median 2 servers; among inventories of 10 servers or more, **23 %** have two interchangeable products for the same task (corrected on 30 Dec 2026, was 47 %, which counted any two products of one category) and **4.1 %** the same product reached twice (for example GitHub as a package and as a remote endpoint; 16.5 % in the first count, which also took two instances of one package as a duplicate, corrected on 22 Dec 2026). Typical pairs: Playwright + Chrome DevTools, Playwright + Puppeteer.
 
 Reading: competing claims are seldom detected (the rules miss some), but **ambiguity is the norm** past a few servers. Clients often prefix names with the server, which settles the call; it does not settle the **choice**: the model sees several `search` tools or several web searches and decides on their descriptions. That is exactly the moment Factcard documents.
 

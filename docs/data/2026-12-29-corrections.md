@@ -29,6 +29,11 @@ An outside review of our published figures found several errors. Each finding wa
 
 - The home page said that a review at install time "goes stale within weeks", without showing it. We counted the distinct servers of the panel that changed their tool definitions at least once: **19 % in 7 days** (183 of 949) and **29 % in 14 days** (280 of 951; 95 % interval 27–32 %). Most servers did not change, and the most active 10 % made 65 % of the changes over 14 days. Only servers answering on both the first and the last day are counted: 44 were lost over 14 days ([output](raw/2026-12-29-panel-distinct-changes.txt)).
 
+## Added on 30 December 2026
+
+- **Setups with two products for the same job: 23 %, not 47 %** (10 servers or more), and 9 %, not 27 % (5 to 9 servers). The first count took any two products of one category, including tools that complete each other, such as GitHub and a `git` server. The new one keeps only products that can replace each other, from a closed list written by an AI assistant (Claude) and read by the person behind Factcard on 30 December. Wider lists give up to 29 % ([recount](2026-12-inventory-collisions.md#interchangeable-products-only-recount-of-30-december-2026)).
+- **Configurations launching one of three missing npm packages (`server-fetch`, `server-git`, `server-sqlite`): 243, not 323.** The count covers these three names only. The indicator table gave 323 configurations. That is the number of installations of the three packages; a configuration that launches two of them was counted twice. Recounted on the same 11,172 distinct configurations, 243 (2.2 %) launch at least one.
+
 ## Known, not corrected yet
 
 - Passes are not exactly one day apart: 11 to 33 hours so far. Shares of changed servers are per pass, not per 24 hours.

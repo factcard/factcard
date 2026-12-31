@@ -22,7 +22,7 @@ It is an independent, non-commercial observatory. The scripts behind every figur
 | Servers with explicit pressure on the model, confirmed on review | roughly 1 to 5 per 1,000 (provisional; the rules miss some; five samples; the first four reviewed by an AI assistant; on the last a person judged 0 of 9 flags correct, then 2 of 9 after a remark of the assistant) | [calibration](docs/data/2026-12-pressure-calibration.md) |
 | Open MCP servers with both a product tool and a buying tool | 37 of 2,263 | [agent commerce](docs/data/2026-12-agent-commerce.md) |
 | Servers whose tools changed within 24 h | 8 % | 108 servers seen twice |
-| Real MCP configurations with competing products | 27 % (5–9 servers), 47 % (10 or more) | [inventories](docs/data/2026-12-inventory-collisions.md), 11,172 configurations |
+| Real MCP configurations with two products for the same job | 9 % (5–9 servers), 23 % (10 or more); corrected 30 December, was 27 % and 47 % | [inventories](docs/data/2026-12-inventory-collisions.md), 11,172 configurations |
 
 Corrected figures: [corrections of 29 December 2026](docs/data/2026-12-29-corrections.md).
 
