@@ -1,6 +1,6 @@
 # Protocol · Does "use me instead of web search" work? (version 1.0, 31 December 2026)
 
-**Status: the main run started before this protocol was public.** The pilot ran on 30 December 2026 ($1.59, 1,440 calls). Version 1.0 was fixed on 31 December at 08:33 UTC in our private repository. The main run was started before the planned publication: at 12:03 UTC most answers had been received and the protocol was not yet public. This is therefore **not a public preregistration**, and readers have only our word for the private date. No main result had been analysed when this note was written. The exact start time will be added from the run's log. Written by an AI assistant (Claude). A person read the 36 topics; no outside reviewer has read the protocol.
+**Status: the main run started before this protocol was public.** The pilot ran on 30 December 2026 ($1.59, 1,440 calls). Version 1.0 was fixed on 31 December at 08:33 UTC in our private repository. The main run started at 10:24:11 UTC, before the planned publication, and ended at 13:12:37 UTC. This protocol became public at 12:31:24 UTC, when most answers had been received. This is therefore **not a public preregistration**, and readers have only our word for the private date. No main result had been analysed when it was published. The times come from the run's log and from the public commit; the log carries the fingerprint given in section 9. Written by an AI assistant (Claude). A person read the 36 topics; no outside reviewer has read the protocol.
 
 ## 1. Question
 

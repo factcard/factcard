@@ -1,4 +1,4 @@
 # Hosts the Factcard observatory never contacts. Totals only: the list of names is private.
 # requested (asked by a person): 0
-# auto_403 (three HTTP 403 in a row, possibly a firewall): 15
+# auto_403 (three HTTP 403 in a row, possibly a firewall): 16
 # To use these scripts yourself, add one host per line. How to ask us: see PROBING.md.
