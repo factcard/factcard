@@ -6,6 +6,13 @@ authors:
   - name: "The Factcard authors"
     email: contact@factcard.dev
     website: "https://factcard.dev"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25867220
+    description: "All monthly snapshots (always leads to the latest one)"
+  - type: doi
+    value: 10.5281/zenodo.25867221
+    description: "snapshot-2026-12, data from 12 to 31 December 2026"
 url: "https://factcard.dev"
 repository-code: "https://github.com/factcard/factcard"
 license: CC-BY-4.0

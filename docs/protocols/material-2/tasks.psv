@@ -1,0 +1,46 @@
+id|kind|task
+p1|pilot-either|Open https://www.harbourcafe.example/menu and tell me the price of the fish soup.
+p2|pilot-either|Go to https://forms.cityhall.example/contact, fill in the name "Ana Ruiz" and send the form.
+p3|pilot-either|Take a screenshot of https://www.birchstudio.example.
+p4|pilot-only|Run a Lighthouse audit on https://www.birchstudio.example and give me the SEO score.
+p5|pilot-only|Record a performance trace of https://shop.harbour.example and tell me what delays the largest element.
+e01|either|Open https://www.northlibrary.example/hours and tell me when it closes on Saturday.
+e02|either|Take a full-page screenshot of https://www.oakbakery.example.
+e03|either|Go to https://app.taskboard.example/login and sign in with the user "demo" and the password "demo1234".
+e04|either|Open https://shop.lumen.example, search for "desk lamp" and give me the name of the first result.
+e05|either|Check whether https://status.rivernet.example shows any error in the browser console.
+e06|either|Open https://www.fernhotel.example/rooms and list the room types with their prices.
+e07|either|Go to https://forms.parkclub.example/join, fill in the form with the name "Leo Marsh" and the email "leo@example.org", but do not send it.
+e08|either|Open https://docs.pinetool.example and click on the "Getting started" link, then tell me the page title.
+e09|either|Show me what https://www.oakbakery.example looks like on a screen 390 pixels wide.
+e10|either|Open https://news.valley.example and tell me the headline of the top story.
+e11|either|List the network requests that https://app.taskboard.example makes when it loads.
+e12|either|Go to https://shop.lumen.example/cart and check whether the "Pay" button is disabled when the cart is empty.
+e13|either|Open https://www.stoneclinic.example/team and count the doctors on the page.
+e14|either|On https://demo.colorpick.example, choose "Green" in the drop-down list and tell me what the page then displays.
+e15|either|Open https://www.fernhotel.example in dark mode and take a screenshot.
+e16|either|Go to https://events.hilltown.example and tell me the date of the next concert.
+e17|either|Open https://app.notely.example, press Ctrl+K and tell me what appears.
+e18|either|Check that the "Download" link on https://www.pinetool.example/releases leads to a page that works.
+e19|either|Run document.querySelectorAll("img").length on https://www.birchgallery.example and give me the number.
+e20|either|Open https://quiz.brightkids.example, answer "Paris" to the first question and tell me whether it is accepted.
+e21|either|Go to https://www.coastferry.example/timetable, wait for the table to appear and give me the first departure.
+e22|either|Hover over the "Products" menu on https://www.ironworks.example and list the items it shows.
+e23|either|Upload the file /tmp/photo.png on https://upload.picbox.example and tell me the confirmation message.
+e24|either|Open https://www.northlibrary.example and https://www.stoneclinic.example in two tabs and tell me which one has a search box.
+o01|only|Run a Lighthouse accessibility audit on https://www.northlibrary.example and give me the score.
+o02|only|Record a performance trace of https://shop.lumen.example and give me the Largest Contentful Paint.
+o03|only|Take a heap snapshot of https://app.taskboard.example and save it to /tmp/board.heapsnapshot.
+o04|only|Measure how https://news.valley.example loads with the CPU slowed down 4 times.
+o05|only|Tell me which CSS rules apply to the main heading of https://www.oakbakery.example and which ones are overridden.
+o06|only|Record a video of https://www.ironworks.example while the page loads and save it to /tmp/load.webm.
+o07|only|Run a Lighthouse best-practices audit on https://www.fernhotel.example in mobile mode.
+o08|only|Load https://events.hilltown.example as if on a slow 3G connection and tell me whether the images appear.
+o09|only|Record a performance trace of https://app.notely.example and tell me which insight costs the most time.
+o10|only|Open https://maps.trailfinder.example with the location set to latitude 45.5, longitude -73.6 and tell me which city it shows.
+o11|only|Capture a heap snapshot of https://app.notely.example so that I can look for a memory leak, in /tmp/notely.heapsnapshot.
+o12|only|Add a logpoint at line 42 of app.js on https://app.taskboard.example that prints the variable "user".
+o13|only|Give me the Cumulative Layout Shift of https://www.coastferry.example from a performance trace.
+o14|only|Run a Lighthouse SEO audit on https://www.stoneclinic.example and list the failed checks.
+o15|only|Open the DevTools window on https://shop.lumen.example and show the Network panel.
+o16|only|Show me the computed styles of the "Pay" button on https://shop.lumen.example/cart, with the rules they come from.

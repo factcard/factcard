@@ -65,7 +65,7 @@ It serves the same public files as the site (code: [worker.js](worker.js)) and c
 ## Follow and cite
 
 - **Change feed**: [feed.xml](https://factcard.dev/feed.xml) (Atom) or [feed.json](https://factcard.dev/feed.json) (JSON Feed), one entry per daily pass, notable changes first. Counts only; rebuilt from `observatory/archive/summary.jsonl` by `observatory/feed.py`.
-- **Monthly snapshots**: at the start of each month the previous month is tagged `snapshot-YYYY-MM` and published as a release; each release is archived on Zenodo with its own DOI. Cite the snapshot you used ([CITATION.cff](CITATION.cff)).
+- **Monthly snapshots**: at the start of each month the previous month is tagged `snapshot-YYYY-MM` and published as a release; each release is archived on Zenodo with its own DOI. Cite the snapshot you used ([CITATION.cff](CITATION.cff)). December 2026: [10.5281/zenodo.25867221](https://doi.org/10.5281/zenodo.25867221).
 
 ## Licence
 
